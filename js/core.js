@@ -18,7 +18,7 @@ const sv=k=>`<svg viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">$
 const PAGES={};
 // The menu: five sections. The first page of a section opens when you tap the section. [Italian, English, icon, colour, pages]
 Object.assign(I,{shop:'<path d="M4 8h16l-1.5 12h-13zM8.500 8a3.500 3.500 0 0 1 7 0"/>',home:'<path d="M4 11 12 4l8 7v9H4zM10 20v-6h4v6"/>',app:'<rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M11 18.500h2"/>',learn:'<circle cx="6" cy="6" r="2.500"/><circle cx="18" cy="12" r="2.500"/><circle cx="6" cy="18" r="2.500"/><path d="M8.500 7l7 4M8.500 17l7-4"/>',biz:'<path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/>',find:'<circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500 21 21"/>'});
-const MENU={prodotti:['Prodotti','Products','shop','shop',['prodotti','confronta','budget']],case:['Case','Homes','home','client',['configura','giornata']],app:['App','App','app','client',['app']],impara:['Come funziona','How it works','learn','learn',['collegamenti','raspberry','luci','impianto','montaggio']],azienda:['Azienda','Business','biz','owner',['conti','cantiere','milano','piano']]};
+const MENU={prodotti:['Prodotti','Products','shop','shop',['prodotti','confronta','budget']],case:['Case','Homes','home','client',['configura','giornata']],app:['App','App','app','client',['app']],impara:['Come funziona','How it works','learn','learn',['collegamenti','raspberry','luci','quadro','impianto','montaggio']],azienda:['Azienda','Business','biz','owner',['conti','cantiere','milano','piano']]};
 const ORDER=Object.values(MENU).flatMap(m=>m[4]);
 // A product page belongs to Products; the start page belongs to no section.
 const sect=k=>k=='prodotto'?'prodotti':Object.keys(MENU).find(m=>MENU[m][4].includes(k))||'';

@@ -432,7 +432,7 @@ const deviceModel2=x=>{let p=x&&typeof x=='object'?x:null;const n=String(p?p.nam
 p=p||byName(n);if(!p){if(TYP[n]){p={name:TYP[n],cat:n,typ:1}}else if(MODELS.names.some(q=>q[0].test(n))||typeof SLOT!='undefined'&&SLOT[n])return MODELS.deviceModel(n);else{const q=GUESS.find(q=>q[0].test(n));if(!q)return MODELS.deviceModel(n);p={name:n,cat:q[1]}}}
 if(!R[p.cat])return MODELS.deviceModel(p.name);const b=p.brand||'',q={...p,wd:p.wd??(wdOf[b]!=null?wdOf[b]:b),dk:BK.test(p.name)?'#1b1c1e':null};return finish(R[p.cat](q),p)};
 const dispose2=()=>{MODELS.disposeModels();geos.forEach(g=>g.dispose());geos.clear();G0.clear();mats.forEach(m=>m.dispose());mats.clear();texs.forEach(t=>t.dispose());texs.clear()};
-return{deviceModel:deviceModel2,disposeModels:dispose2,build:X,stripRun,kelvin:kel,types:R}})();
+return{deviceModel:deviceModel2,disposeModels:dispose2,build:X,stripRun,kelvin:kel,types:R,kit:{T,U,PI,DIN,K,mat,CL,tx,rr,brand,rect,circ,gear,outline,slab,box,cyl,lathe,ring,sph,tube,holed,print,screen,glow,led,ledRing,quad,mk,part,term,done,pivot,screw,dinBody,dinScrews,plate,f01,add,memo,seg7,opal,word,cord,lens,pack,upr,LV,board,plug2:typeof plug2=="undefined"?null:plug2}}})();
 if(MODELS2)({deviceModel,disposeModels}=MODELS2);
 // fitted LED profile of any length in millimetres: stripRun(1200).userData.set({on:1,level:.8,k:2700})
 var stripRun=MODELS2?.stripRun;
