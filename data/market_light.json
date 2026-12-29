@@ -1,0 +1,5459 @@
+[
+ {
+  "cat": "bulb",
+  "tier": "low",
+  "name": "Tapo L530E",
+  "brand": "TP-Link Tapo",
+  "price": 8.19,
+  "source": "Amazon.it",
+  "url": "https://www.amazon.it/dp/B08GDC99PX",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Cameretta o lampada da comodino a colori, con meno di 10 € e senza centralina.",
+   "en": "A child’s room or bedside lamp in colour, for under €10 and with no hub."
+  },
+  "limit": {
+   "it": "Ogni lampadina occupa un posto sul Wi-Fi: oltre una decina conviene Zigbee o Thread. Se spegni dal muro, sparisce dall’app.",
+   "en": "Each bulb takes a slot on the Wi-Fi: beyond ten or so, Zigbee or Thread is better. Turn it off at the wall and it drops out of the app."
+  },
+  "why": {
+   "it": "Chi vuole provare con una o due lampadine: è la più recensita vista su Amazon.it (29.899 voti).",
+   "en": "For someone who wants to try with one or two bulbs: the most reviewed one we saw on Amazon.it (29,899 ratings)."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "TP-Link Smart Home",
+   "url": "https://www.home-assistant.io/integrations/tplink/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 806,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": "E27",
+   "beam": null,
+   "w": 9,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "low",
+  "name": "LEDVANCE SMART+ Matter globo E27 1521 lm",
+  "brand": "LEDVANCE",
+  "price": 9.83,
+  "source": "Amazon.it",
+  "url": "https://www.amazon.it/dp/B0CT5Q2WTS",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter, Wi-Fi",
+  "radio": [
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Un solo punto luce al centro della stanza: 1521 lumen illuminano da soli una camera o una cucina piccola.",
+   "en": "A single light point in the middle of the room: 1,521 lumens can light a bedroom or small kitchen alone."
+  },
+  "limit": {
+   "it": "Il globo è grande: controlla che entri nel paralume. Usa il Wi-Fi, non Thread.",
+   "en": "The globe is large: check it fits inside the shade. It uses Wi-Fi, not Thread."
+  },
+  "why": {
+   "it": "Chi ha bisogno di tanta luce spendendo meno di 10 €.",
+   "en": "For someone who needs a lot of light for under €10."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 1521,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": "E27",
+   "beam": null,
+   "w": 14,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "low",
+  "name": "Shelly Multicolor Bulb E27 Gen3",
+  "brand": "Shelly",
+  "price": 9.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-multicolor-bulb-e27-gen3",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Fa anche da ponte Bluetooth: raccoglie i segnali dei sensori Shelly BLU vicini e li passa a casa.",
+   "en": "Also works as a Bluetooth bridge: it picks up nearby Shelly BLU sensors and passes them on to the home."
+  },
+  "limit": {
+   "it": "Il ponte funziona solo se l’interruttore a muro resta acceso.",
+   "en": "The bridge only works while the wall switch stays on."
+  },
+  "why": {
+   "it": "Chi ha già moduli Shelly e vuole una sola app.",
+   "en": "For a home that already has Shelly modules and wants one app."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 806,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": "E27",
+   "beam": null,
+   "w": 8.5,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "low",
+  "name": "WiZ A60 Whites E27",
+  "brand": "WiZ",
+  "price": 11.23,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/wiz_g2_whites_a60_e27-296700",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Soggiorno: bianco freddo di giorno, bianco caldo la sera, cambiato da solo a orario.",
+   "en": "Living room: cool white by day and warm white in the evening, changed by itself on a schedule."
+  },
+  "limit": {
+   "it": "Solo bianchi, niente colori. Serve il Wi-Fi a 2,4 GHz.",
+   "en": "Whites only, no colours. Needs 2.4 GHz Wi-Fi."
+  },
+  "why": {
+   "it": "Chi vuole bianco regolabile e controllo locale senza centralina.",
+   "en": "For adjustable white and local control without a hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "WiZ",
+   "url": "https://www.home-assistant.io/integrations/wiz/",
+   "class": "Local Push"
+  },
+  "dims": [
+   60,
+   119,
+   60
+  ],
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 810,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": false,
+   "cri": 80,
+   "socket": "E27",
+   "beam": null,
+   "w": 9,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "mid",
+  "name": "Nanoleaf Matter A60 E27",
+  "brand": "Nanoleaf",
+  "price": 15,
+  "source": "Nanoleaf EU",
+  "url": "https://nanoleaf.me/en-eu/products/nanoleaf-led-smart-bulbs",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter (Wi-Fi o Thread)",
+  "radio": [
+   "matter",
+   "wifi",
+   "thread"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Lampada a colori che entra in Apple Home, Google o Home Assistant inquadrando lo stesso codice Matter.",
+   "en": "A colour bulb that joins Apple Home, Google or Home Assistant with the same Matter code."
+  },
+  "limit": {
+   "it": "Esiste in versione Wi-Fi e in versione Thread: controlla quale stai comprando. La Thread vuole un border router.",
+   "en": "It comes in a Wi-Fi and a Thread version: check which one you buy. The Thread one needs a border router."
+  },
+  "why": {
+   "it": "Chi usa iPhone e vuole i colori a metà del prezzo Hue.",
+   "en": "For iPhone users who want colour at about half the Hue price."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router solo per la versione Thread",
+   "en": "Border router for the Thread version only"
+  },
+  "flags": {},
+  "list": 29.99,
+  "lamp": {
+   "lm": null,
+   "k": [
+    2200,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": "E27",
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "mid",
+  "name": "Aqara LED Bulb T2 E27 RGB",
+  "brand": "Aqara",
+  "price": 22.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-led-bulb-t2-e27",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Lampada principale di una camera: 1100 lumen e bianco che segue le ore del giorno.",
+   "en": "Main bedroom lamp: 1,100 lumens and a white that follows the time of day."
+  },
+  "limit": {
+   "it": "Si sceglie una radio alla volta, Zigbee o Thread: per passare all’altra va associata di nuovo.",
+   "en": "It runs one radio at a time, Zigbee or Thread: to switch you pair it again."
+  },
+  "why": {
+   "it": "Chi vuole una lampadina che va bene sia con la rete Zigbee di oggi sia con Thread.",
+   "en": "For someone who wants one bulb that fits both today’s Zigbee network and Thread."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1100,
+   "k": [
+    2000,
+    9000
+   ],
+   "color": true,
+   "cri": null,
+   "socket": "E27",
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "mid",
+  "name": "Philips Hue Essential A60 E27 (2 lampadine)",
+  "brand": "Philips Hue",
+  "price": 44.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-essential-a60-lampadina-smart-e27-806-lm-8-w-confezione-da-2/8720169392243",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth, Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "ble",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Due lampade da tavolo del soggiorno che cambiano scena insieme al telecomando Hue.",
+   "en": "Two living-room table lamps that change scene together with the Hue remote."
+  },
+  "limit": {
+   "it": "Parte da 2200 K e arriva a 806 lumen: la serie superiore scende a 1000 K e arriva a 1600.",
+   "en": "It starts at 2200 K and stops at 806 lumens: the higher range goes down to 1000 K and up to 1,600."
+  },
+  "why": {
+   "it": "Chi vuole entrare nel sistema Hue a circa 22 € a lampadina.",
+   "en": "For joining the Hue system at about €22 a bulb."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 806,
+   "k": [
+    2200,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": "E27",
+   "beam": null,
+   "w": 8,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "bulb",
+  "tier": "top",
+  "name": "Philips Hue White and color A67 E27 1600",
+  "brand": "Philips Hue",
+  "price": 79.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-a67-lampadina-connessa-e27-1600/8720169364226",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Portalampada E27",
+   "en": "E27 lamp holder"
+  },
+  "use": {
+   "it": "Lampada unica sopra il tavolo: 1600 lumen per cucinare, tono candela a cena.",
+   "en": "Single lamp above the table: 1,600 lumens for cooking, candle tone at dinner."
+  },
+  "limit": {
+   "it": "È alta 131 mm: nei paralumi stretti sporge. Costa circa quattro volte una Hue Essential.",
+   "en": "It is 131 mm tall and sticks out of narrow shades. About four times the price of a Hue Essential."
+  },
+  "why": {
+   "it": "Chi vuole la lampadina Hue più luminosa, dal bianco 1000 K al 20000 K.",
+   "en": "For the brightest Hue bulb here, from 1000 K to 20000 K white."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   67,
+   131,
+   67
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1600,
+   "k": [
+    1000,
+    20000
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": "E27",
+   "beam": null,
+   "w": 11.8,
+   "ip": null
+  }
+ },
+ {
+  "cat": "spot",
+  "tier": "low",
+  "name": "IKEA KAJPLATS GU10 575 lm",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/kajplats-lampadina-led-gu10-575-lumen-smart-spettro-bianco-50611442/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Portafaretto GU10, 230 V",
+   "en": "GU10 lamp holder, 230 V"
+  },
+  "use": {
+   "it": "Cambi sei faretti di cucina o bagno con circa 48 € e regoli intensità e tono di bianco.",
+   "en": "Swap six kitchen or bathroom spots for about €48 and set brightness and white tone."
+  },
+  "limit": {
+   "it": "Solo bianchi: la versione a colori costa 9,95 € e fa 470 lumen.",
+   "en": "Whites only: the colour version is €9.95 and gives 470 lumens."
+  },
+  "why": {
+   "it": "Chi ha tanti faretti: è il prezzo per lumen migliore tra quelli qui.",
+   "en": "For homes with many spots: the best price per lumen of the ones listed here."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Thread border router (antenna Thread sul Raspberry Pi o DIRIGERA)",
+   "en": "Thread border router (Thread radio on the Raspberry Pi, or DIRIGERA)"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 575,
+   "k": null,
+   "color": false,
+   "cri": null,
+   "socket": "GU10",
+   "beam": null,
+   "w": 5,
+   "ip": null
+  }
+ },
+ {
+  "cat": "spot",
+  "tier": "low",
+  "name": "WiZ GU10 Whites",
+  "brand": "WiZ",
+  "price": 12.25,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/wiz_g2_bianco_gu10-296704",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi"
+  ],
+  "power": {
+   "it": "Portafaretto GU10, 230 V",
+   "en": "GU10 lamp holder, 230 V"
+  },
+  "use": {
+   "it": "Uno o due faretti sopra un quadro o uno specchio, senza centralina.",
+   "en": "One or two spots over a picture or a mirror, with no hub."
+  },
+  "limit": {
+   "it": "Fa 350 lumen con fascio di 50°: per una stanza intera ne servono molti, tutti sul Wi-Fi.",
+   "en": "It gives 350 lumens in a 50° beam: a whole room needs many of them, all on the Wi-Fi."
+  },
+  "why": {
+   "it": "Chi deve cambiare pochi faretti.",
+   "en": "For changing only a few spots."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "WiZ",
+   "url": "https://www.home-assistant.io/integrations/wiz/",
+   "class": "Local Push"
+  },
+  "dims": [
+   50,
+   56,
+   50
+  ],
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 350,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": false,
+   "cri": 80,
+   "socket": "GU10",
+   "beam": 50,
+   "w": 5.5,
+   "ip": null
+  }
+ },
+ {
+  "cat": "spot",
+  "tier": "mid",
+  "name": "Aqara LED Bulb T2 GU10 RGB",
+  "brand": "Aqara",
+  "price": 21.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-led-bulb-t2-gu10",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Portafaretto GU10, 230 V",
+   "en": "GU10 lamp holder, 230 V"
+  },
+  "use": {
+   "it": "Faretti del bagno: luce da trucco la mattina, tono caldo e basso di notte.",
+   "en": "Bathroom spots: make-up light in the morning, low warm light at night."
+  },
+  "limit": {
+   "it": "450 lumen al massimo. Il bianco costa 18,99 €: i colori spesso non servono.",
+   "en": "450 lumens at most. The white version is €18.99: colours are often not needed."
+  },
+  "why": {
+   "it": "Chi ha una rete Zigbee o Thread e vuole i colori spendendo meno di Hue.",
+   "en": "For a Zigbee or Thread home that wants colour for less than Hue."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 450,
+   "k": [
+    2000,
+    9000
+   ],
+   "color": true,
+   "cri": null,
+   "socket": "GU10",
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "spot",
+  "tier": "mid",
+  "name": "Philips Hue Essential GU10 (3 faretti)",
+  "brand": "Philips Hue",
+  "price": 59.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-essential-gu10-faretto-spot-smart-345-lm-4-7-w-confezione-da-3/8721103055330",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth, Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "ble",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Portafaretto GU10, 230 V",
+   "en": "GU10 lamp holder, 230 V"
+  },
+  "use": {
+   "it": "Binario o tre faretti del corridoio che di notte si accendono al 5%.",
+   "en": "A track or three hallway spots that come on at 5% at night."
+  },
+  "limit": {
+   "it": "345 lumen l’uno: per il piano di lavoro della cucina ne servono di più.",
+   "en": "345 lumens each: a kitchen worktop needs more of them."
+  },
+  "why": {
+   "it": "Chi ha già Hue: 20 € a faretto invece di 53 €.",
+   "en": "For a home that already has Hue: €20 a spot instead of €53."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 345,
+   "k": [
+    2200,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": "GU10",
+   "beam": null,
+   "w": 4.7,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "spot",
+  "tier": "top",
+  "name": "Philips Hue White and color GU10 (3 faretti)",
+  "brand": "Philips Hue",
+  "price": 159.9,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-gu10-faretto-connesso-confezione-da-3/8720169229877",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Portafaretto GU10, 230 V",
+   "en": "GU10 lamp holder, 230 V"
+  },
+  "use": {
+   "it": "Soggiorno con faretti a soffitto e scene di colore coordinate con strisce e TV.",
+   "en": "Living room with ceiling spots and colour scenes matched to strips and TV."
+  },
+  "limit": {
+   "it": "53 € a faretto. Su un soffitto da dieci faretti sono oltre 500 €.",
+   "en": "€53 a spot. On a ceiling with ten spots that is over €500."
+  },
+  "why": {
+   "it": "Chi ha già le altre luci Hue della gamma alta e vuole la stessa resa.",
+   "en": "For homes with the rest of the higher Hue range that want the same look."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   50,
+   57,
+   50
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 400,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": "GU10",
+   "beam": null,
+   "w": 4.2,
+   "ip": null
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "low",
+  "name": "WiZ striscia LED 2 m",
+  "brand": "WiZ",
+  "price": 40.96,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/starter_kit_striscia_led_2m_wiz-296723",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi"
+  ],
+  "power": {
+   "it": "Presa di corrente, alimentatore incluso",
+   "en": "Mains socket, power supply included"
+  },
+  "use": {
+   "it": "Sotto i pensili della cucina o dietro il letto: 1600 lumen, quindi luce vera e non solo decorazione.",
+   "en": "Under kitchen cabinets or behind the bed: 1,600 lumens, so real light and not only decoration."
+  },
+  "limit": {
+   "it": "Tutta la striscia ha un solo colore alla volta. Due metri: la prolunga si compra a parte.",
+   "en": "The whole strip shows one colour at a time. Two metres: the extension is sold separately."
+  },
+  "why": {
+   "it": "Chi vuole una striscia luminosa senza centralina.",
+   "en": "For a bright strip with no hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "WiZ",
+   "url": "https://www.home-assistant.io/integrations/wiz/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 1600,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "low",
+  "name": "Govee H612C striscia RGBIC 10 m",
+  "brand": "Govee",
+  "price": 51.21,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/smart_light_striscia_led_rgbic_10_m_-444398",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth, Matter",
+  "radio": [
+   "wifi",
+   "ble",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Giro completo del controsoffitto di una stanza, con più colori insieme sulla stessa striscia.",
+   "en": "The full run of a dropped ceiling, with several colours at once on the same strip."
+  },
+  "limit": {
+   "it": "È luce d’atmosfera, non per leggere. Il controllo locale va acceso nell’app Govee.",
+   "en": "It is mood light, not for reading. Local control must be turned on in the Govee app."
+  },
+  "why": {
+   "it": "Chi vuole tanti metri a circa 5 € al metro.",
+   "en": "For many metres at about €5 a metre."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Govee lights local",
+   "url": "https://www.home-assistant.io/integrations/govee_light_local/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 36,
+   "ip": null
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "low",
+  "name": "tint striscia LED Color 5 m",
+  "brand": "Müller-Licht",
+  "price": 51.25,
+  "source": "Lampade.it",
+  "url": "https://www.lampade.it/p/muller-licht-tint-striscia-led-color-zigbee-bluetooth-5-metri-10036287.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Dietro il mobile TV o lungo il battiscopa, comandata dal Raspberry Pi senza passare dal Wi-Fi.",
+   "en": "Behind the TV unit or along the skirting, run by the Raspberry Pi without using the Wi-Fi."
+  },
+  "limit": {
+   "it": "È da interni (IP20) e serve per dare atmosfera: 8 W su cinque metri.",
+   "en": "Indoor only (IP20) and meant for mood: 8 W over five metres."
+  },
+  "why": {
+   "it": "Chi ha già l’antenna Zigbee e vuole cinque metri a prezzo basso.",
+   "en": "For a home that already has the Zigbee radio and wants five metres at a low price."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   5000,
+   11,
+   2
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 8,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "mid",
+  "name": "Philips Hue Essential striscia 5 m",
+  "brand": "Philips Hue",
+  "price": 59.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/striscia-led-striscia-led-essential-hue-5-m/8721103096388",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Luce dietro la testata del letto che si accende piano con la sveglia.",
+   "en": "Light behind the headboard that comes up slowly with the alarm."
+  },
+  "limit": {
+   "it": "Solo per interni (IP20). Per lavorare in cucina serve la più forte Flux.",
+   "en": "Indoor only (IP20). For working in the kitchen you need the stronger Flux."
+  },
+  "why": {
+   "it": "Chi ha il Bridge Hue: 12 € al metro invece di oltre 36 €.",
+   "en": "For a home with the Hue Bridge: €12 a metre instead of over €36."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   5000,
+   10,
+   2
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 15.3,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "mid",
+  "name": "Aqara LED Strip T2 3 m",
+  "brand": "Aqara",
+  "price": 65.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/prodotti-zigbee/10211-aqara-ls-l05d-striscia-led-zigbee-matter-thread-bluetooth-3m-t2-6978350354316.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter), Bluetooth",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Sopra i pensili o nella gola del soffitto: 18 zone che possono avere colori diversi.",
+   "en": "Above the wall units or in a ceiling cove: 18 zones that can have different colours."
+  },
+  "limit": {
+   "it": "Gli effetti a zone si usano dall’app Aqara; con Matter restano accensione, intensità e colore.",
+   "en": "The zone effects are used from the Aqara app; through Matter you keep on/off, brightness and colour."
+  },
+  "why": {
+   "it": "Chi vuole bianchi da 2000 a 9000 K senza legarsi a Hue.",
+   "en": "For whites from 2000 to 9000 K without being tied to Hue."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   3000,
+   14,
+   6
+  ],
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1750,
+   "k": [
+    2000,
+    9000
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 24,
+   "ip": null
+  }
+ },
+ {
+  "cat": "strip",
+  "tier": "top",
+  "name": "Philips Hue Flux ultra-luminosa 3 m",
+  "brand": "Philips Hue",
+  "price": 109.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/products/all-products",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Gola di cartongesso che illumina il soggiorno al posto del lampadario.",
+   "en": "A plasterboard cove that lights the living room instead of a chandelier."
+  },
+  "limit": {
+   "it": "36 € al metro: misura bene prima di ordinare. Prevedi un posto ventilato per l’alimentatore.",
+   "en": "€36 a metre: measure well before ordering. Plan a ventilated place for the power supply."
+  },
+  "why": {
+   "it": "Chi rifà il soffitto e vuole la striscia come luce principale.",
+   "en": "For someone redoing the ceiling who wants the strip as the main light."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "low",
+  "name": "EGLO connect Rovito-Z 30 cm",
+  "brand": "EGLO",
+  "price": 40.9,
+  "source": "Lampade.it",
+  "url": "https://www.lampade.it/p/eglo-connect-plafoniera-led-rovito-z-bianco-o-30-cm-10040970.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Corridoio o ripostiglio: spessa 3 cm, si accende con il sensore di movimento.",
+   "en": "Hallway or store room: 3 cm thick, it comes on with the motion sensor."
+  },
+  "limit": {
+   "it": "LED non sostituibile. 30 cm bastano per una stanza piccola, non per un soggiorno.",
+   "en": "The LED cannot be replaced. 30 cm suits a small room, not a living room."
+  },
+  "why": {
+   "it": "Chi vuole una plafoniera collegata a circa 40 €.",
+   "en": "For a connected ceiling light at about €40."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   300,
+   30,
+   300
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 13.9,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "low",
+  "name": "Govee H60A6 plafoniera",
+  "brand": "Govee",
+  "price": 87.13,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/smart_light_plafoniera_48_5_w_rgbw-427783",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth, Matter",
+  "radio": [
+   "wifi",
+   "ble",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Camera dei ragazzi: 4300 lumen per studiare e colori a zone per giocare.",
+   "en": "Kids’ room: 4,300 lumens to study and zoned colours to play."
+  },
+  "limit": {
+   "it": "L’interruttore a muro deve restare acceso. Il controllo locale va acceso nell’app Govee.",
+   "en": "The wall switch must stay on. Local control must be turned on in the Govee app."
+  },
+  "why": {
+   "it": "Chi vuole la luce più forte per euro in una stanza sola.",
+   "en": "For the most light per euro in a single room."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Govee lights local",
+   "url": "https://www.home-assistant.io/integrations/govee_light_local/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 4300,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 45,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "mid",
+  "name": "IKEA JETSTRÖM pannello 60x60",
+  "brand": "IKEA",
+  "price": 89.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/jetstroem-pannello-led-da-soffitto-smart-intensita-luminosa-regolabile-spettro-bianco-60536008/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Matter",
+  "radio": [
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Cucina o studio: 4600 lumen uniformi, senza ombre sul piano di lavoro.",
+   "en": "Kitchen or study: 4,600 even lumens, with no shadows on the worktop."
+  },
+  "limit": {
+   "it": "Il bianco più freddo è 4000 K e non ci sono colori.",
+   "en": "The coolest white is 4000 K and there are no colours."
+  },
+  "why": {
+   "it": "Chi vuole tanta luce bianca e un aspetto da pannello.",
+   "en": "For a lot of white light and a panel look."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   600,
+   600,
+   55
+  ],
+  "needs": {
+   "it": "Un controller Matter; IKEA indica DIRIGERA",
+   "en": "A Matter controller; IKEA names DIRIGERA"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 4600,
+   "k": [
+    2200,
+    4000
+   ],
+   "color": false,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 38,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "mid",
+  "name": "Philips Hue Devote M 42 cm",
+  "brand": "Philips Hue",
+  "price": 129.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/lampade-da-soffitto-plafoniera-sottile-devote-hue-m/8721103104717",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Camera da letto: luce piena al mattino, 10% ambra prima di dormire.",
+   "en": "Bedroom: full light in the morning, 10% amber before sleep."
+  },
+  "limit": {
+   "it": "Ha la messa a terra (classe I): serve il filo giallo-verde nel punto luce.",
+   "en": "It needs an earth connection (class I): the light point must have the yellow-green wire."
+  },
+  "why": {
+   "it": "Chi ha già Hue e vuole una plafoniera sottile a colori.",
+   "en": "For a Hue home that wants a slim colour ceiling light."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP21"
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "mid",
+  "name": "Aqara LED Ceiling Light T1M",
+  "brand": "Aqara",
+  "price": 149.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-led-ceiling-light-t1m",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Soggiorno: luce centrale bianca e anello laterale a colori che segnala, per esempio, il campanello.",
+   "en": "Living room: white centre light and a coloured side ring that can signal, for example, the doorbell."
+  },
+  "limit": {
+   "it": "Parla solo Zigbee. Prevedi una placca di fissaggio salda: è una lampada grande.",
+   "en": "It speaks Zigbee only. Plan a solid fixing plate: it is a large lamp."
+  },
+  "why": {
+   "it": "Chi guarda la resa dei colori: il produttore dichiara CRI oltre 90.",
+   "en": "For those who care about colour quality: the maker states a CRI above 90."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": true,
+   "cri": 90,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "mid",
+  "name": "Nanoleaf Skylight (3 pannelli)",
+  "brand": "Nanoleaf",
+  "price": 183.99,
+  "source": "Nanoleaf EU",
+  "url": "https://nanoleaf.me/en-eu/products/nanoleaf-skylight",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Matter, Thread border router",
+  "radio": [
+   "wifi",
+   "matter",
+   "thread"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Ingresso senza finestre: tre quadrati che imitano un lucernario e cambiano tono con le ore.",
+   "en": "A hallway with no windows: three squares that look like a skylight and change tone with the hours."
+  },
+  "limit": {
+   "it": "Si collega a un solo punto luce a 230 V, ma vanno fissati più pannelli: serve un soffitto piano. I 1400 lumen sono per pannello.",
+   "en": "It uses one 230 V light point, but several panels must be fixed: the ceiling must be flat. The 1,400 lumens are per panel."
+  },
+  "why": {
+   "it": "Chi vuole un effetto finestra; dentro c’è anche un border router Thread.",
+   "en": "For a window effect; it also has a Thread border router inside."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Nanoleaf",
+   "url": "https://www.home-assistant.io/integrations/nanoleaf/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "list": 229.99,
+  "lamp": {
+   "lm": 1400,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "top",
+  "name": "Philips Hue Surimu 120x30",
+  "brand": "Philips Hue",
+  "price": 309.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/plafoniera-pannello-rettangolare-surimu/8721103044556",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Sopra l’isola o il tavolo lungo: 4150 lumen su 120 cm, bianchi e colori.",
+   "en": "Above an island or a long table: 4,150 lumens over 120 cm, whites and colours."
+  },
+  "limit": {
+   "it": "Pesa 5,8 kg: va su soffitto pieno o su tasselli adatti al cartongesso.",
+   "en": "It weighs 5.8 kg: it needs a solid ceiling or plugs made for plasterboard."
+  },
+  "why": {
+   "it": "Chi vuole un pannello grande con i colori della gamma Hue.",
+   "en": "For a large panel with the colours of the Hue range."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 4150,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "ceil",
+  "tier": "top",
+  "name": "Philips Hue Ensis sospensione",
+  "brand": "Philips Hue",
+  "price": 489.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-lampadario-ensis/8719514343368",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dal punto luce a soffitto",
+   "en": "230 V, from the ceiling light point"
+  },
+  "use": {
+   "it": "Tavolo da pranzo: 130 cm di luce, la parte in alto e quella in basso si regolano da sole.",
+   "en": "Dining table: 130 cm of light, with the upward and downward parts set separately."
+  },
+  "limit": {
+   "it": "Va centrata sul tavolo: se il punto luce è spostato, serve una deviazione. Chiede la messa a terra.",
+   "en": "It must sit centred on the table: if the light point is off, it has to be moved. It needs an earth wire."
+  },
+  "why": {
+   "it": "Chi vuole una sospensione di design già collegata.",
+   "en": "For a design pendant that is already connected."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   1299,
+   90,
+   40
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 5500,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP20"
+  }
+ },
+ {
+  "cat": "down",
+  "tier": "low",
+  "name": "Nanoleaf Downlight Matter Wi-Fi",
+  "brand": "Nanoleaf",
+  "price": 24.99,
+  "source": "Nanoleaf EU",
+  "url": "https://nanoleaf.me/en-eu/products/nanoleaf-recessed-downlight",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "radio": [
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "230 V, nel controsoffitto",
+   "en": "230 V, in the dropped ceiling"
+  },
+  "use": {
+   "it": "Controsoffitto nuovo del corridoio: quattro faretti a colori con 100 €.",
+   "en": "A new dropped ceiling in the hallway: four colour downlights for €100."
+  },
+  "limit": {
+   "it": "Ogni faretto sta sul Wi-Fi: per tanti pezzi conviene Zigbee. Controlla il diametro del foro prima di tagliare.",
+   "en": "Each one sits on the Wi-Fi: for many pieces Zigbee is better. Check the hole size before cutting."
+  },
+  "why": {
+   "it": "Chi fa pochi faretti nuovi e vuole spendere poco.",
+   "en": "For a few new downlights on a small budget."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "down",
+  "tier": "low",
+  "name": "LEDVANCE SMART+ Orbis Downlight Slim 12 cm",
+  "brand": "LEDVANCE",
+  "price": 32.28,
+  "source": "Lampade.it",
+  "url": "https://www.lampade.it/p/ledvance-smart-wifi-orbis-downlight-slim-o-12-cm-6106581.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "cloud"
+  ],
+  "power": {
+   "it": "230 V, nel controsoffitto",
+   "en": "230 V, in the dropped ceiling"
+  },
+  "use": {
+   "it": "Controsoffitto basso: il corpo è alto solo 3,5 cm.",
+   "en": "A shallow dropped ceiling: the body is only 3.5 cm high."
+  },
+  "limit": {
+   "it": "Usa l’app LEDVANCE. Su Home Assistant non c’è un’integrazione ufficiale: per la nostra centralina scegline un altro.",
+   "en": "It uses the LEDVANCE app. Home Assistant has no official integration for it: pick another one for our hub."
+  },
+  "why": {
+   "it": "Chi vuole solo l’app del produttore e ha poco spazio sopra il soffitto.",
+   "en": "For someone happy with the maker’s app and with little space above the ceiling."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   120,
+   35,
+   120
+  ],
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": false,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 8,
+   "ip": null
+  }
+ },
+ {
+  "cat": "down",
+  "tier": "mid",
+  "name": "Aqara LED Downlight T2 4 pollici CCT",
+  "brand": "Aqara",
+  "price": 43.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/led-downlight-t2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, nel controsoffitto",
+   "en": "230 V, in the dropped ceiling"
+  },
+  "use": {
+   "it": "Bagno o cabina armadio: resa dei colori CRI 90, utile per trucco e vestiti.",
+   "en": "Bathroom or walk-in wardrobe: CRI 90 colour quality, useful for make-up and clothes."
+  },
+  "limit": {
+   "it": "Verifica foro e altezza libera sopra il soffitto. In bagno rispetta le distanze da vasca e doccia.",
+   "en": "Check the hole and the clear height above the ceiling. In a bathroom respect the distances from bath and shower."
+  },
+  "why": {
+   "it": "Chi vuole luce fedele e non ha bisogno dei colori.",
+   "en": "For true light without needing colours."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 750,
+   "k": null,
+   "color": false,
+   "cri": 90,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "down",
+  "tier": "mid",
+  "name": "Philips Hue Centura GU10",
+  "brand": "Philips Hue",
+  "price": 69.9,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-faretto-a-incasso-centura/8720169319158",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, nel controsoffitto",
+   "en": "230 V, in the dropped ceiling"
+  },
+  "use": {
+   "it": "Soggiorno: faretto orientabile verso una parete o una libreria.",
+   "en": "Living room: a spot you can aim at a wall or a bookcase."
+  },
+  "limit": {
+   "it": "Monta una GU10, quindi vuole più altezza di un modello sottile.",
+   "en": "It holds a GU10, so it needs more height than a slim model."
+  },
+  "why": {
+   "it": "Chi vuole poter cambiare la lampadina quando si guasta.",
+   "en": "For someone who wants to be able to change the bulb when it fails."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": "GU10",
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "down",
+  "tier": "top",
+  "name": "Philips Hue downlight sottile 90 mm",
+  "brand": "Philips Hue",
+  "price": 89.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-luce-da-incasso-sottile-da-90-mm/8721103109231",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth, Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "ble",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, nel controsoffitto",
+   "en": "230 V, in the dropped ceiling"
+  },
+  "use": {
+   "it": "Cucina e bagno: 1000 lumen l’uno, con soli 60 mm di profondità e IP44.",
+   "en": "Kitchen and bathroom: 1,000 lumens each, with only 60 mm of depth and IP44."
+  },
+  "limit": {
+   "it": "L’alimentatore è IP20: va fuori dalla zona degli schizzi. In confezione da 3 costano 83 € l’uno.",
+   "en": "The power supply is IP20: keep it out of the splash zone. In a pack of 3 they cost €83 each."
+  },
+  "why": {
+   "it": "Chi rifà il controsoffitto e vuole colori e bianchi della gamma alta.",
+   "en": "For a new dropped ceiling with the higher range’s colours and whites."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   90,
+   35,
+   90
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1000,
+   "k": [
+    1000,
+    20000
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": 11,
+   "ip": "IP44"
+  }
+ },
+ {
+  "cat": "lamp",
+  "tier": "low",
+  "name": "IKEA VARMBLIXT lampada smart 30 cm",
+  "brand": "IKEA",
+  "price": 49.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/varmblixt-lampada-da-tavolo-parete-a-led-intensita-luminosa-regolabile-smart-vetro-bianco-spettro-del-bianco-e-colore-70612940/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Mensola o parete: l’anello di vetro diventa ambra la sera e fa da luce notturna.",
+   "en": "Shelf or wall: the glass ring turns amber in the evening and works as a night light."
+  },
+  "limit": {
+   "it": "180 lumen: è un oggetto di atmosfera, non si legge con questa.",
+   "en": "180 lumens: it is a mood piece, not a reading lamp."
+  },
+  "why": {
+   "it": "Chi vuole una lampada bella e regalabile sotto i 50 €.",
+   "en": "For a good-looking, giftable lamp under €50."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Thread border router (antenna Thread sul Raspberry Pi o DIRIGERA)",
+   "en": "Thread border router (Thread radio on the Raspberry Pi, or DIRIGERA)"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 180,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 3,
+   "ip": null
+  }
+ },
+ {
+  "cat": "lamp",
+  "tier": "low",
+  "name": "Nanoleaf Matter Floor Lamp",
+  "brand": "Nanoleaf",
+  "price": 59.99,
+  "source": "Nanoleaf EU",
+  "url": "https://nanoleaf.me/en-eu/products/nanoleaf-floor-lamp",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "radio": [
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Angolo del soggiorno: 1,4 m di luce indiretta sulla parete quando guardi la TV.",
+   "en": "Living-room corner: 1.4 m of indirect light on the wall while you watch TV."
+  },
+  "limit": {
+   "it": "Illumina la parete, non il libro: per leggere serve un’altra lampada.",
+   "en": "It lights the wall, not the book: you need another lamp to read."
+  },
+  "why": {
+   "it": "Chi vuole una piantana a colori a basso costo.",
+   "en": "For a low-cost colour floor lamp."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "list": 79.99,
+  "lamp": {
+   "lm": null,
+   "k": [
+    2200,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": null
+  }
+ },
+ {
+  "cat": "lamp",
+  "tier": "mid",
+  "name": "Aqara Floor Lamp T1",
+  "brand": "Aqara",
+  "price": 99.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/floor-lamp-t1",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Dietro il divano: 1000 lumen indiretti che si abbassano quando parte il film.",
+   "en": "Behind the sofa: 1,000 indirect lumens that dim when the film starts."
+  },
+  "limit": {
+   "it": "Consuma 24 W alla massima potenza. Gli effetti animati si usano dall’app Aqara.",
+   "en": "It uses 24 W at full power. The animated effects are used from the Aqara app."
+  },
+  "why": {
+   "it": "Chi vuole una piantana che sta nella rete Zigbee o Thread e non sul Wi-Fi.",
+   "en": "For a floor lamp that sits on Zigbee or Thread and not on the Wi-Fi."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1000,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 24,
+   "ip": null
+  }
+ },
+ {
+  "cat": "lamp",
+  "tier": "mid",
+  "name": "Philips Hue Go portatile da tavolo",
+  "brand": "Philips Hue",
+  "price": 169.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-lampada-da-tavolo-portatile-hue-go-edizione-speciale/8719514448216",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria ricaricabile, base di ricarica",
+   "en": "Rechargeable battery, charging base"
+  },
+  "use": {
+   "it": "Cena sul balcone: la porti fuori e resta collegata alle scene di casa.",
+   "en": "Dinner on the balcony: take it outside and it stays linked to the home scenes."
+  },
+  "limit": {
+   "it": "IP54: regge gli schizzi, non va lasciata sotto la pioggia. Va rimessa in carica.",
+   "en": "IP54: it takes splashes, but don’t leave it in the rain. It must be recharged."
+  },
+  "why": {
+   "it": "Chi ha un balcone o un terrazzo senza presa.",
+   "en": "For a balcony or terrace with no socket."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   142,
+   350,
+   142
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 530,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP54"
+  }
+ },
+ {
+  "cat": "lamp",
+  "tier": "top",
+  "name": "Philips Hue Signe gradient da terra",
+  "brand": "Philips Hue",
+  "price": 339.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-lampada-da-terra-signe-gradient/8718696176269",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Ai lati della TV: più colori insieme, che seguono il film se c’è la Hue Sync Box.",
+   "en": "Beside the TV: several colours at once, following the film if there is a Hue Sync Box."
+  },
+  "limit": {
+   "it": "La sincronizzazione con la TV vuole anche Bridge e Sync Box, che costano a parte.",
+   "en": "Syncing with the TV also needs the Bridge and the Sync Box, sold separately."
+  },
+  "why": {
+   "it": "Chi vuole una piantana con 2550 lumen e colori sfumati.",
+   "en": "For a floor lamp with 2,550 lumens and blended colours."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   111,
+   1458,
+   111
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 2550,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": 29,
+   "ip": null
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "low",
+  "name": "LEDVANCE SMART+ Garden Pole Mini (3 pezzi)",
+  "brand": "LEDVANCE",
+  "price": 32.28,
+  "source": "Lampade.it",
+  "url": "https://www.lampade.it/p/ledvance-smart-wifi-garden-pole-mini-22-7cm-3x-6106480.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "cloud"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Fioriere del terrazzo: tre paletti alti 23 cm che si accendono al tramonto.",
+   "en": "Terrace planters: three 23 cm stakes that come on at sunset."
+  },
+  "limit": {
+   "it": "Usa l’app LEDVANCE; Home Assistant non ha un’integrazione ufficiale. Serve il Wi-Fi fuori.",
+   "en": "It uses the LEDVANCE app; Home Assistant has no official integration. You need Wi-Fi outside."
+  },
+  "why": {
+   "it": "Chi vuole un segno di luce sul balcone con poco.",
+   "en": "For a touch of light on the balcony at a low price."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   22,
+   227,
+   22
+  ],
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": 1.9,
+   "ip": null
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "low",
+  "name": "Nanoleaf Outdoor String Lights 15 m",
+  "brand": "Nanoleaf",
+  "price": 69.99,
+  "source": "Nanoleaf EU",
+  "url": "https://nanoleaf.me/en-eu/products/nanoleaf-outdoor-string-lights",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "radio": [
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "Presa da esterno",
+   "en": "Outdoor socket"
+  },
+  "use": {
+   "it": "Terrazzo d’estate: 15 metri di bulbi che si spengono da soli a mezzanotte.",
+   "en": "Summer terrace: 15 metres of bulbs that turn themselves off at midnight."
+  },
+  "limit": {
+   "it": "Serve una presa protetta all’esterno e un cavo teso a cui appendere i bulbi.",
+   "en": "It needs a protected outdoor socket and a taut wire to hang the bulbs from."
+  },
+  "why": {
+   "it": "Chi vuole la catena da terrazzo con bianchi e colori.",
+   "en": "For a terrace string with whites and colours."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "list": 99.99,
+  "lamp": {
+   "lm": null,
+   "k": [
+    2700,
+    6500
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP65"
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "low",
+  "name": "Govee H7093 faretti da esterno (2 pezzi)",
+  "brand": "Govee",
+  "price": 82.01,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/smart_light_faretto_a_led_per_esterni_esterno_rgbw_2_pezzi-427780",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth, Matter",
+  "radio": [
+   "wifi",
+   "ble",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa da esterno, spina Schuko",
+   "en": "Outdoor socket, Schuko plug"
+  },
+  "use": {
+   "it": "Due piante o una facciata illuminate dal basso, 700 lumen a faretto.",
+   "en": "Two plants or a façade lit from below, 700 lumens each."
+  },
+  "limit": {
+   "it": "I faretti sono IP67 ma la parte di alimentazione è IP44: va tenuta al riparo.",
+   "en": "The spots are IP67 but the power part is IP44: keep it sheltered."
+  },
+  "why": {
+   "it": "Chi ha un giardino e una presa fuori.",
+   "en": "For a garden with an outdoor socket."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Govee lights local",
+   "url": "https://www.home-assistant.io/integrations/govee_light_local/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {},
+  "lamp": {
+   "lm": 700,
+   "k": null,
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP67"
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "mid",
+  "name": "Philips Hue Impress applique",
+  "brand": "Philips Hue",
+  "price": 159.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-lampada-a-parete-da-esterno-impress/1742930P7",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, a parete",
+   "en": "230 V, on the wall"
+  },
+  "use": {
+   "it": "Ingresso della villetta: si accende al 30% di notte e al 100% quando arrivi.",
+   "en": "House entrance: 30% at night and 100% when you arrive."
+  },
+  "limit": {
+   "it": "IP44: va bene a parete, non dove prende getti d’acqua. Fuori il segnale Zigbee cala: verifica prima.",
+   "en": "IP44: fine on a wall, not where it gets water jets. Zigbee is weaker outside: test first."
+  },
+  "why": {
+   "it": "Chi vuole la luce dell’ingresso nelle stesse scene di casa.",
+   "en": "For an entrance light in the same scenes as the home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   120,
+   240,
+   141
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1180,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": 8,
+   "ip": "IP44"
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "mid",
+  "name": "Aqara Permanent Outdoor Lights H1 15 m",
+  "brand": "Aqara",
+  "price": 189.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/permanent-outdoor-lights-h1",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa da esterno",
+   "en": "Outdoor socket"
+  },
+  "use": {
+   "it": "Sotto la gronda: luce bianca tutto l’anno, colori a Natale senza salire sulla scala.",
+   "en": "Under the eaves: white light all year, colours at Christmas without climbing a ladder."
+  },
+  "limit": {
+   "it": "In condominio la facciata è parte comune: chiedi prima all’amministratore.",
+   "en": "In a block of flats the façade is shared: ask the building manager first."
+  },
+  "why": {
+   "it": "Chi ha una casa indipendente.",
+   "en": "For a detached house."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": null,
+   "k": [
+    2000,
+    9000
+   ],
+   "color": true,
+   "cri": null,
+   "socket": null,
+   "beam": null,
+   "w": null,
+   "ip": "IP65"
+  }
+ },
+ {
+  "cat": "outl",
+  "tier": "top",
+  "name": "Philips Hue Lily (3 faretti da giardino)",
+  "brand": "Philips Hue",
+  "price": 359.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-and-color-ambiance-faretto-per-esterni-lily/1741430P7",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa da esterno, bassa tensione ai faretti",
+   "en": "Outdoor socket, low voltage to the spots"
+  },
+  "use": {
+   "it": "Tre alberi illuminati dal basso, con colori per le feste e bianco caldo per tutti i giorni.",
+   "en": "Three trees lit from below, with colours for parties and warm white every day."
+  },
+  "limit": {
+   "it": "I cavi vanno posati e protetti nel terreno; altri faretti si aggiungono fino al limite dell’alimentatore.",
+   "en": "The cables must be laid and protected in the ground; more spots can be added up to the power supply’s limit."
+  },
+  "why": {
+   "it": "Chi cura il giardino e ha già Hue in casa.",
+   "en": "For a well-kept garden in a Hue home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {},
+  "lamp": {
+   "lm": 1770,
+   "k": [
+    2000,
+    6500
+   ],
+   "color": true,
+   "cri": 80,
+   "socket": null,
+   "beam": null,
+   "w": 8,
+   "ip": "IP65"
+  }
+ },
+ {
+  "cat": "dim",
+  "tier": "low",
+  "name": "Sunricher micro dimmer Zigbee 150 W",
+  "brand": "Sunricher",
+  "price": 17.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/french-days/9264-sunricher-micro-dimmer-intelligente-zigbee-con-o-senza-neutro.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Rende regolabile il lampadario che hai già, dietro al pulsante che hai già.",
+   "en": "Makes the chandelier you already have dimmable, behind the button you already have."
+  },
+  "limit": {
+   "it": "Senza neutro e sotto i 20 W serve un bypass. Massimo 150 W, lampade dimmerabili.",
+   "en": "Without a neutral and below 20 W it needs a bypass. 150 W at most, dimmable lamps."
+  },
+  "why": {
+   "it": "Chi ha scatole strette: misura solo 43 x 21 x 15 mm.",
+   "en": "For tight wall boxes: it measures only 43 x 21 x 15 mm."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   43,
+   21,
+   15
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "low",
+  "name": "SONOFF MINI-ZBDIM",
+  "brand": "SONOFF",
+  "price": 23.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/modulo-zigbee/8746-sonoff-modulo-dimmer-zigbee-con-misurazione-del-consumo-energetico-extreme-mini-zbdim.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Luce della camera regolata dal letto, con il consumo misurato.",
+   "en": "Bedroom light dimmed from bed, with its consumption measured."
+  },
+  "limit": {
+   "it": "Il limite è 2 A. Le lampade devono essere dimmerabili.",
+   "en": "The limit is 2 A. The lamps must be dimmable."
+  },
+  "why": {
+   "it": "Chi vuole dimmer e misura dei consumi sulla rete Zigbee.",
+   "en": "For a dimmer with metering on the Zigbee network."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   45,
+   39,
+   17
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "mid",
+  "name": "IKEA DUBBELKISEL driver 30 W",
+  "brand": "IKEA",
+  "price": 20,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/dubbelkisel-driver-per-controllo-wireless-smart-bianco-50609444/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, nel mobile",
+   "en": "230 V, inside the cabinet"
+  },
+  "use": {
+   "it": "Barre LED IKEA sotto i pensili: si accendono quando entri in cucina.",
+   "en": "IKEA LED bars under the wall units: they come on when you walk into the kitchen."
+  },
+  "limit": {
+   "it": "Alimenta luci LED IKEA compatibili fino a 30 W, non lampade a 230 V.",
+   "en": "It powers compatible IKEA LED lights up to 30 W, not 230 V lamps."
+  },
+  "why": {
+   "it": "Chi ha una cucina IKEA.",
+   "en": "For an IKEA kitchen."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   205,
+   55,
+   18
+  ],
+  "needs": {
+   "it": "Thread border router (antenna Thread sul Raspberry Pi o DIRIGERA)",
+   "en": "Thread border router (Thread radio on the Raspberry Pi, or DIRIGERA)"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "mid",
+  "name": "Shelly Dimmer 0/1-10V PM Gen4",
+  "brand": "Shelly",
+  "price": 28.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-dimmer-0-1-10v-pm-gen4",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter, Bluetooth",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Pannelli da ufficio o strisce con driver 0-10 V: accende, regola e misura.",
+   "en": "Office panels or strips with a 0-10 V driver: it switches, dims and meters."
+  },
+  "limit": {
+   "it": "Serve un driver con ingresso 0-10 V o 1-10 V: con lampadine normali non regola nulla.",
+   "en": "It needs a driver with a 0-10 V or 1-10 V input: it cannot dim ordinary bulbs."
+  },
+  "why": {
+   "it": "Chi fa studi, negozi o gole LED con driver a parte.",
+   "en": "For studios, shops or LED coves with a separate driver."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "mid",
+  "name": "Shelly Dimmer Gen4",
+  "brand": "Shelly",
+  "price": 39.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-dimmer-gen4",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter, Bluetooth",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Soggiorno: tieni premuto il pulsante e la luce scende al livello che vuoi.",
+   "en": "Living room: hold the button and the light goes down to the level you want."
+  },
+  "limit": {
+   "it": "Senza neutro e sotto i 20 W serve il bypass Shelly (4,90 €). Il 29 dicembre risultava esaurito sul sito.",
+   "en": "Without a neutral and below 20 W it needs the Shelly bypass (€4.90). On 29 December it was out of stock on the site."
+  },
+  "why": {
+   "it": "Chi vuole poter scegliere tra Wi-Fi e Zigbee con lo stesso modulo.",
+   "en": "For the choice between Wi-Fi and Zigbee in one module."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "top",
+  "name": "BTicino Living Now K4411C",
+  "brand": "BTicino",
+  "price": 73.31,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-K4411C",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Zigbee, app Home + Control",
+  "radio": [
+   "zigbee",
+   "cloud"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Sostituisce l’interruttore: stessa placca Living Now, luce regolabile dall’app.",
+   "en": "Replaces the switch: same Living Now plate, light dimmable from the app."
+  },
+  "limit": {
+   "it": "Vuole il neutro e il gateway BTicino. Su Home Assistant passa dal cloud Netatmo. Massimo 150 W.",
+   "en": "It needs a neutral and the BTicino gateway. In Home Assistant it goes through the Netatmo cloud. 150 W at most."
+  },
+  "why": {
+   "it": "Chi ha già le placche Living Now e non vuole vedere moduli diversi.",
+   "en": "For a home with Living Now plates that wants everything to match."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Gateway BTicino with Netatmo",
+   "en": "BTicino with Netatmo gateway"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "pro",
+  "name": "Shelly DALI Dimmer Gen3",
+  "brand": "Shelly",
+  "price": 44.07,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/dimmer_shelly_dali_gen3-395013",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, DALI",
+  "radio": [
+   "wifi",
+   "ble",
+   "bus"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Luci con driver DALI di uno studio o di una casa di pregio, comandate dal Raspberry Pi.",
+   "en": "Lights with DALI drivers in a studio or a high-end home, run from the Raspberry Pi."
+  },
+  "limit": {
+   "it": "Comanda i driver DALI collegati tutti insieme, non uno per uno.",
+   "en": "It drives the connected DALI drivers together, not one by one."
+  },
+  "why": {
+   "it": "Chi ha già i driver DALI e vuole collegarli senza rifare l’impianto.",
+   "en": "For existing DALI drivers that need connecting without rewiring."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   42,
+   37,
+   17
+  ],
+  "needs": {
+   "it": "Driver LED con ingresso DALI",
+   "en": "LED driver with DALI input"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "dim",
+  "tier": "pro",
+  "name": "Casambi TRDO dimmer LED 4 canali",
+  "brand": "TRDO",
+  "price": 109.69,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/dimmer_led_pwm_cv_4_canali_casambi-399754",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Casambi (Bluetooth mesh)",
+  "radio": [
+   "ble"
+  ],
+  "power": {
+   "it": "12-24 V, dopo l’alimentatore LED",
+   "en": "12-24 V, after the LED power supply"
+  },
+  "use": {
+   "it": "Negozio o villa con strisce a 24 V: quattro canali, fino a 144 W, senza cavi di comando.",
+   "en": "Shop or villa with 24 V strips: four channels, up to 144 W, with no control wires."
+  },
+  "limit": {
+   "it": "Casambi è un sistema a sé: su Home Assistant non c’è un’integrazione ufficiale. L’alimentatore è a parte.",
+   "en": "Casambi is its own system: Home Assistant has no official integration. The power supply is separate."
+  },
+  "why": {
+   "it": "Chi segue progetti di luce con un lighting designer.",
+   "en": "For lighting projects done with a lighting designer."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   73,
+   30,
+   18
+  ],
+  "needs": {
+   "it": "Alimentatore LED 12-24 V",
+   "en": "12-24 V LED power supply"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "light",
+  "tier": "low",
+  "name": "Shelly i4 Gen4",
+  "brand": "Shelly",
+  "price": 16.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-i4-gen4",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter, Bluetooth",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Quattro pulsanti normali diventano comandi: uno per «esco», uno per le tapparelle, uno per le luci.",
+   "en": "Four ordinary buttons become commands: one for “leaving”, one for shutters, one for lights."
+  },
+  "limit": {
+   "it": "Non accende direttamente un carico: manda solo il comando ad altri moduli.",
+   "en": "It does not switch a load itself: it only sends the command to other modules."
+  },
+  "why": {
+   "it": "Chi vuole tenere placche e pulsanti che ha già.",
+   "en": "For keeping the plates and buttons already on the wall."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   42,
+   37,
+   15
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "light",
+  "tier": "mid",
+  "name": "Aqara Dual Relay Module T2",
+  "brand": "Aqara",
+  "price": 36.9,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/smart-module/6749-aqara-micromodulo-doppio-on-off-zigbee-30-t2-dcm-k01-6970504218635.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Doppio interruttore con un solo modulo: lampadario e faretti separati, più i consumi.",
+   "en": "A double switch with one module: chandelier and spots apart, plus metering."
+  },
+  "limit": {
+   "it": "Con i LED il limite è 1 A (250 W) per la scheda. È spesso 24 mm: verifica la scatola.",
+   "en": "With LEDs the sheet’s limit is 1 A (250 W). It is 24 mm thick: check the box."
+  },
+  "why": {
+   "it": "Chi ha una rete Zigbee e due luci sulla stessa scatola.",
+   "en": "For a Zigbee home with two lights on one box."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   48,
+   46,
+   24
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "light",
+  "tier": "mid",
+  "name": "Shelly 2L Gen4",
+  "brand": "Shelly",
+  "price": 38.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-2l-gen4",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter, Bluetooth",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Case anni ’60-’80 senza neutro nella scatola: due luci collegate senza tirare fili nuovi.",
+   "en": "Homes from the ’60s to ’80s with no neutral in the box: two lights connected without new wires."
+  },
+  "limit": {
+   "it": "Senza neutro c’è un carico minimo: sotto quello serve lo Shelly Bypass.",
+   "en": "Without a neutral there is a minimum load: below it you need the Shelly Bypass."
+  },
+  "why": {
+   "it": "Chi ha due luci e solo la fase nella scatola.",
+   "en": "For two lights and only a live wire in the box."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   42,
+   41,
+   16
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "light",
+  "tier": "pro",
+  "name": "Shelly Pro 2",
+  "brand": "Shelly",
+  "price": 70.21,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/objets-communicants/6003-shelly-modulo-per-guida-din-a-2-canali-wi-fi-shelly-pro-2-contatto-pulito-3800235268025.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ethernet, Wi-Fi",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, nel quadro elettrico",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Due linee luce comandate dal quadro, via cavo di rete: nessuna scatola da aprire nelle stanze.",
+   "en": "Two lighting lines run from the consumer unit over a network cable: no boxes to open in the rooms."
+  },
+  "limit": {
+   "it": "Serve posto sulla guida DIN e una linea separata per ogni gruppo di luci.",
+   "en": "It needs room on the DIN rail and a separate line for each group of lights."
+  },
+  "why": {
+   "it": "Chi rifà il quadro e vuole un collegamento via cavo.",
+   "en": "For a new consumer unit with a wired connection."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "low",
+  "name": "IKEA BILRESA doppio pulsante",
+  "brand": "IKEA",
+  "price": 6.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/bilresa-telecomando-bianco-smart-doppio-pulsante-70617872/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "2 batterie AAA, vendute a parte",
+   "en": "2 AAA batteries, sold separately"
+  },
+  "use": {
+   "it": "Comodino: un tocco spegne tutta la casa, l’altro accende la luce del corridoio.",
+   "en": "Bedside: one press turns off the whole home, the other lights the hallway."
+  },
+  "limit": {
+   "it": "Batterie non incluse. Serve un border router Thread sempre acceso.",
+   "en": "Batteries not included. It needs a Thread border router that is always on."
+  },
+  "why": {
+   "it": "Chi vuole un pulsante in ogni stanza con meno di 7 € l’uno.",
+   "en": "For a button in every room at under €7 each."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   40,
+   70,
+   19
+  ],
+  "needs": {
+   "it": "Thread border router (antenna Thread sul Raspberry Pi o DIRIGERA)",
+   "en": "Thread border router (Thread radio on the Raspberry Pi, or DIRIGERA)"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "low",
+  "name": "IKEA BILRESA rotella",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/bilresa-telecomando-bianco-smart-rotella-di-scorrimento-90617456/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "2 batterie AAA, vendute a parte",
+   "en": "2 AAA batteries, sold separately"
+  },
+  "use": {
+   "it": "Bracciolo del divano: giri la rotella e la luce scende, tre gruppi di luci in un comando.",
+   "en": "Sofa arm: turn the wheel and the light dims, three groups of lights in one remote."
+  },
+  "limit": {
+   "it": "Batterie non incluse. Prima di venderlo prova la rotella con la tua versione di Home Assistant.",
+   "en": "Batteries not included. Before selling it, test the wheel with your Home Assistant version."
+  },
+  "why": {
+   "it": "Chi regola spesso l’intensità.",
+   "en": "For someone who dims often."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Thread border router (antenna Thread sul Raspberry Pi o DIRIGERA)",
+   "en": "Thread border router (Thread radio on the Raspberry Pi, or DIRIGERA)"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "low",
+  "name": "Aqara Wireless Mini Switch",
+  "brand": "Aqara",
+  "price": 17.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-wireless-mini-switch",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria a bottone",
+   "en": "Coin battery"
+  },
+  "use": {
+   "it": "Campanello interno o pulsante di aiuto accanto al letto di un anziano.",
+   "en": "Indoor bell or a help button beside an older person’s bed."
+  },
+  "limit": {
+   "it": "Un solo pulsante: singolo, doppio o lungo. Non sostituisce un telesoccorso.",
+   "en": "One button: single, double or long press. It does not replace a medical alarm service."
+  },
+  "why": {
+   "it": "Chi vuole un pulsante piccolo che si attacca ovunque.",
+   "en": "For a small button that sticks anywhere."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   45,
+   45,
+   12
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "mid",
+  "name": "Shelly BLU RC Button 4 ZB",
+  "brand": "Shelly",
+  "price": 18.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-blu-rc-button-4-zb",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth, Zigbee",
+  "radio": [
+   "ble",
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria CR2032",
+   "en": "CR2032 battery"
+  },
+  "use": {
+   "it": "Telecomando con quattro scene, che torna su un supporto magnetico accanto alla porta.",
+   "en": "A four-scene remote that snaps back on a magnetic holder by the door."
+  },
+  "limit": {
+   "it": "In Bluetooth deve sentirlo il Raspberry Pi o un modulo Shelly vicino.",
+   "en": "Over Bluetooth it must be within range of the Raspberry Pi or a nearby Shelly module."
+  },
+  "why": {
+   "it": "Chi ha già Shelly in casa.",
+   "en": "For a home that already has Shelly."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "BTHome",
+   "url": "https://www.home-assistant.io/integrations/bthome/",
+   "class": "Local Push"
+  },
+  "dims": [
+   30,
+   65,
+   13
+  ],
+  "needs": {
+   "it": "Bluetooth o Zigbee sul Raspberry Pi",
+   "en": "Bluetooth or Zigbee on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "mid",
+  "name": "SONOFF Orb SNZB-01M",
+  "brand": "SONOFF",
+  "price": 19.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/prodotti-zigbee/8681-sonoff-snzb-01m-orb-4-in-1-telecomando-zigbee-a-4-pulsanti-interruttore-a-parete.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria a bottone",
+   "en": "Coin battery"
+  },
+  "use": {
+   "it": "Accanto alla porta: uscita, rientro, cinema, notte su quattro tasti.",
+   "en": "By the door: leave, return, film, night on four keys."
+  },
+  "limit": {
+   "it": "I tasti non hanno scritte: aggiungi un’etichetta per gli ospiti.",
+   "en": "The keys have no text: add a label for guests."
+  },
+  "why": {
+   "it": "Chi vuole quattro scene su Zigbee in 45 mm.",
+   "en": "For four Zigbee scenes in 45 mm."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": [
+   45,
+   45,
+   12
+  ],
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "mid",
+  "name": "Philips Hue Dimmer switch",
+  "brand": "Philips Hue",
+  "price": 21.9,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-hue-dimmer-switch-ultimo-modello/8719514274617",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria CR2032",
+   "en": "CR2032 battery"
+  },
+  "use": {
+   "it": "Si incolla accanto alla porta: accende, regola e cambia scena come un interruttore vero.",
+   "en": "Sticks beside the door: turns on, dims and changes scene like a real switch."
+  },
+  "limit": {
+   "it": "Non comanda i 230 V: l’interruttore vecchio va lasciato acceso o coperto.",
+   "en": "It does not switch 230 V: the old switch must stay on or be covered."
+  },
+  "why": {
+   "it": "Chi vuole un comando che capiscono anche nonni e ospiti.",
+   "en": "For a control that grandparents and guests understand."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "mid",
+  "name": "Aqara Cube T1 Pro",
+  "brand": "Aqara",
+  "price": 22.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-cube-t1-pro",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria, fino a 2 anni",
+   "en": "Battery, up to 2 years"
+  },
+  "use": {
+   "it": "Sul tavolino: lo ruoti per il volume, lo giri su una faccia per una scena.",
+   "en": "On the coffee table: rotate it for volume, flip it to a face for a scene."
+  },
+  "limit": {
+   "it": "Va spiegato: chi non lo conosce non sa cosa fa. Non usarlo come unico comando.",
+   "en": "It needs explaining: guests won’t know what it does. Don’t make it the only control."
+  },
+  "why": {
+   "it": "Chi ama gli oggetti insoliti.",
+   "en": "For someone who likes unusual objects."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "btn",
+  "tier": "top",
+  "name": "Philips Hue Tap dial switch",
+  "brand": "Philips Hue",
+  "price": 49.9,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-tap-dial-switch/8719514440999",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "radio": [
+   "zigbee",
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria CR2032",
+   "en": "CR2032 battery"
+  },
+  "use": {
+   "it": "Soggiorno: quattro tasti per tre stanze o una zona, la ghiera regola l’intensità con un gesto.",
+   "en": "Living room: four keys for up to three rooms or a zone, and the dial dims in one move."
+  },
+  "limit": {
+   "it": "È il pulsante più caro qui. Pila CR2032, circa due anni secondo il produttore.",
+   "en": "The dearest button here. CR2032 battery, about two years according to the maker."
+  },
+  "why": {
+   "it": "Chi vuole il comando più comodo da usare al buio.",
+   "en": "For the easiest control to use in the dark."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "low",
+  "name": "Shelly BLU Wall Switch 4 ZB",
+  "brand": "Shelly",
+  "price": 18.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-blu-wall-switch-4-zb-standalone",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth, Zigbee",
+  "radio": [
+   "ble",
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria CR2032",
+   "en": "CR2032 battery"
+  },
+  "use": {
+   "it": "Aggiungi un comando a quattro tasti dove non c’è la scatola, senza rompere il muro.",
+   "en": "Add a four-key control where there is no wall box, without breaking the wall."
+  },
+  "limit": {
+   "it": "È senza fili: comanda moduli o lampadine collegati, non i 230 V.",
+   "en": "It is wireless: it drives connected modules or bulbs, not 230 V."
+  },
+  "why": {
+   "it": "Chi vuole un secondo punto di comando in affitto.",
+   "en": "For a second control point in a rented home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "BTHome",
+   "url": "https://www.home-assistant.io/integrations/bthome/",
+   "class": "Local Push"
+  },
+  "dims": [
+   46,
+   46,
+   13
+  ],
+  "needs": {
+   "it": "Bluetooth o Zigbee sul Raspberry Pi",
+   "en": "Bluetooth or Zigbee on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "mid",
+  "name": "Aqara Light Switch H2 EU",
+  "brand": "Aqara",
+  "price": 41.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-light-switch-h2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Interruttore completo: un tasto per la luce, l’altro libero per una scena.",
+   "en": "A complete switch: one key for the light, the other free for a scene."
+  },
+  "limit": {
+   "it": "Formato 55 mm da scatola tonda: nella 503 italiana serve un adattatore o una scatola nuova.",
+   "en": "55 mm format for round boxes: an Italian 503 box needs an adapter or a new box."
+  },
+  "why": {
+   "it": "Chi ristruttura e può scegliere le scatole, con o senza neutro.",
+   "en": "For a renovation where you can choose the boxes, with or without a neutral."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "mid",
+  "name": "Philips Hue modulo per interruttore",
+  "brand": "Philips Hue",
+  "price": 44.99,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-modulo-interruttore-a-parete-cablato-per-luci-intelligenti-confezione-da-1/8721103140494",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "L’interruttore che hai già comanda le lampadine Hue, che così restano sempre alimentate.",
+   "en": "The switch you already have controls the Hue bulbs, which then always stay powered."
+  },
+  "limit": {
+   "it": "Serve solo con lampadine connesse: non accende luci normali.",
+   "en": "It only works with connected bulbs: it does not switch ordinary lights."
+  },
+  "why": {
+   "it": "Chi ha lampadine Hue e in famiglia spegne sempre dal muro.",
+   "en": "For homes with Hue bulbs where someone always uses the wall switch."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push",
+   "note": {
+    "it": "Integrazione locale tramite Hue Bridge. Senza Bridge la lampada entra come dispositivo Zigbee.",
+    "en": "Local integration through the Hue Bridge. Without the Bridge the lamp joins as a Zigbee device."
+   }
+  },
+  "dims": [
+   41,
+   37,
+   15
+  ],
+  "needs": {
+   "it": "Hue Bridge o antenna Zigbee sul Raspberry Pi",
+   "en": "Hue Bridge or a Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "mid",
+  "name": "Aqara Dimmer Switch H2 EU",
+  "brand": "Aqara",
+  "price": 49.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-dimmer-switch-h2-eu",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Camera: giri la manopola e la luce si regola anche se la rete è spenta.",
+   "en": "Bedroom: turn the knob and the light dims even when the network is down."
+  },
+  "limit": {
+   "it": "Formato 55 mm, non placca italiana. Lampade dimmerabili. Il minimo si regola dall’app Aqara in Zigbee.",
+   "en": "55 mm format, not an Italian plate. Dimmable lamps. The minimum is set in the Aqara app over Zigbee."
+  },
+  "why": {
+   "it": "Chi vuole una manopola vera e non ha il neutro.",
+   "en": "For a real knob in a box without a neutral."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "top",
+  "name": "BTicino Living Now K4003CW senza fili",
+  "brand": "BTicino",
+  "price": 79.61,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-K4003CW",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, app Home + Control",
+  "radio": [
+   "zigbee",
+   "cloud"
+  ],
+  "power": {
+   "it": "Batteria CR2032, fino a 8 anni",
+   "en": "CR2032 battery, up to 8 years"
+  },
+  "use": {
+   "it": "Comando in più accanto al letto, con la stessa placca degli altri e senza tracce.",
+   "en": "An extra control by the bed, with the same plate as the others and no chasing."
+  },
+  "limit": {
+   "it": "Funziona con i dispositivi BTicino connessi e il loro gateway, non con altre marche.",
+   "en": "It works with BTicino connected devices and their gateway, not with other brands."
+  },
+  "why": {
+   "it": "Chi ha Living Now e vuole lo stesso stile ovunque.",
+   "en": "For a Living Now home that wants the same style everywhere."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling",
+   "note": {
+    "it": "Passa dal cloud Netatmo: il pulsante comanda le luci BTicino, non le automazioni di Home Assistant in locale.",
+    "en": "It goes through the Netatmo cloud: the button drives BTicino lights, not local Home Assistant automations."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Gateway BTicino with Netatmo",
+   "en": "BTicino with Netatmo gateway"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "sw",
+  "tier": "top",
+  "name": "Aqara Display Switch V1",
+  "brand": "Aqara",
+  "price": 119.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/luci-smart/7635-aqara-interruttore-zigbee-a-2-canali-con-display-e-4-pulsanti-aqara-display-switch-v1-ws-k02d.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Ingresso: due luci, quattro tasti e un piccolo schermo da 2 pollici.",
+   "en": "Entrance: two lights, four keys and a small 2-inch screen."
+  },
+  "limit": {
+   "it": "Vuole il neutro ed è profondo 42 mm. Le schermate si preparano con un hub Aqara.",
+   "en": "It needs a neutral and is 42 mm deep. The screens are set up with an Aqara hub."
+  },
+  "why": {
+   "it": "Chi vuole un interruttore che mostra le scene, senza un tablet.",
+   "en": "For a switch that shows the scenes, without a tablet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Con ZHA o Zigbee2MQTT verifica quali funzioni dello schermo restano.",
+    "en": "With ZHA or Zigbee2MQTT check which screen functions remain."
+   }
+  },
+  "dims": [
+   86,
+   86,
+   42
+  ],
+  "needs": {
+   "it": "Hub Aqara per lo schermo",
+   "en": "Aqara hub for the screen"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "low",
+  "name": "SONOFF NSPanel",
+  "brand": "SONOFF",
+  "price": 52.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/objets-connectes/6627-sonoff-interruttore-a-parete-intelligente-nspanel-bianco.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Corridoio: due interruttori, temperatura e scene in uno schermo da 3,5 pollici.",
+   "en": "Hallway: two switches, temperature and scenes on a 3.5-inch screen."
+  },
+  "limit": {
+   "it": "Per usarlo bene con Home Assistant va riprogrammato con ESPHome: è un lavoro tecnico e può far perdere la garanzia.",
+   "en": "To use it well with Home Assistant it must be reflashed with ESPHome: technical work that may void the warranty."
+  },
+  "why": {
+   "it": "Chi vuole il pannello più economico e sa metterci le mani.",
+   "en": "For the cheapest panel, if you can work on it."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "ESPHome",
+   "url": "https://www.home-assistant.io/integrations/esphome/",
+   "class": "Local Push",
+   "note": {
+    "it": "Serve il firmware ESPHome, non quello di fabbrica.",
+    "en": "It needs ESPHome firmware, not the factory one."
+   }
+  },
+  "dims": [
+   86,
+   86,
+   42
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "mid",
+  "name": "SONOFF NSPanel Pro 120",
+  "brand": "SONOFF",
+  "price": 103.9,
+  "source": "berrybase.de (in italiano)",
+  "url": "https://www.berrybase.de/it/sonoff-nspanel-pro-120-weiss",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Zigbee",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Soggiorno: luci, tapparelle e citofono su uno schermo da 4,7 pollici, con Zigbee dentro.",
+   "en": "Living room: lights, shutters and intercom on a 4.7-inch screen, with Zigbee inside."
+  },
+  "limit": {
+   "it": "Il formato 120 non è fatto per la scatola 503 italiana. Usa l’app eWeLink; con la nostra app va provato prima.",
+   "en": "The 120 format is not made for the Italian 503 box. It uses eWeLink; test it with our app first."
+  },
+  "why": {
+   "it": "Chi vuole un pannello a muro intorno ai 100 €.",
+   "en": "For a wall panel at around €100."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "mid",
+  "name": "SONOFF NSPanel Pro Gen2",
+  "brand": "SONOFF",
+  "price": 149.9,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/domotica-prodotti/9347-sonoff-nspanel-pro-gen2-pannello-di-controllo-smart-home-zigbee-e-matter-nero-6979033600386.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "radio": [
+   "wifi",
+   "zigbee",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Due luci comandate direttamente e il resto della casa sullo schermo da 3,95 pollici.",
+   "en": "Two lights switched directly and the rest of the home on a 3.95-inch screen."
+  },
+  "limit": {
+   "it": "86 x 86 mm e 39,5 mm di profondità: serve una scatola tonda o quadrata. 5 A per canale.",
+   "en": "86 x 86 mm and 39.5 mm deep: it needs a round or square box. 5 A per channel."
+  },
+  "why": {
+   "it": "Chi vuole schermo e due relè in un solo punto.",
+   "en": "For a screen and two relays in one place."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   86,
+   86,
+   40
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "mid",
+  "name": "Shelly Wall Display X2i",
+  "brand": "Shelly",
+  "price": 226.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-wall-display-x2i-silver",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Ingresso: schermo da 6,95 pollici con luci, clima e scene, pilotato in locale.",
+   "en": "Entrance: a 6.95-inch screen with lights, climate and scenes, run locally."
+  },
+  "limit": {
+   "it": "Controlla nella confezione se la base con i due relè è inclusa: a parte costa 23,90 €.",
+   "en": "Check whether the base with the two relays is in the box: on its own it costs €23.90."
+  },
+  "why": {
+   "it": "Chi vuole un pannello pronto senza dover montare un tablet.",
+   "en": "For a ready-made panel without fitting a tablet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   87,
+   178,
+   36
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "top",
+  "name": "Shelly Wall Display XL",
+  "brand": "Shelly",
+  "price": 372.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-wall-display-xl-gray",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Centro di comando del soggiorno, con lo schermo più grande della gamma Shelly (10 pollici).",
+   "en": "The living room’s control centre, with the largest screen in the Shelly range (10 inches)."
+  },
+  "limit": {
+   "it": "Occupa 27 x 16 cm di parete: decidi l’altezza prima di fare la traccia.",
+   "en": "It takes 27 x 16 cm of wall: set the height before chasing."
+  },
+  "why": {
+   "it": "Chi vuole un pannello grande fatto per stare sempre acceso a muro.",
+   "en": "For a large panel made to stay on the wall all the time."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   273,
+   156,
+   38
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "top",
+  "name": "Aqara Panel Hub S1 Plus EU",
+  "brand": "Aqara",
+  "price": 469.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/smart-home-hub/7637-aqara-pannello-di-controllo-e-hub-zigbee-30-aqara-panel-hub-s1-plus-eu-mp-k03d-6975833357499.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Zigbee, Wi-Fi",
+  "radio": [
+   "zigbee",
+   "wifi",
+   "cloud"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Casa tutta Aqara: schermo da 6,9 pollici che è anche centralina Zigbee.",
+   "en": "An all-Aqara home: a 6.9-inch screen that is also the Zigbee hub."
+  },
+  "limit": {
+   "it": "Mostra solo il mondo Aqara, non la nostra app. Costa più di un tablet con la cornice.",
+   "en": "It shows only the Aqara world, not our app. It costs more than a tablet with its frame."
+  },
+  "why": {
+   "it": "Chi vuole restare in una sola marca.",
+   "en": "For staying with a single brand."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   172,
+   86,
+   42
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "pro",
+  "name": "BTicino HOMETOUCH 3488",
+  "brand": "BTicino",
+  "price": 960.91,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-3488",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Bus MyHOME, Wi-Fi",
+  "radio": [
+   "bus",
+   "wifi"
+  ],
+  "power": {
+   "it": "27 V dal bus",
+   "en": "27 V from the bus"
+  },
+  "use": {
+   "it": "Impianto MyHOME: luci, tapparelle, antifurto, temperatura e videocitofono sullo stesso schermo da 7 pollici.",
+   "en": "A MyHOME system: lights, shutters, alarm, temperature and video intercom on one 7-inch screen."
+  },
+  "limit": {
+   "it": "Ha senso solo con un impianto MyHOME a filo. Non mostra la nostra app.",
+   "en": "It only makes sense with a wired MyHOME system. It does not show our app."
+  },
+  "why": {
+   "it": "Chi ha già MyHOME e cambia il videocitofono.",
+   "en": "For an existing MyHOME system when the intercom is replaced."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Impianto BTicino MyHOME",
+   "en": "BTicino MyHOME system"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "wpan",
+  "tier": "pro",
+  "name": "Vimar Touch View IP 01423",
+  "brand": "Vimar",
+  "price": 1070.17,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/01423",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ethernet (PoE)",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "PoE o 24-30 V",
+   "en": "PoE or 24-30 V"
+  },
+  "use": {
+   "it": "Supervisione di un impianto By-me Plus o View Wireless, con videocitofono e telecamere.",
+   "en": "Supervision of a By-me Plus or View Wireless system, with intercom and cameras."
+  },
+  "limit": {
+   "it": "Richiede i gateway Vimar dell’impianto. Alimentato via cavo di rete: va previsto il punto dati.",
+   "en": "It needs the system’s Vimar gateways. Powered over the network cable: plan a data point."
+  },
+  "why": {
+   "it": "Case e uffici tutti Vimar con un installatore di riferimento.",
+   "en": "For all-Vimar homes and offices with their own installer."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Gateway Vimar dell’impianto",
+   "en": "The system’s Vimar gateways"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "tab",
+  "tier": "low",
+  "name": "Samsung Galaxy Tab A11 64 GB Wi-Fi",
+  "brand": "Samsung",
+  "price": 199,
+  "source": "Samsung Italia",
+  "url": "https://www.samsung.com/it/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x130nzaaeue/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore a parte",
+   "en": "USB-C, charger separate"
+  },
+  "use": {
+   "it": "Pannello di casa in cucina: la nostra app sempre a schermo, 8,7 pollici.",
+   "en": "The home panel in the kitchen: our app always on screen, 8.7 inches."
+  },
+  "limit": {
+   "it": "Sempre in carica la batteria si rovina: limita la carica o usa una presa comandata. Schermo 1340 x 800.",
+   "en": "Always charging wears the battery: limit the charge or use a switched plug. 1340 x 800 screen."
+  },
+  "why": {
+   "it": "La base per quasi tutti i clienti: costa meno di molti pannelli da incasso.",
+   "en": "The base choice for most clients: cheaper than many built-in panels."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Fully Kiosk Browser",
+   "url": "https://www.home-assistant.io/integrations/fully_kiosk/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Installa l’app Home Assistant; Fully Kiosk Browser (a parte) tiene la pagina sempre aperta.",
+    "en": "Install the Home Assistant app; Fully Kiosk Browser (separate) keeps the page always open."
+   }
+  },
+  "dims": [
+   125,
+   211,
+   8
+  ],
+  "needs": {
+   "it": "Supporto a parete e alimentazione USB-C",
+   "en": "Wall mount and USB-C power"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "tab",
+  "tier": "mid",
+  "name": "Samsung Galaxy Tab A11+ 128 GB 5G",
+  "brand": "Samsung",
+  "price": 289.57,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/tablet_galaxy_tab_a11_128_gb_5g_argento-446323",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, 5G",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore a parte",
+   "en": "USB-C, charger separate"
+  },
+  "use": {
+   "it": "Soggiorno: 11 pollici per pianta della casa, telecamere e consumi nella stessa schermata.",
+   "en": "Living room: 11 inches for floor plan, cameras and energy on one screen."
+  },
+  "limit": {
+   "it": "Il 5G a muro non serve: se trovi la versione Wi-Fi costa meno. Alimentatore non incluso.",
+   "en": "5G is not needed on a wall: the Wi-Fi version costs less if you find it. Charger not included."
+  },
+  "why": {
+   "it": "Chi vuole vedere le telecamere in grande.",
+   "en": "For seeing the cameras at a good size."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Fully Kiosk Browser",
+   "url": "https://www.home-assistant.io/integrations/fully_kiosk/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Installa l’app Home Assistant; Fully Kiosk Browser (a parte) tiene la pagina sempre aperta.",
+    "en": "Install the Home Assistant app; Fully Kiosk Browser (separate) keeps the page always open."
+   }
+  },
+  "dims": [
+   257,
+   169,
+   7
+  ],
+  "needs": {
+   "it": "Supporto a parete e alimentazione USB-C",
+   "en": "Wall mount and USB-C power"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "tab",
+  "tier": "top",
+  "name": "Apple iPad 128 GB Wi-Fi",
+  "brand": "Apple",
+  "price": 509,
+  "source": "Apple Italia",
+  "url": "https://www.apple.com/it/shop/buy-ipad/ipad",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C",
+   "en": "USB-C"
+  },
+  "use": {
+   "it": "Pannello elegante per chi in casa ha già iPhone: accesso guidato e la nostra app a tutto schermo.",
+   "en": "An elegant panel for iPhone homes: Guided Access and our app full screen."
+  },
+  "limit": {
+   "it": "Fully Kiosk è per Android: qui si usa Accesso guidato. Con la cornice si superano i 750 €.",
+   "en": "Fully Kiosk is for Android: here you use Guided Access. With the frame it goes over €750."
+  },
+  "why": {
+   "it": "Chi vuole il pannello più curato e aggiornato a lungo.",
+   "en": "For the best-finished panel with long updates."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Mobile App",
+   "url": "https://www.home-assistant.io/integrations/mobile_app/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Supporto a parete e alimentazione USB-C o PoE",
+   "en": "Wall mount and USB-C or PoE power"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "tab",
+  "tier": "mid",
+  "name": "Fino supporto a parete per iPad 11",
+  "brand": "Bravour",
+  "price": 279.38,
+  "source": "bravour.com (IVA inclusa)",
+  "url": "https://www.bravour.com/it/supporto-a-parete-per-ipad-fino-per-ipad-11-pollici-2025-nero.html",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Nessuna radio",
+  "radio": [
+   "wire"
+  ],
+  "power": {
+   "it": "Passa il cavo USB-C dell’iPad",
+   "en": "Carries the iPad’s USB-C cable"
+  },
+  "use": {
+   "it": "Cornice di metallo su misura: l’iPad sembra parte della parete e non si sfila.",
+   "en": "A made-to-measure metal frame: the iPad looks part of the wall and cannot be pulled out."
+  },
+  "limit": {
+   "it": "Vale solo per il modello di iPad indicato: se cambi iPad, cambi cornice.",
+   "en": "It fits only the stated iPad model: change the iPad and you change the frame."
+  },
+  "why": {
+   "it": "Chi mette l’iPad in soggiorno o in uno studio.",
+   "en": "For an iPad in a living room or a studio."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "iPad 11 pollici 2025",
+   "en": "iPad 11-inch 2025"
+  },
+  "flags": {},
+  "list": 352.58
+ },
+ {
+  "cat": "tab",
+  "tier": "pro",
+  "name": "Vimar 01430 supporto per iPad",
+  "brand": "Vimar",
+  "price": 494.56,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/01430",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Nessuna radio",
+  "radio": [
+   "wire"
+  ],
+  "power": {
+   "it": "Cavo USB-C incluso, alimentatore a parte",
+   "en": "USB-C cable included, power supply separate"
+  },
+  "use": {
+   "it": "Cornice a parete per iPad da 10,9-11 pollici in una casa con placche Vimar.",
+   "en": "Wall frame for a 10.9-11 inch iPad in a home with Vimar plates."
+  },
+  "limit": {
+   "it": "Si fissa a parete con tasselli e resta sporgente. L’iPad non è incluso.",
+   "en": "It is fixed to the wall with plugs and stands proud. The iPad is not included."
+  },
+  "why": {
+   "it": "Chi vuole lo stesso marchio delle placche.",
+   "en": "For the same brand as the plates."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "iPad 10,9-11 pollici e alimentatore USB-C",
+   "en": "10.9-11 inch iPad and USB-C power supply"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "tab",
+  "tier": "pro",
+  "name": "sCharge PoE FIT C alimentatore da incasso",
+  "brand": "sCharge",
+  "price": 253.76,
+  "source": "bravour.com (IVA inclusa)",
+  "url": "https://www.bravour.com/it/alimentazione-integrata-scharge-poe-fit-c.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ethernet (PoE+)",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "PoE+ (802.3at) dal cavo di rete",
+   "en": "PoE+ (802.3at) from the network cable"
+  },
+  "use": {
+   "it": "Un solo cavo di rete porta corrente e dati al tablet: niente presa vicino, niente filo che pende.",
+   "en": "One network cable carries power and data to the tablet: no socket nearby, no hanging wire."
+  },
+  "limit": {
+   "it": "Vuole uno switch o un iniettore PoE+: quelli PoE semplici non bastano.",
+   "en": "It needs a PoE+ switch or injector: plain PoE ones are not enough."
+  },
+  "why": {
+   "it": "Chi ristruttura e può portare un cavo di rete dietro il pannello.",
+   "en": "For a renovation where a network cable can reach the panel."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   57,
+   44,
+   35
+  ],
+  "needs": {
+   "it": "Switch o iniettore PoE+",
+   "en": "PoE+ switch or injector"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "voice",
+  "tier": "low",
+  "name": "Home Assistant Voice Preview Edition",
+  "brand": "Home Assistant",
+  "price": 60.49,
+  "source": "reichelt.com (Italia)",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/home_assistant_voice_pe-441683",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, 5 V",
+   "en": "USB-C, 5 V"
+  },
+  "use": {
+   "it": "«Spegni tutto» detto in cucina: la voce può restare in casa, elaborata dal Raspberry Pi.",
+   "en": "“Turn everything off” said in the kitchen: speech can stay at home, processed by the Raspberry Pi."
+  },
+  "limit": {
+   "it": "È un’edizione di anteprima: capisce meno frasi di Alexa. Il riconoscimento tutto in locale sul Pi è più lento.",
+   "en": "It is a preview edition: it understands fewer phrases than Alexa. Fully local recognition on the Pi is slower."
+  },
+  "why": {
+   "it": "Chi non vuole microfoni collegati ad Amazon o Google.",
+   "en": "For homes that don’t want microphones linked to Amazon or Google."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "ESPHome",
+   "url": "https://www.home-assistant.io/integrations/esphome/",
+   "class": "Local Push"
+  },
+  "dims": [
+   84,
+   84,
+   21
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "voice",
+  "tier": "low",
+  "name": "Amazon Echo Show 5",
+  "brand": "Amazon",
+  "price": 64.99,
+  "source": "Amazon.it, prezzo riportato da Tom’s Hardware (7 dicembre 2026)",
+  "url": "https://www.tomshw.it/altro/echo-show-5-al-46-controlla-chi-suona-senza-prendere-il-telefono",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi",
+  "radio": [
+   "wifi",
+   "cloud"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Comodino: sveglia, luci a voce e telecamera della porta su 5,5 pollici.",
+   "en": "Bedside: alarm, voice control of lights and the door camera on 5.5 inches."
+  },
+  "limit": {
+   "it": "Senza internet non capisce i comandi. Prezzo in offerta, listino 119,99 €.",
+   "en": "Without internet it does not understand commands. Offer price, list €119.99."
+  },
+  "why": {
+   "it": "Chi usa già Alexa e vuole uno schermo piccolo.",
+   "en": "For an Alexa home that wants a small screen."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Alexa Devices",
+   "url": "https://www.home-assistant.io/integrations/alexa_devices/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Account Amazon",
+   "en": "Amazon account"
+  },
+  "flags": {},
+  "list": 119.99
+ },
+ {
+  "cat": "voice",
+  "tier": "top",
+  "name": "Apple HomePod (2ª generazione)",
+  "brand": "Apple",
+  "price": 399,
+  "source": "Apple Italia",
+  "url": "https://www.apple.com/it/shop/buy-homepod/homepod",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Thread border router",
+  "radio": [
+   "wifi",
+   "thread",
+   "matter",
+   "ble"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Soggiorno con iPhone: musica di qualità e Siri che comanda la casa tramite Apple Home.",
+   "en": "An iPhone living room: good music and Siri running the home through Apple Home."
+  },
+  "limit": {
+   "it": "Serve un dispositivo Apple per configurarlo. Le frasi libere passano da internet.",
+   "en": "It needs an Apple device to set it up. Free-form questions go through the internet."
+  },
+  "why": {
+   "it": "Chi vuole anche una cassa seria: fa da border router Thread per lampade e sensori.",
+   "en": "For a serious speaker too: it is also a Thread border router for lamps and sensors."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Apple TV",
+   "url": "https://www.home-assistant.io/integrations/apple_tv/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "iPhone o iPad",
+   "en": "iPhone or iPad"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "curt",
+  "tier": "low",
+  "name": "Aqara Roller Shade Driver E1",
+  "brand": "Aqara",
+  "price": 59.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/peripheriques/5892-aqara-motore-intelligente-per-tapparelle-a-catena-zigbee-30-znjlbl01lm-6970504215085.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria ricaricabile, circa 2 mesi",
+   "en": "Rechargeable battery, about 2 months"
+  },
+  "use": {
+   "it": "Tenda a rullo con catenella: il motore la tira al posto tuo quando batte il sole.",
+   "en": "A roller blind with a bead chain: the motor pulls it for you when the sun hits."
+  },
+  "limit": {
+   "it": "Si ricarica ogni due mesi circa, salvo USB fisso. La catenella deve essere compatibile.",
+   "en": "It needs charging about every two months unless wired to USB. The chain must be compatible."
+  },
+  "why": {
+   "it": "Chi ha già le tende a rullo e non vuole cambiarle.",
+   "en": "For existing roller blinds you want to keep."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "curt",
+  "tier": "low",
+  "name": "SwitchBot Blind Tilt",
+  "brand": "SwitchBot",
+  "price": 69.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-blind-tilt",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "radio": [
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria con pannello solare incluso",
+   "en": "Battery with solar panel included"
+  },
+  "use": {
+   "it": "Veneziana dello studio: inclina le lamelle seguendo il sole, senza riflessi sullo schermo.",
+   "en": "Study venetian blind: tilts the slats with the sun, with no glare on the screen."
+  },
+  "limit": {
+   "it": "Inclina, non alza la veneziana. Va su aste da 6,2 a 12 mm.",
+   "en": "It tilts, it does not lift the blind. It fits rods from 6.2 to 12 mm."
+  },
+  "why": {
+   "it": "Chi ha veneziane con l’asta e lavora in casa.",
+   "en": "For rod-operated venetian blinds and home working."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": [
+   29,
+   144,
+   49
+  ],
+  "needs": {
+   "it": "Bluetooth sul Raspberry Pi nel raggio della finestra",
+   "en": "Raspberry Pi Bluetooth within range of the window"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "curt",
+  "tier": "mid",
+  "name": "SwitchBot Curtain 3",
+  "brand": "SwitchBot",
+  "price": 89.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-curtain-3",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "radio": [
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Tende della camera che si aprono con la sveglia, montato in pochi minuti sul binario.",
+   "en": "Bedroom curtains that open with the alarm, fitted on the rail in minutes."
+  },
+  "limit": {
+   "it": "Uno muove un solo telo: per la tenda doppia ne servono due (circa 180 €). Scegli la versione per binario o per bastone.",
+   "en": "One moves one panel: a pair of curtains needs two (about €180). Choose the rail or the rod version."
+  },
+  "why": {
+   "it": "Chi è in affitto: non si fora nulla.",
+   "en": "For renters: nothing is drilled."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": [
+   51,
+   173,
+   66
+  ],
+  "needs": {
+   "it": "Bluetooth sul Raspberry Pi o un hub SwitchBot",
+   "en": "Raspberry Pi Bluetooth or a SwitchBot hub"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "curt",
+  "tier": "mid",
+  "name": "Aqara Curtain Driver E1 (binario)",
+  "brand": "Aqara",
+  "price": 89.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-smart-curtain-motor-e1-track-version",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "Batteria ricaricabile da 6000 mAh, fino a un anno",
+   "en": "6000 mAh rechargeable battery, up to a year"
+  },
+  "use": {
+   "it": "Tende pesanti del soggiorno: regge fino a 12 kg e parla con il Raspberry Pi in Zigbee.",
+   "en": "Heavy living-room curtains: it handles up to 12 kg and talks to the Raspberry Pi over Zigbee."
+  },
+  "limit": {
+   "it": "Va sul binario; per il bastone c’è un’altra versione a 99,99 €.",
+   "en": "It is for rails; the rod version is separate at €99.99."
+  },
+  "why": {
+   "it": "Chi vuole tende motorizzate sulla stessa rete Zigbee del resto.",
+   "en": "For motorised curtains on the same Zigbee network as the rest."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Il produttore non ha una sua integrazione: si collega con ZHA o con Zigbee2MQTT.",
+    "en": "The maker has no integration of its own: it joins through ZHA or Zigbee2MQTT."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Antenna Zigbee sul Raspberry Pi",
+   "en": "Zigbee radio on the Raspberry Pi"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "curt",
+  "tier": "top",
+  "name": "SwitchBot Roller Shade S",
+  "brand": "SwitchBot",
+  "price": 219.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-roller-shade",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "radio": [
+   "ble"
+  ],
+  "power": {
+   "it": "Batteria, fino a 8 mesi",
+   "en": "Battery, up to 8 months"
+  },
+  "use": {
+   "it": "Finestra da 58 a 80 cm senza tenda: tessuto e motore arrivano insieme.",
+   "en": "A bare window from 58 to 80 cm: fabric and motor come together."
+  },
+  "limit": {
+   "it": "Va fissata con viti e tagliata a misura. Il prezzo sale con la larghezza.",
+   "en": "It is fixed with screws and cut to size. The price rises with width."
+  },
+  "why": {
+   "it": "Chi parte da zero e non vuole tirare fili alla finestra.",
+   "en": "For starting from nothing with no wires at the window."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Bluetooth sul Raspberry Pi o un hub SwitchBot",
+   "en": "Raspberry Pi Bluetooth or a SwitchBot hub"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "low",
+  "name": "SONOFF MINI-RBS",
+  "brand": "SONOFF",
+  "price": 16.99,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/smart-module/8055-sonoff-mini-rbs-modulo-per-tapparelle-matter-alexa-google-home-homekit-home-assistant.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "radio": [
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Tapparella già a motore: il modulo va dietro i due pulsanti e la abbassa da sola al tramonto.",
+   "en": "A shutter that already has a motor: the module goes behind the two buttons and lowers it at sunset."
+  },
+  "limit": {
+   "it": "Motori fino a 1 A con neutro. Serve posto nella scatola.",
+   "en": "Motors up to 1 A, with a neutral. It needs room in the box."
+  },
+  "why": {
+   "it": "Chi ha tante tapparelle e vuole spendere meno di 20 € a finestra di materiale.",
+   "en": "For many shutters at under €20 of parts per window."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "low",
+  "name": "Shelly Shutter",
+  "brand": "Shelly",
+  "price": 19.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-shutter",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "«Buonanotte»: tutte le tapparelle scendono e si fermano a metà dove vuoi l’aria.",
+   "en": "“Good night”: all the shutters go down and stop halfway where you want air."
+  },
+  "limit": {
+   "it": "Vuole il neutro e un motore a 230 V con finecorsa già regolati.",
+   "en": "It needs a neutral and a 230 V motor with its end stops already set."
+  },
+  "why": {
+   "it": "La scelta base per chi ha motori normali: controllo locale a meno di 20 €.",
+   "en": "The base choice for ordinary motors: local control for under €20."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Shelly",
+   "url": "https://www.home-assistant.io/integrations/shelly/",
+   "class": "Local Push"
+  },
+  "dims": [
+   42,
+   37,
+   16
+  ],
+  "needs": null,
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "mid",
+  "name": "Aqara Shutter Switch H2 EU",
+  "brand": "Aqara",
+  "price": 59.95,
+  "source": "domadoo.fr (in italiano)",
+  "url": "https://www.domadoo.fr/it/domotica-prodotti/8954-aqara-interruttore-per-tapparelle-zigbee-e-matter-thread-h2-6975833358762.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread (Matter)",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Sostituisce il comando su/giù con tasti veri e la tapparella entra nelle scene.",
+   "en": "Replaces the up/down control with real keys and brings the shutter into the scenes."
+  },
+  "limit": {
+   "it": "Formato 55 mm, profondo 45 mm: non entra nella placca italiana 503 senza cambiare scatola.",
+   "en": "55 mm format, 45 mm deep: it does not fit an Italian 503 plate without changing the box."
+  },
+  "why": {
+   "it": "Chi ristruttura e sceglie scatole tonde.",
+   "en": "For a renovation with round boxes."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   86,
+   86,
+   45
+  ],
+  "needs": {
+   "it": "Antenna Zigbee, oppure Thread border router",
+   "en": "Zigbee radio, or a Thread border router"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "mid",
+  "name": "VELUX ACTIVE KIX 300",
+  "brand": "VELUX",
+  "price": 230,
+  "source": "EmmetiStore",
+  "url": "https://www.emmetistore.it/products/kix-300-velux-active/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, io-homecontrol",
+  "radio": [
+   "wifi",
+   "rf868",
+   "cloud"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Mansarda: apre le finestre quando l’aria è viziata e chiude le tapparelle nelle ore calde.",
+   "en": "Attic: opens the windows when the air is stale and closes the shutters in the hot hours."
+  },
+  "limit": {
+   "it": "Funziona solo con prodotti VELUX INTEGRA elettrici o solari già montati.",
+   "en": "It works only with electric or solar VELUX INTEGRA products already fitted."
+  },
+  "why": {
+   "it": "Chi ha finestre da tetto VELUX motorizzate.",
+   "en": "For motorised VELUX roof windows."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push",
+   "note": {
+    "it": "La pagina VELUX di Home Assistant indica di associare il gateway KIG 300 con il codice HomeKit.",
+    "en": "Home Assistant’s Velux page says to pair the KIG 300 gateway with its HomeKit code."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Finestre o tapparelle VELUX INTEGRA",
+   "en": "VELUX INTEGRA windows or shutters"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "top",
+  "name": "Somfy Oximo io 20/17 (motore)",
+  "brand": "Somfy",
+  "price": 337.33,
+  "source": "Dieffematic (IVA non specificata in pagina)",
+  "url": "https://dieffematic.com/products/motore-per-tapparelle-somfy-oximo-io-20-17-vvf-3m-f-d-i-nl-1041626-automazione",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "io-homecontrol",
+  "radio": [
+   "rf868",
+   "wire"
+  ],
+  "power": {
+   "it": "230 V, nel rullo",
+   "en": "230 V, inside the roller"
+  },
+  "use": {
+   "it": "Tapparella a cinghia da motorizzare: il motore dice alla casa se è davvero chiusa.",
+   "en": "A strap-operated shutter to motorise: the motor tells the home whether it is really closed."
+  },
+  "limit": {
+   "it": "Serve la centralina Somfy TaHoma per collegarlo a Home Assistant. Va scelto in base al peso.",
+   "en": "It needs the Somfy TaHoma hub to reach Home Assistant. It must be chosen by shutter weight."
+  },
+  "why": {
+   "it": "Chi vuole la conferma della posizione, che i motori RTS non danno.",
+   "en": "For position feedback, which RTS motors do not give."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Overkiz",
+   "url": "https://www.home-assistant.io/integrations/overkiz/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Somfy TaHoma",
+   "en": "Somfy TaHoma"
+  },
+  "flags": {}
+ },
+ {
+  "cat": "shut",
+  "tier": "top",
+  "name": "Somfy RS100 Solar io 20/12 (motore)",
+  "brand": "Somfy",
+  "price": 547.24,
+  "source": "Dieffematic (IVA non specificata in pagina)",
+  "url": "https://dieffematic.com/products/motore-per-tapparelle-somfy-rs100-solar-io-20-12-unit-intl-1242148-automazione",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "io-homecontrol",
+  "radio": [
+   "rf868"
+  ],
+  "power": {
+   "it": "Pannello solare e batteria",
+   "en": "Solar panel and battery"
+  },
+  "use": {
+   "it": "Casa già imbiancata: motorizzi la tapparella senza portare corrente alla finestra.",
+   "en": "A freshly painted home: motorise the shutter without bringing power to the window."
+  },
+  "limit": {
+   "it": "Vuole luce sul pannellino: su un cortile buio va valutato prima. Serve TaHoma.",
+   "en": "The small panel needs light: check first on a dark courtyard. It needs TaHoma."
+  },
+  "why": {
+   "it": "Chi non vuole tracce nei muri.",
+   "en": "For no chasing in the walls."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Overkiz",
+   "url": "https://www.home-assistant.io/integrations/overkiz/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Somfy TaHoma",
+   "en": "Somfy TaHoma"
+  },
+  "flags": {}
+ }
+]

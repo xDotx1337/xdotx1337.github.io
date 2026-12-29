@@ -1,0 +1,1902 @@
+{
+ "devices": {
+  "Home Assistant Green + ZBT-2": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "zigbee",
+    "thread",
+    "matter"
+   ],
+   "ha": null,
+   "needs": null,
+   "link": {
+    "brain": 1
+   }
+  },
+  "Homey Pro": {
+   "tier": "top",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "zwave",
+    "thread",
+    "matter",
+    "rf433",
+    "ir",
+    "ble"
+   ],
+   "ha": null,
+   "needs": null,
+   "link": {
+    "brain": 1
+   }
+  },
+  "Homey Pro mini": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "zigbee",
+    "thread",
+    "matter"
+   ],
+   "ha": null,
+   "needs": null,
+   "link": {
+    "brain": 1
+   }
+  },
+  "Aqara Hub M3": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "wifi",
+    "zigbee",
+    "thread",
+    "matter",
+    "ir"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "Fa da ponte Matter per gli apparecchi Aqara Zigbee.",
+     "en": "It acts as a Matter bridge for Aqara Zigbee devices."
+    }
+   },
+   "needs": null,
+   "link": {
+    "brain": 1
+   }
+  },
+  "IKEA DIRIGERA": {
+   "tier": "low",
+   "radio": [
+    "eth",
+    "zigbee",
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "Fa da ponte Matter per i prodotti IKEA Zigbee.",
+     "en": "It acts as a Matter bridge for IKEA Zigbee products."
+    }
+   },
+   "needs": null,
+   "link": {
+    "brain": 1
+   }
+  },
+  "Shelly 1 Mini Gen4": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "matter",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Shelly 1L Gen4": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "matter",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Shelly Dimmer Gen3": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "SONOFF MINI ONE Zigbee": {
+   "tier": "low",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Zigbee coordinator, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "BTicino Living Now K4003C": {
+   "tier": "top",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "BTicino (Netatmo)",
+    "url": "https://www.home-assistant.io/integrations/bticino/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Passa dal servizio Netatmo su internet.",
+     "en": "It goes through the Netatmo service on the internet."
+    }
+   },
+   "needs": {
+    "it": "Il gateway BTicino K4500C, uno per casa",
+    "en": "The BTicino K4500C gateway, one per home"
+   },
+   "link": {
+    "bridge": "bticino"
+   }
+  },
+  "IKEA KAJPLATS bulb": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Philips Hue White E27": {
+   "tier": "mid",
+   "radio": [
+    "zigbee",
+    "ble"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee oppure l’Hue Bridge",
+    "en": "A Zigbee coordinator or the Hue Bridge"
+   },
+   "link": {}
+  },
+  "Vimar Linea 30802 View Wireless": {
+   "tier": "top",
+   "radio": [
+    "ble",
+    "zigbee"
+   ],
+   "ha": null,
+   "needs": {
+    "it": "Il gateway Vimar 30807 per l’app, uno per casa, oppure una centralina Zigbee",
+    "en": "The Vimar 30807 gateway for the app, one per home, or a Zigbee hub"
+   },
+   "link": {
+    "bridge": "vimar",
+    "zpart": 1
+   }
+  },
+  "Shelly 2PM Gen4": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "matter",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "BTicino Living Now K4027C": {
+   "tier": "top",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "BTicino (Netatmo)",
+    "url": "https://www.home-assistant.io/integrations/bticino/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Passa dal servizio Netatmo su internet.",
+     "en": "It goes through the Netatmo service on the internet."
+    }
+   },
+   "needs": {
+    "it": "Il gateway BTicino K4500C, uno per casa",
+    "en": "The BTicino K4500C gateway, one per home"
+   },
+   "link": {
+    "bridge": "bticino"
+   }
+  },
+  "Shelly Pro Dual Cover": {
+   "tier": "pro",
+   "radio": [
+    "wifi",
+    "eth",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Vimar Linea 30804 View Wireless": {
+   "tier": "top",
+   "radio": [
+    "ble",
+    "zigbee"
+   ],
+   "ha": null,
+   "needs": {
+    "it": "Il gateway Vimar 30807 per l’app, uno per casa, oppure una centralina Zigbee",
+    "en": "The Vimar 30807 gateway for the app, one per home, or a Zigbee hub"
+   },
+   "link": {
+    "bridge": "vimar",
+    "zpart": 1
+   }
+  },
+  "Somfy Oximo RTS 20/17 (motore)": {
+   "tier": "top",
+   "radio": [
+    "rf433"
+   ],
+   "ha": {
+    "name": "Overkiz",
+    "url": "https://www.home-assistant.io/integrations/overkiz/",
+    "class": "Local Polling",
+    "note": {
+     "it": "I motori RTS non rispondono: Home Assistant non sa se la tapparella è davvero scesa.",
+     "en": "RTS motors do not answer back: Home Assistant cannot know whether the shutter really came down."
+    }
+   },
+   "needs": {
+    "it": "Un controller Somfy TaHoma o un trasmettitore RFXCOM",
+    "en": "A Somfy TaHoma controller or an RFXCOM transmitter"
+   },
+   "link": {
+    "bridge": "somfy",
+    "notrig": 1
+   }
+  },
+  "Aqara W600": {
+   "tier": "mid",
+   "radio": [
+    "thread",
+    "zigbee",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Una rete Thread o Zigbee: basta una chiavetta ZBT-2 impostata su una delle due",
+    "en": "A Thread or Zigbee network: one ZBT-2 stick set to either is enough"
+   },
+   "link": {}
+  },
+  "IKEA LILJEBAGGE": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "SONOFF TRV Gen2": {
+   "tier": "low",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Zigbee coordinator, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Shelly BLU TRV V2": {
+   "tier": "low",
+   "radio": [
+    "ble",
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Uno Shelly BLU Gateway Gen3 oppure uno Shelly IR Controller Gen4",
+    "en": "A Shelly BLU Gateway Gen3 or a Shelly IR Controller Gen4"
+   },
+   "link": {
+    "bridge": "shellyblu"
+   }
+  },
+  "Netatmo Original": {
+   "tier": "mid",
+   "radio": [
+    "rf868",
+    "matter"
+   ],
+   "ha": {
+    "name": "Netatmo",
+    "url": "https://www.home-assistant.io/integrations/netatmo/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Serve internet e un conto Netatmo. Il Thermo Hub offre anche Matter.",
+     "en": "It needs the internet and a Netatmo account. The Thermo Hub also offers Matter."
+    }
+   },
+   "needs": {
+    "it": "Il Netatmo Thermo Hub, venduto a parte",
+    "en": "The Netatmo Thermo Hub, sold separately"
+   },
+   "link": {
+    "bridge": "netatmo"
+   }
+  },
+  "tado X": {
+   "tier": "top",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "L’integrazione tado° non accetta la serie X: si usa Matter.",
+     "en": "The tado° integration does not accept the X series: use Matter."
+    }
+   },
+   "needs": {
+    "it": "Un Bridge X o un altro router di confine Thread",
+    "en": "A Bridge X or another Thread border router"
+   },
+   "link": {}
+  },
+  "Shelly IR Controller Gen4": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "ir"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "tado Smart AC Control V3+": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "ir",
+    "cloud"
+   ],
+   "ha": {
+    "name": "tado°",
+    "url": "https://www.home-assistant.io/integrations/tado/",
+    "class": "Cloud Polling"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Shelly Pro EM-50": {
+   "tier": "pro",
+   "radio": [
+    "wifi",
+    "eth",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "BTicino FC80GCS": {
+   "tier": "pro",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "BTicino (Netatmo)",
+    "url": "https://www.home-assistant.io/integrations/bticino/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Passa dal servizio Netatmo su internet.",
+     "en": "It goes through the Netatmo service on the internet."
+    }
+   },
+   "needs": {
+    "it": "Il gateway BTicino K4500C, uno per casa",
+    "en": "The BTicino K4500C gateway, one per home"
+   },
+   "link": {
+    "bridge": "bticino"
+   }
+  },
+  "Shelly EM Gen3": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "noact": 1
+   }
+  },
+  "Shelly EM Mini Gen4": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "matter",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "noact": 1
+   }
+  },
+  "Hager ESC225 (contattore 25 A)": {
+   "tier": "pro",
+   "radio": [
+    "wire"
+   ],
+   "ha": null,
+   "needs": {
+    "it": "Un apparecchio con uscita di comando, come lo Shelly Pro EM-50",
+    "en": "A device with a control output, such as the Shelly Pro EM-50"
+   },
+   "link": {
+    "bridge": "relay",
+    "notrig": 1
+   }
+  },
+  "Nuki Smart Lock Pro": {
+   "tier": "mid",
+   "radio": [
+    "thread",
+    "wifi",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "La pagina Nuki di Home Assistant consiglia Matter per Go, Pro e Ultra.",
+     "en": "Home Assistant’s Nuki page points to Matter for Go, Pro and Ultra."
+    }
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Nuki Smart Lock Ultra": {
+   "tier": "top",
+   "radio": [
+    "thread",
+    "wifi",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "La pagina Nuki di Home Assistant consiglia Matter per Go, Pro e Ultra.",
+     "en": "Home Assistant’s Nuki page points to Matter for Go, Pro and Ultra."
+    }
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Nuki Smart Lock Go": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "wifi",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push",
+    "note": {
+     "it": "La pagina Nuki di Home Assistant consiglia Matter per Go, Pro e Ultra.",
+     "en": "Home Assistant’s Nuki page points to Matter for Go, Pro and Ultra."
+    }
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Aqara U200": {
+   "tier": "mid",
+   "radio": [
+    "thread",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "SwitchBot Lock Ultra": {
+   "tier": "mid",
+   "radio": [
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "SwitchBot Bluetooth",
+    "url": "https://www.home-assistant.io/integrations/switchbot/",
+    "class": "Local Push",
+    "note": {
+     "it": "Con Home Assistant l’hub SwitchBot non serve: basta il Bluetooth.",
+     "en": "With Home Assistant the SwitchBot hub is not needed: Bluetooth is enough."
+    }
+   },
+   "needs": {
+    "it": "Un hub SwitchBot per Matter e per aprire da fuori casa",
+    "en": "A SwitchBot hub for Matter and to open from outside"
+   },
+   "link": {
+    "matterhub": {
+     "it": "un hub SwitchBot",
+     "en": "a SwitchBot hub"
+    }
+   }
+  },
+  "Yale Linus L2": {
+   "tier": "top",
+   "radio": [
+    "wifi",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Yale Linus L2 Lite": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Ring Intercom Audio": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "cloud"
+   ],
+   "ha": {
+    "name": "Ring",
+    "url": "https://www.home-assistant.io/integrations/ring/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Tutto passa dal cloud di Ring.",
+     "en": "Everything goes through Ring’s cloud."
+    }
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Ring Intercom Video": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "cloud"
+   ],
+   "ha": {
+    "name": "Ring",
+    "url": "https://www.home-assistant.io/integrations/ring/",
+    "class": "Cloud Polling",
+    "note": {
+     "it": "Tutto passa dal cloud di Ring.",
+     "en": "Everything goes through Ring’s cloud."
+    }
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Nuki Opener": {
+   "tier": "mid",
+   "radio": [
+    "ble"
+   ],
+   "ha": {
+    "name": "Nuki Bridge",
+    "url": "https://www.home-assistant.io/integrations/nuki/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Il Nuki Bridge, 99 €",
+    "en": "The Nuki Bridge, €99"
+   },
+   "link": {
+    "bridge": "nuki"
+   }
+  },
+  "BTicino Classe 100X16E": {
+   "tier": "top",
+   "radio": [
+    "bus",
+    "wifi",
+    "cloud"
+   ],
+   "ha": null,
+   "needs": {
+    "it": "Un impianto BTicino a 2 fili nel palazzo",
+    "en": "A BTicino 2-wire system in the building"
+   },
+   "link": {
+    "alone": 1
+   }
+  },
+  "Vimar Tab 5S Up 40515": {
+   "tier": "top",
+   "radio": [
+    "bus",
+    "wifi",
+    "cloud"
+   ],
+   "ha": null,
+   "needs": {
+    "it": "Un impianto Vimar-Elvox Due Fili Plus nel palazzo",
+    "en": "A Vimar-Elvox Due Fili Plus system in the building"
+   },
+   "link": {
+    "alone": 1
+   }
+  },
+  "IKEA KLIPPBOK": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Shelly Flood S Gen4": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "matter",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Aqara Water Leak Sensor": {
+   "tier": "low",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Zigbee coordinator, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Ajax LeaksProtect": {
+   "tier": "top",
+   "radio": [
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": {
+    "it": "La centrale Ajax",
+    "en": "The Ajax hub"
+   },
+   "link": {
+    "bridge": "ajax",
+    "noact": 1
+   }
+  },
+  "Aqara Valve Controller T1": {
+   "tier": "mid",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Zigbee coordinator, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {},
+   "cat": "valve"
+  },
+  "IKEA MYGGBETT": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Ajax DoorProtect Plus": {
+   "tier": "top",
+   "radio": [
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": {
+    "it": "La centrale Ajax",
+    "en": "The Ajax hub"
+   },
+   "link": {
+    "bridge": "ajax",
+    "noact": 1
+   }
+  },
+  "IKEA MYGGSPRAY": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Aqara FP300": {
+   "tier": "mid",
+   "radio": [
+    "thread",
+    "zigbee",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Una rete Thread o Zigbee: basta una chiavetta ZBT-2 impostata su una delle due",
+    "en": "A Thread or Zigbee network: one ZBT-2 stick set to either is enough"
+   },
+   "link": {}
+  },
+  "Ajax MotionProtect": {
+   "tier": "top",
+   "radio": [
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": {
+    "it": "La centrale Ajax",
+    "en": "The Ajax hub"
+   },
+   "link": {
+    "bridge": "ajax",
+    "noact": 1
+   }
+  },
+  "IKEA TIMMERFLOTTE": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Aqara Climate Sensor W100": {
+   "tier": "mid",
+   "radio": [
+    "thread",
+    "zigbee",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Una rete Thread o Zigbee: basta una chiavetta ZBT-2 impostata su una delle due",
+    "en": "A Thread or Zigbee network: one ZBT-2 stick set to either is enough"
+   },
+   "link": {}
+  },
+  "IKEA GRILLPLATS": {
+   "tier": "low",
+   "radio": [
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Matter",
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "class": "Local Push"
+   },
+   "needs": {
+    "it": "Un router di confine Thread, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Thread border router, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "Shelly Plug M Gen3": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "ble",
+    "matter"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Reolink E1 Pro": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "eth"
+   ],
+   "ha": {
+    "name": "Reolink",
+    "url": "https://www.home-assistant.io/integrations/reolink/",
+    "class": "Local Push",
+    "note": {
+     "it": "Funziona anche se le blocchi internet.",
+     "en": "It keeps working even if you block its internet access."
+    }
+   },
+   "needs": null,
+   "link": {}
+  },
+  "Aqara G100": {
+   "tier": "low",
+   "radio": [
+    "wifi"
+   ],
+   "ha": {
+    "name": "Generic Camera",
+    "url": "https://www.home-assistant.io/integrations/generic/",
+    "class": "Local Push",
+    "note": {
+     "it": "Con il flusso video RTSP, da attivare nell’app Aqara.",
+     "en": "Using the RTSP video stream, switched on in the Aqara app."
+    }
+   },
+   "needs": null,
+   "link": {
+    "homekit": 1,
+    "cloudeco": [
+     "google",
+     "alexa"
+    ],
+    "notrig": 1
+   }
+  },
+  "TP-Link Tapo C210": {
+   "tier": "low",
+   "radio": [
+    "wifi"
+   ],
+   "ha": {
+    "name": "TP-Link",
+    "url": "https://www.home-assistant.io/integrations/tplink/",
+    "class": "Local Polling",
+    "note": {
+     "it": "Serve il conto TP-Link per entrare, poi il dialogo è in casa.",
+     "en": "A TP-Link account is needed to log in; after that it talks at home."
+    }
+   },
+   "needs": null,
+   "link": {}
+  },
+  "eufy Indoor Cam C220": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "cloud"
+   ],
+   "ha": null,
+   "needs": null,
+   "link": {
+    "cloudeco": [
+     "google",
+     "alexa"
+    ],
+    "alone": 1
+   }
+  },
+  "eufy Indoor Cam E220": {
+   "tier": "mid",
+   "radio": [
+    "wifi"
+   ],
+   "ha": {
+    "name": "HomeKit Device",
+    "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+    "class": "Local Push",
+    "note": {
+     "it": "Dopo aver attivato HomeKit nell’app eufy. Da provare: Home Assistant non elenca i singoli modelli.",
+     "en": "After switching on HomeKit in the eufy app. Test it: Home Assistant does not list single models."
+    }
+   },
+   "needs": null,
+   "link": {
+    "homekit": 1,
+    "cloudeco": [
+     "google",
+     "alexa"
+    ],
+    "unsure": 1
+   }
+  },
+  "Ajax StarterKit": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": null,
+   "link": {
+    "hubfor": "ajax",
+    "noact": 1
+   }
+  },
+  "Ajax StarterKit 4G": {
+   "tier": "top",
+   "radio": [
+    "eth",
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": null,
+   "link": {
+    "hubfor": "ajax",
+    "noact": 1
+   }
+  },
+  "Ajax StarterKit Cam Plus": {
+   "tier": "top",
+   "radio": [
+    "eth",
+    "rf868"
+   ],
+   "ha": {
+    "name": "SIA Alarm Systems",
+    "url": "https://www.home-assistant.io/integrations/sia/",
+    "class": "Local Push",
+    "note": {
+     "it": "Solo ascolto: vede gli allarmi, ma non inserisce né disinserisce l’impianto.",
+     "en": "Listen only: it sees the alarms but cannot arm or disarm the system."
+    }
+   },
+   "needs": null,
+   "link": {
+    "hubfor": "ajax",
+    "noact": 1
+   }
+  },
+  "Shelly Plus Smoke Alarm": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "ble"
+   ],
+   "ha": {
+    "name": "Shelly",
+    "url": "https://www.home-assistant.io/integrations/shelly/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "noact": 1
+   }
+  },
+  "Aqara Smoke Detector": {
+   "tier": "mid",
+   "radio": [
+    "zigbee"
+   ],
+   "ha": {
+    "name": "Zigbee Home Automation",
+    "url": "https://www.home-assistant.io/integrations/zha/",
+    "class": "Local Polling"
+   },
+   "needs": {
+    "it": "Un coordinatore Zigbee, per esempio la chiavetta ZBT-2 sul Raspberry Pi",
+    "en": "A Zigbee coordinator, for example the ZBT-2 stick on the Raspberry Pi"
+   },
+   "link": {}
+  },
+  "UniFi Dream Router 7": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "wifi"
+   ],
+   "ha": {
+    "name": "UniFi Network",
+    "url": "https://www.home-assistant.io/integrations/unifi/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "router": 1
+   }
+  },
+  "UniFi Cloud Gateway + U7 Lite": {
+   "tier": "mid",
+   "radio": [
+    "eth",
+    "wifi"
+   ],
+   "ha": {
+    "name": "UniFi Network",
+    "url": "https://www.home-assistant.io/integrations/unifi/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "router": 1
+   }
+  },
+  "UniFi Dream Router 7 + two U7 Lite": {
+   "tier": "top",
+   "radio": [
+    "eth",
+    "wifi"
+   ],
+   "ha": {
+    "name": "UniFi Network",
+    "url": "https://www.home-assistant.io/integrations/unifi/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "router": 1
+   }
+  },
+  "Amazon Echo Dot Max": {
+   "tier": "low",
+   "radio": [
+    "wifi",
+    "zigbee",
+    "thread",
+    "matter",
+    "cloud"
+   ],
+   "ha": {
+    "name": "Alexa Devices",
+    "url": "https://www.home-assistant.io/integrations/alexa_devices/",
+    "class": "Cloud Polling"
+   },
+   "needs": null,
+   "link": {
+    "eco": "alexa"
+   }
+  },
+  "Google Home Speaker": {
+   "tier": "mid",
+   "radio": [
+    "wifi",
+    "thread",
+    "matter",
+    "cloud"
+   ],
+   "ha": {
+    "name": "Google Cast",
+    "url": "https://www.home-assistant.io/integrations/cast/",
+    "class": "Local Polling",
+    "note": {
+     "it": "I comandi a voce passano comunque da internet.",
+     "en": "Voice commands still go through the internet."
+    }
+   },
+   "needs": null,
+   "link": {
+    "eco": "google",
+    "tbr": 1
+   }
+  },
+  "Apple HomePod mini 2": {
+   "tier": "top",
+   "radio": [
+    "wifi",
+    "thread",
+    "matter"
+   ],
+   "ha": {
+    "name": "Apple TV",
+    "url": "https://www.home-assistant.io/integrations/apple_tv/",
+    "class": "Local Push"
+   },
+   "needs": null,
+   "link": {
+    "eco": "apple",
+    "tbr": 1
+   }
+  }
+ },
+ "bridges": {
+  "zbt2": {
+   "name": "Home Assistant Connect ZBT-2",
+   "price": 45,
+   "url": "https://www.home-assistant.io/connect/zbt-2/",
+   "it": "Chiavetta USB sul Raspberry Pi: parla Zigbee oppure Thread, una lingua per volta.",
+   "en": "USB stick on the Raspberry Pi: it speaks Zigbee or Thread, one language at a time."
+  },
+  "zwa2": {
+   "name": "Home Assistant Connect ZWA-2",
+   "price": 59,
+   "url": "https://www.home-assistant.io/connect/zwa-2/",
+   "it": "Antenna USB per la rete Z-Wave.",
+   "en": "USB antenna for the Z-Wave network."
+  },
+  "bticino": {
+   "name": "Gateway BTicino K4500C",
+   "price": 308.94,
+   "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-K4003C",
+   "it": "Uno per casa. Collega i comandi BTicino al servizio Netatmo su internet.",
+   "en": "One per home. It links BTicino switches to the Netatmo service on the internet.",
+   "vat": 1
+  },
+  "vimar": {
+   "name": "Gateway Vimar 30807",
+   "price": 175.03,
+   "url": "https://www.vimar.com/it/it/catalog/product/index/code/30802",
+   "it": "Uno per casa, per l’app Vimar.",
+   "en": "One per home, for the Vimar app.",
+   "vat": 1
+  },
+  "somfy": {
+   "name": "Somfy TaHoma",
+   "price": null,
+   "url": "https://www.home-assistant.io/integrations/overkiz/",
+   "it": "Traduce la radio Somfy per la rete di casa.",
+   "en": "It translates the Somfy radio for the home network.",
+   "match": "TaHoma"
+  },
+  "shellyblu": {
+   "name": "Shelly BLU Gateway Gen3",
+   "price": 17.9,
+   "url": "https://www.shelly.com/it/products/shelly-blu-gateway-gen3",
+   "it": "Riceve il Bluetooth Shelly e lo passa sul Wi-Fi.",
+   "en": "It receives Shelly Bluetooth and passes it on over Wi-Fi."
+  },
+  "netatmo": {
+   "name": "Netatmo Thermo Hub",
+   "price": null,
+   "url": "https://www.netatmo.com/it-it/radiator-valve-original",
+   "it": "Raccoglie le testine Netatmo.",
+   "en": "It gathers the Netatmo radiator valves.",
+   "match": "Thermo Hub"
+  },
+  "nuki": {
+   "name": "Nuki Bridge",
+   "price": 99,
+   "url": "https://nuki.io/it-it/prodotti/bridge",
+   "it": "Porta l’Opener dal Bluetooth al Wi-Fi.",
+   "en": "It takes the Opener from Bluetooth to Wi-Fi."
+  },
+  "ajax": {
+   "name": "Centrale Ajax (nel kit)",
+   "price": 541.68,
+   "url": "https://ajax.systems/it/products/starterkits/",
+   "it": "I sensori Ajax parlano solo con la loro centrale. Prezzo dello StarterKit completo.",
+   "en": "Ajax sensors talk only to their own hub. Price of the full StarterKit.",
+   "en_name": "Ajax hub (in the kit)"
+  },
+  "ir": {
+   "name": "Shelly IR Controller Gen4",
+   "price": 24.9,
+   "url": "https://www.shelly.com/it/products/shelly-ir-controller-gen4",
+   "it": "Ripete il telecomando a infrarossi. Deve vedere l’apparecchio.",
+   "en": "It repeats the infrared remote. It must see the appliance."
+  },
+  "rf433": {
+   "name": "Broadlink RM4 Pro",
+   "price": null,
+   "url": "https://www.home-assistant.io/integrations/broadlink/",
+   "it": "Trasmette i comandi radio a 433 MHz.",
+   "en": "It sends 433 MHz radio commands.",
+   "match": "RM4 ?Pro"
+  },
+  "knx": {
+   "name": "Interfaccia KNX/IP",
+   "price": null,
+   "url": "https://www.home-assistant.io/integrations/knx/",
+   "it": "Collega il bus KNX alla rete di casa.",
+   "en": "It connects the KNX bus to the home network.",
+   "match": "KNX.{0,6}IP|IP.{0,12}(interface|interfaccia|router)",
+   "en_name": "KNX/IP interface"
+  },
+  "relay": {
+   "name": "Uscita di comando (Shelly Pro EM-50)",
+   "price": 101.9,
+   "url": "https://www.shelly.com/it/products/shelly-pro-em-50",
+   "it": "Il contattore ubbidisce a un contatto: qualcuno deve chiuderlo.",
+   "en": "The contactor obeys a contact: something has to close it.",
+   "en_name": "Control output (Shelly Pro EM-50)"
+  },
+  "huebridge": {
+   "name": "Philips Hue Bridge",
+   "price": null,
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "it": "La centralina delle luci Hue.",
+   "en": "The hub for Hue lights.",
+   "match": "^(Philips )?Hue Bridge(?! Pro)"
+  },
+  "aqarahub": {
+   "name": "Aqara Hub M3",
+   "price": 159.99,
+   "url": "https://eu.aqara.com/products/aqara-smart-hub-m3",
+   "it": "Presenta gli apparecchi Aqara Zigbee ai sistemi Matter.",
+   "en": "It presents Aqara Zigbee devices to Matter systems."
+  },
+  "maker": {
+   "name": "Il ponte della marca",
+   "price": null,
+   "url": null,
+   "it": "Vedi la scheda del prodotto.",
+   "en": "See the product page.",
+   "en_name": "The brand’s own bridge"
+  }
+ },
+ "rules": [
+  {
+   "a": "zigbee",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un coordinatore Zigbee, cioè un’antenna come la chiavetta ZBT-2 sul Raspberry Pi.",
+    "en": "It needs a Zigbee coordinator, an antenna such as the ZBT-2 stick on the Raspberry Pi."
+   },
+   "url": "https://www.home-assistant.io/integrations/zha/"
+  },
+  {
+   "a": "zigbee",
+   "b": "mesh",
+   "ok": "yes",
+   "how": {
+    "it": "Gli apparecchi a corrente passano il messaggio ai vicini. Quelli a pila dormono e non lo passano.",
+    "en": "Mains-powered devices pass the message on. Battery ones sleep and do not."
+   },
+   "url": "https://www.zigbee2mqtt.io/advanced/zigbee/01_zigbee_network.html"
+  },
+  {
+   "a": "thread",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un router di confine Thread: la ZBT-2 sul Raspberry Pi, un HomePod mini o un Nest Hub.",
+    "en": "It needs a Thread border router: the ZBT-2 on the Raspberry Pi, a HomePod mini or a Nest Hub."
+   },
+   "url": "https://www.home-assistant.io/integrations/matter/"
+  },
+  {
+   "a": "thread",
+   "b": "lan",
+   "ok": "via",
+   "how": {
+    "it": "Il router di confine unisce la rete Thread al Wi-Fi e al cavo di casa.",
+    "en": "The border router joins the Thread network to the home Wi-Fi and cable."
+   },
+   "url": "https://openthread.io/guides/border-router"
+  },
+  {
+   "a": "thread",
+   "b": "zigbee",
+   "ok": "no",
+   "how": {
+    "it": "Sono due reti diverse. Un apparecchio Thread non passa messaggi a uno Zigbee: li unisce il cervello.",
+    "en": "They are two different networks. A Thread device does not relay for a Zigbee one: the brain joins them."
+   },
+   "url": "https://www.home-assistant.io/integrations/zha/"
+  },
+  {
+   "a": "zbt2",
+   "b": "zigbee+thread",
+   "ok": "part",
+   "how": {
+    "it": "Una chiavetta ZBT-2 usa Zigbee oppure Thread. Se in casa ci sono entrambi, ne servono due.",
+    "en": "One ZBT-2 stick runs Zigbee or Thread. If the home has both, you need two."
+   },
+   "url": "https://www.home-assistant.io/green"
+  },
+  {
+   "a": "matter",
+   "b": "pi",
+   "ok": "yes",
+   "how": {
+    "it": "Home Assistant è un controller Matter e comanda gli apparecchi Matter in casa, su Wi-Fi o Thread.",
+    "en": "Home Assistant is a Matter controller and drives Matter devices at home, over Wi-Fi or Thread."
+   },
+   "url": "https://www.home-assistant.io/integrations/matter/"
+  },
+  {
+   "a": "matter",
+   "b": "zigbee",
+   "ok": "via",
+   "how": {
+    "it": "Matter vede gli apparecchi Zigbee solo se una centralina li presenta come ponte.",
+    "en": "Matter sees Zigbee devices only when a hub presents them as a bridge."
+   },
+   "url": "https://csa-iot.org/all-solutions/matter/matter-faq/"
+  },
+  {
+   "a": "matter",
+   "b": "multi",
+   "ok": "yes",
+   "how": {
+    "it": "Lo stesso apparecchio Matter può stare in più case digitali insieme, per esempio Apple e Home Assistant.",
+    "en": "The same Matter device can belong to several systems at once, for example Apple and Home Assistant."
+   },
+   "url": "https://csa-iot.org/all-solutions/matter/matter-faq/"
+  },
+  {
+   "a": "wifi",
+   "b": "pi",
+   "ok": "yes",
+   "how": {
+    "it": "Passa dal router di casa. Con un’integrazione locale non esce mai su internet.",
+    "en": "It goes through the home router. With a local integration it never leaves for the internet."
+   },
+   "url": "https://www.home-assistant.io/integrations/shelly/"
+  },
+  {
+   "a": "ble",
+   "b": "pi",
+   "ok": "yes",
+   "how": {
+    "it": "Il Bluetooth arriva vicino. Gli apparecchi Shelly a corrente possono fare da ripetitore.",
+    "en": "Bluetooth reaches a short way. Mains-powered Shelly devices can act as a relay."
+   },
+   "url": "https://www.home-assistant.io/integrations/shelly/"
+  },
+  {
+   "a": "zwave",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un’antenna Z-Wave, come la ZWA-2.",
+    "en": "It needs a Z-Wave antenna, such as the ZWA-2."
+   },
+   "url": "https://www.home-assistant.io/integrations/zwave_js/"
+  },
+  {
+   "a": "ir",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un trasmettitore a infrarossi nella stanza, in vista dell’apparecchio.",
+    "en": "It needs an infrared transmitter in the room, in sight of the appliance."
+   },
+   "url": "https://www.home-assistant.io/integrations/infrared/"
+  },
+  {
+   "a": "rf433",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un trasmettitore 433 MHz. Molti di questi apparecchi non rispondono: non sai se hanno ubbidito.",
+    "en": "It needs a 433 MHz transmitter. Many of these devices do not answer: you cannot know whether they obeyed."
+   },
+   "url": "https://www.home-assistant.io/integrations/radio_frequency/"
+  },
+  {
+   "a": "somfy",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "I motori Somfy RTS passano dalla TaHoma o da un trasmettitore RFXCOM.",
+    "en": "Somfy RTS motors go through the TaHoma or an RFXCOM transmitter."
+   },
+   "url": "https://www.home-assistant.io/integrations/overkiz/"
+  },
+  {
+   "a": "ajax",
+   "b": "pi",
+   "ok": "part",
+   "how": {
+    "it": "La centrale Ajax avvisa Home Assistant con il protocollo SIA. È solo ascolto.",
+    "en": "The Ajax hub tells Home Assistant through the SIA protocol. It is listen only."
+   },
+   "url": "https://www.home-assistant.io/integrations/sia/"
+  },
+  {
+   "a": "knx",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Serve un’interfaccia KNX/IP nel quadro.",
+    "en": "It needs a KNX/IP interface in the panel."
+   },
+   "url": "https://www.home-assistant.io/integrations/knx/"
+  },
+  {
+   "a": "bticino",
+   "b": "pi",
+   "ok": "via",
+   "how": {
+    "it": "Passa dal gateway BTicino e dal cloud Netatmo. Senza internet il comando a distanza si ferma.",
+    "en": "It goes through the BTicino gateway and the Netatmo cloud. Without internet, remote control stops."
+   },
+   "url": "https://www.home-assistant.io/integrations/netatmo/"
+  },
+  {
+   "a": "cloud",
+   "b": "pi",
+   "ok": "part",
+   "how": {
+    "it": "Il messaggio esce su internet, arriva al server della marca e torna indietro. Senza internet si ferma.",
+    "en": "The message leaves for the internet, reaches the brand’s server and comes back. Without internet it stops."
+   },
+   "url": "https://www.home-assistant.io/integrations/ring/"
+  },
+  {
+   "a": "matter",
+   "b": "apple",
+   "ok": "yes",
+   "how": {
+    "it": "Casa di Apple accetta gli apparecchi Matter dei tipi in elenco. Per Thread serve un HomePod o una Apple TV 4K.",
+    "en": "Apple Home accepts Matter devices of the listed types. Thread needs a HomePod or an Apple TV 4K."
+   },
+   "url": "https://support.apple.com/en-us/102135"
+  },
+  {
+   "a": "zigbee",
+   "b": "apple",
+   "ok": "via",
+   "how": {
+    "it": "Casa di Apple non ha una radio Zigbee: serve una centralina che faccia da ponte.",
+    "en": "Apple Home has no Zigbee radio: it needs a hub acting as a bridge."
+   },
+   "url": "https://support.apple.com/en-us/102135"
+  },
+  {
+   "a": "matter",
+   "b": "google",
+   "ok": "yes",
+   "how": {
+    "it": "Google Home accetta gli apparecchi Matter dei tipi in elenco e li comanda in casa.",
+    "en": "Google Home accepts Matter devices of the listed types and controls them at home."
+   },
+   "url": "https://developers.home.google.com/matter/supported-devices"
+  },
+  {
+   "a": "zigbee",
+   "b": "google",
+   "ok": "via",
+   "how": {
+    "it": "I dispositivi Google usano Wi-Fi, cavo e Thread. Per Zigbee serve un ponte.",
+    "en": "Google devices use Wi-Fi, cable and Thread. Zigbee needs a bridge."
+   },
+   "url": "https://support.google.com/googlenest/answer/12391458?hl=en"
+  },
+  {
+   "a": "matter",
+   "b": "alexa",
+   "ok": "yes",
+   "how": {
+    "it": "Un Echo accetta gli apparecchi Matter dei tipi in elenco, su Wi-Fi o Thread.",
+    "en": "An Echo accepts Matter devices of the listed types, over Wi-Fi or Thread."
+   },
+   "url": "https://developer.amazon.com/en-US/docs/alexa/smarthome/supported-matter-device-categories.html"
+  },
+  {
+   "a": "zigbee",
+   "b": "alexa",
+   "ok": "yes",
+   "how": {
+    "it": "Alcuni Echo hanno la radio Zigbee per lampadine, prese e serrature.",
+    "en": "Some Echo models have a Zigbee radio for bulbs, plugs and locks."
+   },
+   "url": "https://developer.amazon.com/en-US/docs/alexa/smarthome/zigbee-support.html"
+  },
+  {
+   "a": "leak",
+   "b": "alexa",
+   "ok": "no",
+   "how": {
+    "it": "Alexa conosce il sensore di perdite Matter, ma non gli assegna nessuna funzione.",
+    "en": "Alexa knows the Matter leak sensor but gives it no function."
+   },
+   "url": "https://developer.amazon.com/en-US/docs/alexa/smarthome/supported-matter-device-categories.html"
+  },
+  {
+   "a": "leak",
+   "b": "google",
+   "ok": "no",
+   "how": {
+    "it": "Il sensore di perdite non è tra i tipi Matter di Google Home.",
+    "en": "The leak sensor is not among Google Home’s Matter types."
+   },
+   "url": "https://developers.home.google.com/matter/supported-devices"
+  },
+  {
+   "a": "matter",
+   "b": "homey",
+   "ok": "yes",
+   "how": {
+    "it": "Homey Pro e Pro mini accettano Matter e fanno da router di confine Thread.",
+    "en": "Homey Pro and Pro mini accept Matter and act as a Thread border router."
+   },
+   "url": "https://homey.app/it-it/homey-pro-mini/"
+  },
+  {
+   "a": "zigbee",
+   "b": "homey",
+   "ok": "via",
+   "how": {
+    "it": "La radio Zigbee c’è, ma per ogni marca serve la sua app Homey.",
+    "en": "The Zigbee radio is there, but each brand needs its own Homey app."
+   },
+   "url": "https://homey.app/it-it/homey-pro/"
+  },
+  {
+   "a": "zigbee",
+   "b": "aqara",
+   "ok": "part",
+   "how": {
+    "it": "L’Hub M3 raccoglie gli apparecchi Aqara Zigbee. Per le altre marche passa da Matter.",
+    "en": "The Hub M3 gathers Aqara Zigbee devices. Other brands go through Matter."
+   },
+   "url": "https://eu.aqara.com/products/aqara-smart-hub-m3"
+  },
+  {
+   "a": "matter",
+   "b": "aqara",
+   "ok": "part",
+   "how": {
+    "it": "L’Hub M3 comanda anche apparecchi Matter di altre marche, ma non tutte le funzioni.",
+    "en": "The Hub M3 also drives Matter devices from other brands, but not every function."
+   },
+   "url": "https://eu.aqara.com/products/aqara-smart-hub-m3"
+  },
+  {
+   "a": "matter",
+   "b": "ikea",
+   "ok": "part",
+   "how": {
+    "it": "DIRIGERA è un controller Matter certificato e può gestire prodotti di altre marche.",
+    "en": "DIRIGERA is a certified Matter controller and can manage products from other brands."
+   },
+   "url": "https://www.ikea.com/global/en/newsroom/retail/the-new-smart-home-from-ikea-matter-compatible-251106/"
+  },
+  {
+   "a": "hue",
+   "b": "hue",
+   "ok": "yes",
+   "how": {
+    "it": "L’Hue Bridge comanda le luci Hue e le presenta anche a Matter. Home Assistant ci parla in casa.",
+    "en": "The Hue Bridge drives Hue lights and also presents them to Matter. Home Assistant talks to it at home."
+   },
+   "url": "https://www.philips-hue.com/en-gb/explore-hue/works-with/matter"
+  }
+ ],
+ "radio": {
+  "wifi": {
+   "m": [
+    30,
+    30
+   ],
+   "air": 50,
+   "url": "https://kb.shelly.cloud/knowledge-base/shelly-1-mini-gen4",
+   "src": {
+    "it": "Shelly: fino a 30 m in casa, 50 m fuori",
+    "en": "Shelly: up to 30 m indoors, 50 m outdoors"
+   },
+   "years": 2,
+   "dev": "Shelly Flood S Gen4",
+   "durl": "https://www.shelly.com/it/products/shelly-flood-s-gen4"
+  },
+  "zigbee": {
+   "m": [
+    10,
+    100
+   ],
+   "air": null,
+   "url": "https://csa-iot.org/all-solutions/zigbee/zigbee-faq/",
+   "src": {
+    "it": "Connectivity Standards Alliance: da 10 a 100 m secondo potenza e ambiente",
+    "en": "Connectivity Standards Alliance: 10 to 100 m depending on power and surroundings"
+   },
+   "years": 3,
+   "dev": "Aqara FP300 (Zigbee)",
+   "durl": "https://eu.aqara.com/products/presence-multi-sensor-fp300"
+  },
+  "thread": {
+   "m": null,
+   "air": null,
+   "url": "https://www.threadgroup.org/What-is-Thread/Thread-Benefits",
+   "src": {
+    "it": "Thread Group non pubblica un numero in metri",
+    "en": "Thread Group does not publish a figure in metres"
+   },
+   "years": 2,
+   "dev": "Aqara FP300 (Thread)",
+   "durl": "https://eu.aqara.com/products/presence-multi-sensor-fp300"
+  },
+  "ble": {
+   "m": [
+    10,
+    10
+   ],
+   "air": 30,
+   "url": "https://kb.shelly.cloud/knowledge-base/shelly-1-mini-gen4",
+   "src": {
+    "it": "Shelly: fino a 10 m in casa, 30 m fuori",
+    "en": "Shelly: up to 10 m indoors, 30 m outdoors"
+   },
+   "years": null
+  },
+  "zwave": {
+   "m": [
+    50,
+    50
+   ],
+   "air": 150,
+   "url": "https://help.aeotec.com/support/solutions/articles/6000230466-door-window-sensor-7-series-700-technical-specifications",
+   "src": {
+    "it": "Aeotec Door/Window Sensor 7: oltre 50 m in casa, 150 m fuori",
+    "en": "Aeotec Door/Window Sensor 7: more than 50 m indoors, 150 m outdoors"
+   },
+   "years": 3,
+   "dev": "Aeotec Door/Window Sensor 7",
+   "durl": "https://help.aeotec.com/support/solutions/articles/6000230466-door-window-sensor-7-series-700-technical-specifications"
+  },
+  "rf868": {
+   "m": null,
+   "air": 2000,
+   "url": "https://ajax.systems/it/support/manuals/hub-2/",
+   "src": {
+    "it": "Ajax Hub 2: fino a 2.000 m in campo aperto",
+    "en": "Ajax Hub 2: up to 2,000 m in open air"
+   },
+   "years": 7,
+   "dev": "Ajax DoorProtect",
+   "durl": "https://ajax.systems/it/products/specs/doorprotect-jeweller/"
+  }
+ },
+ "eco": {
+  "homeyapps": {
+   "Shelly": "https://homey.app/en-us/app/cloud.shelly/Shelly/",
+   "Nuki": "https://homey.app/en-us/app/io.nuki/Nuki/",
+   "Netatmo": "https://homey.app/en-us/app/com.netatmo/Netatmo/",
+   "Ring": "https://homey.app/en-us/app/com.amazon.ring/Ring/",
+   "Somfy": "https://homey.app/en-us/app/com.somfy/"
+  },
+  "apple": {
+   "url": "https://support.apple.com/en-us/102135",
+   "hub": "https://support.apple.com/en-us/102557"
+  },
+  "google": {
+   "url": "https://developers.home.google.com/matter/supported-devices",
+   "hub": "https://support.google.com/googlenest/answer/12391458?hl=en"
+  },
+  "alexa": {
+   "url": "https://developer.amazon.com/en-US/docs/alexa/smarthome/supported-matter-device-categories.html",
+   "hub": "https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html",
+   "zigbee": "https://developer.amazon.com/en-US/docs/alexa/smarthome/zigbee-support.html"
+  }
+ }
+}

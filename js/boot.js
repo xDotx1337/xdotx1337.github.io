@@ -1,0 +1,4 @@
+// Load the data, then start the page named in the address.
+(async()=>{const get=async f=>{const r=await fetch('data/'+f);if(!r.ok)throw Error(f+' '+r.status);return r.json()};
+try{const [d,l,m,n]=await Promise.all(['devices.json','labour.json','milan.json','nil.geojson'].map(get));DATA={devices:d,labour:l,milan:m,nil:n};LAB=l;catalogue(d);const soft=f=>get(f).catch(()=>null);const [w,f,k,...M]=await Promise.all(['wiring','life','links','market_light','market_house','market_brain'].map(n=>soft(n+'.json')));Object.assign(DATA,{wiring:w,life:f,links:k,market:M.flatMap(x=>x||[])});marketFill()}catch(e){console.error(e);$('page').innerHTML=`<p class="boot">Dati non caricati. Ricarica la pagina. / Data did not load. Reload the page.</p>`;return}
+cfg=P.map((p,i)=>tier(lev[i],i));fresh();const s=window.claude?.hot?.data;if(s?.cfg){cfg=s.cfg;lev=s.lev}show_();setTimeout(pics,500);window.claude?.hot?.snapshot(()=>({cfg,lev}))})();

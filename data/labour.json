@@ -1,0 +1,2053 @@
+{
+ "checked": "2026-12-28",
+ "items": [
+  {
+   "job": "callout",
+   "low": 30,
+   "high": 50,
+   "unit": {
+    "it": "a chiamata",
+    "en": "per call-out"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Diritto di chiamata standard di un elettricista a Milano.",
+    "en": "Standard electrician call-out fee in Milan."
+   },
+   "source": "Elettricista Milano Pronto Intervento",
+   "url": "https://elettricistamilanoprontointervento.it/blog/prezzi-elettricista-milano-2026",
+   "year": 2026,
+   "page_date": "2026-01",
+   "area": "Milano",
+   "quote": "Chiamata standard: 30 - 50 euro"
+  },
+  {
+   "job": "callout",
+   "low": 50,
+   "high": 90,
+   "unit": {
+    "it": "a chiamata",
+    "en": "per call-out"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Uscita con verifica dell’impianto.",
+    "en": "Call-out including a check of the wiring."
+   },
+   "source": "ilPronto – Elettricista",
+   "url": "https://ilpronto.it/prezzi/elettricista",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Chiamata + verifica impianto … €50-90"
+  },
+  {
+   "job": "callout",
+   "low": 30,
+   "high": 30,
+   "unit": {
+    "it": "a chiamata",
+    "en": "per call-out"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Uscita a Milano di un tecnico informatico, una volta per intervento.",
+    "en": "IT technician call-out in Milan, once per job."
+   },
+   "source": "Consulenza PC Milano",
+   "url": "https://consulenzapc.it/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "30 € Una volta per intervento."
+  },
+  {
+   "job": "callout",
+   "low": 30,
+   "high": 30,
+   "unit": {
+    "it": "a chiamata",
+    "en": "per call-out"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Uscita a domicilio del tecnico informatico. Si aggiunge il 4% di contributi.",
+    "en": "IT technician home call-out. A 4% contribution is added."
+   },
+   "source": "OkayComputer Milano",
+   "url": "https://www.okaycomputer.it/prezzi/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Costo uscita del tecnico informatico a domicilio 30€"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 30,
+   "high": 50,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Elettricista a Milano, interventi standard.",
+    "en": "Electrician in Milan, standard jobs."
+   },
+   "source": "Elettricista Milano Pronto Intervento",
+   "url": "https://elettricistamilanoprontointervento.it/blog/prezzi-elettricista-milano-2026",
+   "year": 2026,
+   "page_date": "2026-01",
+   "area": "Milano",
+   "quote": "Interventi standard 30 - 50 euro/ora"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 50,
+   "high": 70,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Elettricista a Milano, lavori specializzati.",
+    "en": "Electrician in Milan, specialised work."
+   },
+   "source": "Elettricista Milano Pronto Intervento",
+   "url": "https://elettricistamilanoprontointervento.it/blog/prezzi-elettricista-milano-2026",
+   "year": 2026,
+   "page_date": "2026-01",
+   "area": "Milano",
+   "quote": "Lavori specializzati 50 - 70 euro/ora"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 35,
+   "high": 55,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Elettricista autonomo, tariffa indicativa nazionale.",
+    "en": "Self-employed electrician, indicative national rate."
+   },
+   "source": "PreventivIA",
+   "url": "https://preventivia.it/blog/listino-prezzi-elettricista/",
+   "year": 2026,
+   "page_date": "2026-07-28",
+   "area": "Italia",
+   "quote": "Elettricista autonomo €35 – €55/ora"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 42,
+   "high": null,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza elettrica su Taskrabbit a Milano, prezzo di partenza.",
+    "en": "Electrical help on Taskrabbit in Milan, starting price."
+   },
+   "source": "Taskrabbit Milano – assistenza elettrica",
+   "url": "https://www.taskrabbit.it/locations/milano/elettricisti",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "partono da 42 € all'ora a Milano"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 34.13,
+   "high": 34.13,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Prezzario dei lavori pubblici: operaio di livello C3 per impianti elettrici, antintrusione e videosorveglianza, spese generali e utile compresi. È un valore per appalti pubblici, non una tariffa al privato.",
+    "en": "Public-works price list: level C3 worker for electrical, intruder-alarm and CCTV systems, overheads and profit included. A public-tender figure, not a consumer rate."
+   },
+   "source": "Regione Lombardia – Prezzario 2026, Parte 3",
+   "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/09-infrastrutture-trasporti-e-mobilit%C3%A0/01-acquisti-e-contratti-pubblici/02-prezzario-regionale-dei-lavori-pubblici/02-prezzario-regionale-dei-lavori-pubblici-infr/allegati/allegato-2026-unico/allegati-corretti/all-parte-3-elenco-prezzi-risorse-elementari-umane-materiali-strumentali-e-produttive-tecnologiche.pdf",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Lombardia",
+   "quote": "Operaio metalmeccanico di livello C3 … 34,13€ … idraulici, elettrici, termoidraulici"
+  },
+  {
+   "job": "hour_electrician",
+   "low": 50,
+   "high": 80,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione hardware di un impianto Home Assistant, elettricista più sistemista.",
+    "en": "Home Assistant hardware installation, electrician plus systems technician."
+   },
+   "source": "Domus Tech",
+   "url": "https://domustechsrls.com/home-assistant-costo-installazione/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Installazione hardware (elettricista + sistemista): 50-80€/ora"
+  },
+  {
+   "job": "hour_it",
+   "low": 40,
+   "high": 40,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Interventi a domicilio a Milano (computer, Wi-Fi, reti).",
+    "en": "Home visit work in Milan (computers, Wi-Fi, networks)."
+   },
+   "source": "Consulenza PC Milano",
+   "url": "https://consulenzapc.it/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Lavoro 40 € /ora A domicilio."
+  },
+  {
+   "job": "hour_it",
+   "low": 30,
+   "high": 30,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza informatica per privati. Si aggiunge il 4% di contributi.",
+    "en": "IT support for private customers. A 4% contribution is added."
+   },
+   "source": "OkayComputer Milano",
+   "url": "https://www.okaycomputer.it/prezzi/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Costo orario per assistenza informatica privati 30€/h"
+  },
+  {
+   "job": "hour_it",
+   "low": 70,
+   "high": 70,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza informatica su chiamata, più 50 € di uscita.",
+    "en": "On-call IT support, plus a €50 call-out fee."
+   },
+   "source": "MATMAG IT Solutions",
+   "url": "https://matmag.biz/prezzi-trasparenti.html",
+   "year": 2026,
+   "page_date": "2026-09",
+   "area": "Milano",
+   "quote": "Assistenza Su Chiamata … 70€ /ora … più costo di chiamata di 50€"
+  },
+  {
+   "job": "hour_it",
+   "low": 50,
+   "high": 100,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione software di Home Assistant.",
+    "en": "Home Assistant software configuration."
+   },
+   "source": "Domus Tech",
+   "url": "https://domustechsrls.com/home-assistant-costo-installazione/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Configurazione software HA : 50-100€/ora"
+  },
+  {
+   "job": "relay",
+   "low": 50,
+   "high": 70,
+   "unit": {
+    "it": "a punto luce",
+    "en": "per light point"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione professionale di un modulo Shelly.",
+    "en": "Professional fitting of a Shelly module."
+   },
+   "source": "Voltio (Padova)",
+   "url": "https://voltio.it/blog/automazione-tapparelle-shelly-padova",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Un'installazione professionale costa €50-70 a punto luce"
+  },
+  {
+   "job": "relay",
+   "low": 40,
+   "high": 70,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Sostituzione di una presa o di un interruttore, materiali e manodopera compresi. Non è un relè smart.",
+    "en": "Replacing a socket or switch, materials and labour included. Not a smart relay."
+   },
+   "source": "Edil Milano – Elettricista",
+   "url": "https://edil-milano.it/elettricista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Sostituzione presa o interruttore 40 – 70 € … materiali e manodopera compresi"
+  },
+  {
+   "job": "relay",
+   "low": 40,
+   "high": 40,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione di un interruttore smart Wi-Fi; il listino dichiara prezzi con manodopera e materiali.",
+    "en": "Fitting a Wi-Fi smart switch; the list says prices include labour and materials."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione interruttore smart Wi-Fi nr €40,00"
+  },
+  {
+   "job": "relay",
+   "low": 20,
+   "high": 35,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Sostituzione di un interruttore o di una presa, circa 25 minuti.",
+    "en": "Replacing a switch or socket, about 25 minutes."
+   },
+   "source": "InstallaPro",
+   "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Sostituzione interruttore o presa 20–35 € circa 25'"
+  },
+  {
+   "job": "relay",
+   "low": 50,
+   "high": 100,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Installazione di un punto luce: lampada, interruttore o presa.",
+    "en": "Installing a light point: lamp, switch or socket."
+   },
+   "source": "ilPronto – Elettricista",
+   "url": "https://ilpronto.it/prezzi/elettricista",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Lampada, interruttore, presa … €50-100"
+  },
+  {
+   "job": "shutter_ctrl",
+   "low": 100,
+   "high": 100,
+   "unit": {
+    "it": "per 2 moduli",
+    "en": "for 2 modules"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per installare 2 Shelly 2PM già acquistati su 2 tapparelle elettriche (Milano, 26 nov 2026).",
+    "en": "Quote for fitting 2 customer-owned Shelly 2PM on 2 electric shutters (Milan, 26 Nov 2026)."
+   },
+   "source": "ProntoPro – Installazione Shelly, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-shelly_135177_34697",
+   "year": 2026,
+   "page_date": "2026-11-26",
+   "area": "Milano",
+   "quote": "26 nov 2026 100 € - 100 € … installazione di due moduli Shelly 2PM Gen3, già in mio possesso"
+  },
+  {
+   "job": "shutter_ctrl",
+   "low": 250,
+   "high": 250,
+   "unit": {
+    "it": "per 2 moduli",
+    "en": "for 2 modules"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per installare 2 Shelly 2PM già acquistati su 2 tapparelle elettriche (Milano, 10 lug 2026).",
+    "en": "Quote for fitting 2 customer-owned Shelly 2PM on 2 electric shutters (Milan, 10 Jul 2026)."
+   },
+   "source": "ProntoPro – Installazione Shelly, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-shelly_135177_34697",
+   "year": 2026,
+   "page_date": "2026-11-26",
+   "area": "Milano",
+   "quote": "10 lug 2026 250 € - 250 €"
+  },
+  {
+   "job": "shutter_ctrl",
+   "low": 400,
+   "high": 400,
+   "unit": {
+    "it": "per 3 tapparelle",
+    "en": "for 3 shutters"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per rendere controllabili via Wi-Fi 3 tapparelle elettriche (Milano, 26 mar 2026).",
+    "en": "Quote for making 3 electric shutters Wi-Fi controllable (Milan, 26 Mar 2026)."
+   },
+   "source": "ProntoPro – Installazione Domotica, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-domotica_112500_34697",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "26 mar 2026 400 € - 400 € … rendere domotiche 3 tapparelle elettriche"
+  },
+  {
+   "job": "shutter_ctrl",
+   "low": 90,
+   "high": 130,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Tapparella già motorizzata: modulo Shelly, installazione e configurazione.",
+    "en": "Already motorised shutter: Shelly module, fitting and configuration."
+   },
+   "source": "Voltio (Padova)",
+   "url": "https://voltio.it/blog/automazione-tapparelle-shelly-padova",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "1 tapparella (già motorizzata) | Shelly 2.5 + installazione + configurazione | €90-130"
+  },
+  {
+   "job": "shutter_motor",
+   "low": 150,
+   "high": 150,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Sola manodopera per passare da tapparella manuale a motorizzata, motore escluso.",
+    "en": "Labour only, manual to motorised shutter, motor excluded."
+   },
+   "source": "Borromeo Infissi (Peschiera Borromeo)",
+   "url": "https://borromeoinfissi.com/quanto-costa-motorizzare-una-tapparella",
+   "year": 2026,
+   "page_date": "2026-07-08",
+   "area": "Milano",
+   "quote": "€ 150 per il passaggio da manuale a motorizzata … Prezzi IVA esclusa."
+  },
+  {
+   "job": "shutter_motor",
+   "low": 180,
+   "high": 250,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Fornitura e posa di un motore standard con pulsante.",
+    "en": "Supply and fitting of a standard motor with push button."
+   },
+   "source": "Fabbro 24h Milano – Tapparelle",
+   "url": "https://www.fabbro24hmilano.com/motorizzazione-tapparelle/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "Fornitura e posa di motore tubolare base con comando a pulsante. Prezzo per singola tapparella. … € 180,00 – € 250,00"
+  },
+  {
+   "job": "shutter_motor",
+   "low": 280,
+   "high": 360,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Motorizzazione Wi-Fi con controllo da app.",
+    "en": "Wi-Fi motorisation with app control."
+   },
+   "source": "Fabbro 24h Milano – Tapparelle",
+   "url": "https://www.fabbro24hmilano.com/motorizzazione-tapparelle/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "Motorizzazione tapparelle wifi con controllo da app … € 280,00 – € 360,00"
+  },
+  {
+   "job": "shutter_motor",
+   "low": 80,
+   "high": 120,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Sostituzione di un motore esistente, sola manodopera.",
+    "en": "Replacing an existing motor, labour only."
+   },
+   "source": "Fabbro 24h Milano – Tapparelle",
+   "url": "https://www.fabbro24hmilano.com/motorizzazione-tapparelle/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "Prezzo indicativo per manodopera (escluso motore). … € 80,00 – € 120,00"
+  },
+  {
+   "job": "shutter_motor",
+   "low": 249,
+   "high": null,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Motorizzazione completa, prezzo di partenza.",
+    "en": "Complete motorisation, starting price."
+   },
+   "source": "Riparazione Tapparelle Milano",
+   "url": "https://www.riparazionetapparelle.milano.it/servizi/montaggio-motore-tapparelle-milano/",
+   "year": 2025,
+   "page_date": "2025",
+   "area": "Milano",
+   "quote": "Motorizzazione completa da €249 … Prezzi IVA esclusa"
+  },
+  {
+   "job": "shutter_motor",
+   "low": 130,
+   "high": 130,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Motore tubolare da 20 Nm; il listino dichiara manodopera e materiali inclusi.",
+    "en": "20 Nm tubular motor; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Motore tapparella tubolare 20Nm nr €130,00"
+  },
+  {
+   "job": "energy",
+   "low": 50,
+   "high": 100,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Montaggio di un misuratore Shelly EM nel quadro: mezz’ora su un quadro accessibile, impresa abilitata.",
+    "en": "Fitting a Shelly EM meter in the consumer unit: half an hour on an accessible board, qualified firm."
+   },
+   "source": "BalconeSolare.it – Shelly EM Gen3",
+   "url": "https://balconesolare.it/recensioni/shelly-em-gen3/",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Italia",
+   "quote": "per un lavoro di mezz’ora su un quadro accessibile, si colloca intorno ai 50-100 €"
+  },
+  {
+   "job": "energy",
+   "low": 45.54,
+   "high": 45.54,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Prezzario dei lavori pubblici: contattore da 20 A su guida DIN, fornitura e installazione.",
+    "en": "Public-works price list: 20 A DIN-rail contactor, supplied and installed."
+   },
+   "source": "Regione Lombardia – Prezzario 2026, Parte 2 (impianti)",
+   "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/09-infrastrutture-trasporti-e-mobilit%C3%A0/01-acquisti-e-contratti-pubblici/02-prezzario-regionale-dei-lavori-pubblici/02-prezzario-regionale-dei-lavori-pubblici-infr/allegati/allegato-2026-unico/allegati-corretti/all-parte-2-elenco-prezzi-impianti-meccanici-elettrici-elettrotecnici-idraulici-e-antincendi.pdf",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Lombardia",
+   "quote": "OPERA: Contattore; tensione nominale Un [V] = 230 | corrente nominale In [A] = 20; n° contatti [-] = 1NA. Incluso: contenitore plastico. … 45,54€ … adatto al montaggio su guida DIN"
+  },
+  {
+   "job": "lock",
+   "low": 150,
+   "high": 150,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione di una serratura smart elettronica; il listino dichiara manodopera e materiali inclusi.",
+    "en": "Fitting an electronic smart lock; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione serratura smart elettronica nr €150,00"
+  },
+  {
+   "job": "lock",
+   "low": 300,
+   "high": 300,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "incl",
+   "what": {
+    "it": "Manodopera più modello base Nuki, Tedee o Danalock.",
+    "en": "Labour plus a basic Nuki, Tedee or Danalock model."
+   },
+   "source": "Fabbro 24h Milano – Serrature smart",
+   "url": "https://www.fabbro24hmilano.com/installazione-serrature-smart-digitali-biometriche/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "Installazione serratura Bluetooth/WiFi (manodopera + Nuki/Tedee/Danalock base) … € 300,00"
+  },
+  {
+   "job": "lock",
+   "low": 50,
+   "high": 50,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "incl",
+   "what": {
+    "it": "Sola configurazione dell’app e della domotica.",
+    "en": "App and smart-home set-up only."
+   },
+   "source": "Fabbro 24h Milano – Serrature smart",
+   "url": "https://www.fabbro24hmilano.com/installazione-serrature-smart-digitali-biometriche/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "Configurazione e setup app/domotica (se non incluso nel prezzo della serratura) … € 50,00"
+  },
+  {
+   "job": "lock",
+   "low": 250,
+   "high": null,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Montaggio di un dispositivo digitale, costo stimato di partenza.",
+    "en": "Fitting a digital lock device, estimated starting price."
+   },
+   "source": "Cerco fabbro a Milano",
+   "url": "https://www.cercofabbroamilano.it/installazione-serrature-smart-digitali-biometriche-a-milano-brera/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Montaggio dispositivo digitale € 250,00"
+  },
+  {
+   "job": "lock",
+   "low": 480,
+   "high": null,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Installazione di Nuki Smart Lock a Milano, prezzo di partenza; la pagina non dice se la serratura è compresa.",
+    "en": "Nuki Smart Lock installation in Milan, starting price; the page does not say whether the lock is included."
+   },
+   "source": "Torchio Dario (Milano)",
+   "url": "https://www.torchiodario.it/lavori-eseguiti/nuki-smart-lock-chiudere-la-porta-con-un-clic-o-codice/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Milano",
+   "quote": "I nostri prezzi partono da € 480 + IVA."
+  },
+  {
+   "job": "intercom",
+   "low": 80,
+   "high": 150,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivi per collegare e configurare un apriporta Wi-Fi su videocitofono BTicino già predisposto (Sesto San Giovanni, 29 mag 2026).",
+    "en": "Quotes for wiring and configuring a Wi-Fi door opener on a prepared BTicino video intercom (Sesto San Giovanni, 29 May 2026)."
+   },
+   "source": "ProntoPro – Installazione Domotica, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-domotica_112500_34697",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "29 mag 2026 80 € - 150 € … Installazione apri porta wifi su videocitofono BTcino. Impianto già predisposto, da collegare e configurare."
+  },
+  {
+   "job": "intercom",
+   "low": 80,
+   "high": 140,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Citofono analogico per una singola utenza.",
+    "en": "Analogue intercom handset for one flat."
+   },
+   "source": "Edil Milano – Citofonista",
+   "url": "https://edil-milano.it/citofonista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Citofono analogico singolo 80 – 140 €"
+  },
+  {
+   "job": "intercom",
+   "low": 230,
+   "high": 470,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Videocitofono per una singola utenza, apparecchio e installazione.",
+    "en": "Video intercom for one flat, device and fitting."
+   },
+   "source": "Edil Milano – Citofonista",
+   "url": "https://edil-milano.it/citofonista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Videocitofono singolo 230 – 470 € … tra apparecchio e installazione"
+  },
+  {
+   "job": "radiator",
+   "low": 30,
+   "high": 60,
+   "unit": {
+    "it": "a termosifone",
+    "en": "per radiator"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Sola manodopera quando va cambiato il corpo valvola (idraulico).",
+    "en": "Labour only when the valve body has to be replaced (plumber)."
+   },
+   "source": "WeAreBlog",
+   "url": "https://www.weareblog.it/valvole-termostatiche-vecchi-termosifoni/",
+   "year": 2026,
+   "page_date": "2026-10-17",
+   "area": "Italia",
+   "quote": "tra 30 e 60 euro a radiatore per la sola installazione quando va cambiato il corpo valvola"
+  },
+  {
+   "job": "radiator",
+   "low": 80,
+   "high": 180,
+   "unit": {
+    "it": "a termosifone",
+    "en": "per radiator"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Sostituzione del corpo valvola con posa della testina termostatica, Milano.",
+    "en": "Replacing the valve body and fitting a thermostatic head, Milan."
+   },
+   "source": "GHLE Project Milano",
+   "url": "https://www.ghle.it/post/ristrutturare-riscaldamento-centralizzato",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Milano",
+   "quote": "Sostituzione del corpo valvola e installazione di una testa termostatica … 80–180 €"
+  },
+  {
+   "job": "radiator",
+   "low": 120,
+   "high": 150,
+   "unit": {
+    "it": "per 3 valvole",
+    "en": "for 3 valves"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per sostituire 3 valvole termostatiche (provincia di Torino, 12 ott 2026).",
+    "en": "Quote for replacing 3 thermostatic valves (Turin area, 12 Oct 2026)."
+   },
+   "source": "ProntoPro – Valvole Termostatiche",
+   "url": "https://prontopro.it/costi-prezzi/valvole-termostatiche_111942",
+   "year": 2026,
+   "page_date": "2026-10-12",
+   "area": "Italia",
+   "quote": "120 € - 150 € … Sostituire 3 valvole termostatiche"
+  },
+  {
+   "job": "thermostat",
+   "low": 100,
+   "high": 150,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivi per montare un termostato alimentato a 230 V acquistato dal cliente (Milano, 1 nov 2026).",
+    "en": "Quotes for fitting a 230 V thermostat bought by the customer (Milan, 1 Nov 2026)."
+   },
+   "source": "ProntoPro – Installazione Termostato",
+   "url": "https://prontopro.it/costi-prezzi/installazione-termostato_6517",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Milano",
+   "quote": "01 nov 2026 100 € - 150 €"
+  },
+  {
+   "job": "thermostat",
+   "low": 100,
+   "high": 100,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per sostituire un cronotermostato e portare l’alimentazione (Sesto San Giovanni, 14 dic 2026).",
+    "en": "Quote for replacing a programmable thermostat and wiring its power (Sesto San Giovanni, 14 Dec 2026)."
+   },
+   "source": "ProntoPro – Installazione Termostato",
+   "url": "https://prontopro.it/costi-prezzi/installazione-termostato_6517",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Milano",
+   "quote": "14 dic 2026 100 € - 100 € … Devo sostituire il mio crono termostato"
+  },
+  {
+   "job": "thermostat",
+   "low": 150,
+   "high": 150,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione di un termostato Netatmo o tado; il listino dichiara manodopera e materiali inclusi.",
+    "en": "Fitting a Netatmo or tado thermostat; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione termostato smart Netatmo nr €150,00 … Installazione termostato smart Tado nr €150,00"
+  },
+  {
+   "job": "thermostat",
+   "low": 100,
+   "high": 250,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Installazione di un termostato Wi-Fi con programmazione.",
+    "en": "Fitting a Wi-Fi thermostat with programming."
+   },
+   "source": "ilPronto – Caldaista",
+   "url": "https://ilpronto.it/prezzi/caldaista",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Termostato WiFi + programmazione … €100-250"
+  },
+  {
+   "job": "thermostat",
+   "low": 100,
+   "high": 270,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Termostato ambiente, materiali e manodopera compresi.",
+    "en": "Room thermostat, materials and labour included."
+   },
+   "source": "Edil Milano – Elettricista",
+   "url": "https://edil-milano.it/elettricista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Termostato ambiente 100 – 270 €"
+  },
+  {
+   "job": "ac",
+   "low": 79,
+   "high": 79,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione di un dispositivo smart (la pagina cita anche i climatizzatori): account, app e spiegazione. Dispositivo escluso, trasferta calcolata a parte.",
+    "en": "Set-up of one smart device (the page also names air conditioners): account, app and walkthrough. Device excluded, travel charged separately."
+   },
+   "source": "Dedalab – dispositivi smart",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-dispositivi-smart-iot-tv-termostati-riconoscitori-vocali-luci-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Il prezzo attuale è: 79,00€. … climatizzatori … Durata intervento 1-2 ore"
+  },
+  {
+   "job": "alarm",
+   "low": 300,
+   "high": 500,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Antifurto base, sola manodopera, materiali esclusi.",
+    "en": "Basic alarm system, labour only, materials excluded."
+   },
+   "source": "Elettricista Milano Pronto Intervento",
+   "url": "https://elettricistamilanoprontointervento.it/blog/prezzi-elettricista-milano-2026",
+   "year": 2026,
+   "page_date": "2026-01",
+   "area": "Milano",
+   "quote": "parte da 300-500 euro per la sola manodopera, esclusi i materiali"
+  },
+  {
+   "job": "alarm",
+   "low": 400,
+   "high": 800,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Antifurto base per appartamento: installazione, configurazione, materiali e garanzia inclusi.",
+    "en": "Basic alarm for a flat: fitting, configuration, materials and warranty included."
+   },
+   "source": "Ristrutturazioni Milano – Antifurti",
+   "url": "https://ristrutturazioni.milano.it/antifurto-milano/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Sistema antifurto base (casa piccola o appartamento) €400 – €800 … I prezzi includono installazione, configurazione, materiali e garanzia."
+  },
+  {
+   "job": "alarm",
+   "low": 600,
+   "high": 2200,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Fascia di prezzo media per un antifurto di casa a Milano.",
+    "en": "Average price band for a home alarm in Milan."
+   },
+   "source": "ProntoPro – Installazione Allarme Casa, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-allarme-casa_6233_34697",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "600 € - 2200 €"
+  },
+  {
+   "job": "camera",
+   "low": 80,
+   "high": 80,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Telecamera IP Wi-Fi da interno; il listino dichiara manodopera e materiali inclusi.",
+    "en": "Indoor Wi-Fi camera; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione telecamera IP Wi-Fi interna nr €80,00"
+  },
+  {
+   "job": "camera",
+   "low": 100,
+   "high": 100,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Telecamera IP Wi-Fi da esterno; il listino dichiara manodopera e materiali inclusi.",
+    "en": "Outdoor Wi-Fi camera; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione telecamera IP Wi-Fi esterna nr €100,00"
+  },
+  {
+   "job": "camera",
+   "low": 119,
+   "high": 179,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Telecamera Wi-Fi: 119 € la sola configurazione, 179 € con installazione. Telecamera esclusa.",
+    "en": "Wi-Fi camera: €119 set-up only, €179 with fitting. Camera excluded."
+   },
+   "source": "Dedalab – telecamere Wi-Fi",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-telecamere-wi-fi-per-abitazioni-negozi-magazzini-uffici-giardini-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Fascia di prezzo: da 119,00€ a 179,00€ … Configurazione Configurazione e installazione"
+  },
+  {
+   "job": "camera",
+   "low": 160,
+   "high": 160,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivo per fissare su un balcone con cappotto una telecamera già acquistata (Novate Milanese, 7 ago 2026).",
+    "en": "Quote for mounting a customer-owned camera on an insulated balcony wall (Novate Milanese, 7 Aug 2026)."
+   },
+   "source": "ProntoPro – Installazione Telecamere, Milano",
+   "url": "https://prontopro.it/costi-prezzi/milano-installazione-telecamere_113234_34697",
+   "year": 2026,
+   "page_date": "2026-08-07",
+   "area": "Milano",
+   "quote": "07 ago 2026 160 € - 160 € … installare una telecamera già acquistata sul balcone"
+  },
+  {
+   "job": "wifi",
+   "low": 80,
+   "high": 80,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione di una rete Wi-Fi o LAN.",
+    "en": "Wi-Fi or LAN configuration."
+   },
+   "source": "Riparazione PC Milano",
+   "url": "https://www.riparazionepcmilano.it/costo-assistenza-computer-milano.html",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Configurazione rete WiFi/LAN 80€"
+  },
+  {
+   "job": "wifi",
+   "low": 49,
+   "high": 49,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione di reti Wi-Fi e cablate, configurazione del modem router. Si aggiunge il 4% di contributi.",
+    "en": "Wi-Fi and wired network installation, router configuration. A 4% contribution is added."
+   },
+   "source": "OkayComputer Milano",
+   "url": "https://www.okaycomputer.it/prezzi/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione reti wifi e cablate. Configurazione modem router adsl e fibra ottica 49€"
+  },
+  {
+   "job": "wifi",
+   "low": 69,
+   "high": 89,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Ripristino della connessione (69 €) o installazione di una nuova connessione con modem router (89 €).",
+    "en": "Restoring a connection (€69) or installing a new one with router (€89)."
+   },
+   "source": "Dedalab – modem e router",
+   "url": "https://dedalab.net/servizi/ripristino-connessione-internet-e-installazione-configurazione-modem-router-adsl-fibra-ottica-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Fascia di prezzo: da 69,00€ a 89,00€"
+  },
+  {
+   "job": "wifi",
+   "low": 50,
+   "high": 80,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Preventivi per collegare 2 range extender a un modem Sky (Milano, 15 set 2026).",
+    "en": "Quotes for connecting 2 range extenders to a Sky modem (Milan, 15 Sep 2026)."
+   },
+   "source": "ProntoPro – Assistenza connessione a Internet",
+   "url": "https://prontopro.it/costi-prezzi/assistenza-connessione-dispositivo-a-internet_112720",
+   "year": 2026,
+   "page_date": "2026-09-15",
+   "area": "Milano",
+   "quote": "15 set 2026 50 € - 80 € … collegare due range extender"
+  },
+  {
+   "job": "ap",
+   "low": 150,
+   "high": 300,
+   "unit": {
+    "it": "a punto",
+    "en": "per access point"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Access point aziendale: montaggio, manodopera e configurazione, apparecchio escluso.",
+    "en": "Business access point: mounting, labour and configuration, device excluded."
+   },
+   "source": "BullTech (Monza Brianza e Milano)",
+   "url": "https://bulltech.it/servizi/wifi-aziendale",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Lombardia",
+   "quote": "L'installazione di un access point aziendale costa €150-300 a punto (manodopera e configurazione)"
+  },
+  {
+   "job": "ap",
+   "low": 89,
+   "high": 599,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Miglioramento della rete Wi-Fi secondo la superficie: 89 € fino a 40 m², 159 € da 40 a 120 m² (valori dal selettore della pagina). Apparecchi esclusi.",
+    "en": "Wi-Fi improvement priced by floor area: €89 up to 40 m², €159 for 40–120 m² (from the page’s selector). Devices excluded."
+   },
+   "source": "Dedalab – reti Wi-Fi",
+   "url": "https://dedalab.net/servizi/configurazione-ripristino-e-miglioramento-reti-wifi-nuove-non-funzionanti-o-lente-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese-in-tutta-i/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Fascia di prezzo: da 89,00€ a 599,00€"
+  },
+  {
+   "job": "setup_visit",
+   "low": 49.99,
+   "high": 49.99,
+   "unit": {
+    "it": "a visita di 60 minuti",
+    "en": "per 60-minute visit"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Consulenza e configurazione a domicilio di tutti i dispositivi, domotica e assistenti vocali compresi.",
+    "en": "Home advice and set-up of all devices, smart home and voice assistants included."
+   },
+   "source": "MediaWorld – Servizi a domicilio",
+   "url": "https://www.mediaworld.it/it/service/servizi-a-domicilio",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Italia",
+   "quote": "CONFIGURAZIONE E CONSULENZA A 49,99€ Intervento a domicilio di 60 minuti"
+  },
+  {
+   "job": "setup_visit",
+   "low": 79,
+   "high": 79,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione di un dispositivo smart in 1-2 ore, trasferta calcolata a parte.",
+    "en": "Set-up of one smart device in 1–2 hours, travel charged separately."
+   },
+   "source": "Dedalab – dispositivi smart",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-dispositivi-smart-iot-tv-termostati-riconoscitori-vocali-luci-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Il prezzo attuale è: 79,00€. … 1-2 ore (a seconda del tipo di dispositivo)."
+  },
+  {
+   "job": "setup_visit",
+   "low": 600,
+   "high": null,
+   "unit": {
+    "it": "a progetto",
+    "en": "per project"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Luci e termostato smart in un appartamento già finito, prezzo di partenza.",
+    "en": "Smart lights and thermostat in a finished flat, starting price."
+   },
+   "source": "CasaXpert (provincia di Milano)",
+   "url": "https://casaxpert.it/servizi/domotica-smart-home/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Da €600 Luci e termostato smart in un appartamento già finito"
+  },
+  {
+   "job": "smoke",
+   "low": 149,
+   "high": 149,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Sensore di fumo Wi-Fi compreso, con attivazione e app. Trasferta calcolata a parte.",
+    "en": "Wi-Fi smoke sensor included, with activation and app. Travel charged separately."
+   },
+   "source": "Dedalab – sensori di incendio",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-sensori-di-incendio-fuoco-wifi-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese-in-tutta-italia-e-svizzera/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Il prezzo attuale è: 149,00€. … ✓ Sensore di incendio. … Durata intervento 45 minuti"
+  },
+  {
+   "job": "leak",
+   "low": 149,
+   "high": 149,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Sensore di allagamento Wi-Fi compreso, con attivazione e app. Trasferta calcolata a parte.",
+    "en": "Wi-Fi leak sensor included, with activation and app. Travel charged separately."
+   },
+   "source": "Dedalab – sensori di allagamento",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-sensori-di-allagamento-wifi-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese-in-tutta-italia-e-svizzera/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Il prezzo attuale è: 149,00€. … ✓ Sensore d’allagamento. … Durata intervento 45 minuti"
+  },
+  {
+   "job": "leak",
+   "low": 120,
+   "high": 300,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Solo la valvola motorizzata per l’acqua, installazione esclusa.",
+    "en": "Motorised water valve only, installation excluded."
+   },
+   "source": "Isov.it",
+   "url": "https://www.isov.it/quali-sistemi-smart-sono-utili-per-monitorare-acqua-e-gas-le-soluzioni-che-prevengono-le-brutte-sorprese-in-bolletta/",
+   "year": 2026,
+   "page_date": "2026-08-23",
+   "area": "Italia",
+   "quote": "120-300 euro per una valvola motorizzata, più installazione"
+  },
+  {
+   "job": "plug",
+   "low": 25,
+   "high": 25,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Installazione di una presa smart Wi-Fi; il listino dichiara manodopera e materiali inclusi.",
+    "en": "Fitting a Wi-Fi smart socket; the list says labour and materials included."
+   },
+   "source": "Sporext / L’Artigiano – Automazioni a Milano, listino 2026",
+   "url": "https://sporext-group.com/milano/automazioni",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Installazione presa smart Wi-Fi nr €25,00"
+  },
+  {
+   "job": "voice",
+   "low": 49.99,
+   "high": 49.99,
+   "unit": {
+    "it": "a visita di 60 minuti",
+    "en": "per 60-minute visit"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione a domicilio, assistenti vocali compresi.",
+    "en": "Home set-up, voice assistants included."
+   },
+   "source": "MediaWorld – Servizi a domicilio",
+   "url": "https://www.mediaworld.it/it/service/servizi-a-domicilio",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Italia",
+   "quote": "Servizio Assistenza e configurazione a 49,99€ … assistenti vocali, domotica, IP cam"
+  },
+  {
+   "job": "voice",
+   "low": 79,
+   "high": 79,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Configurazione di Alexa, Google o Siri in 1-2 ore. Dispositivo escluso.",
+    "en": "Alexa, Google or Siri set-up in 1–2 hours. Device excluded."
+   },
+   "source": "Dedalab – dispositivi smart",
+   "url": "https://dedalab.net/servizi/configurazione-e-installazione-dispositivi-smart-iot-tv-termostati-riconoscitori-vocali-luci-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/",
+   "year": 2026,
+   "page_date": "not stated",
+   "area": "Lombardia",
+   "quote": "Alexa, Google, Siri assistenti speakers vocali … Il prezzo attuale è: 79,00€."
+  },
+  {
+   "job": "dico",
+   "low": 140,
+   "high": 280,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Certificazione dell’impianto elettrico a Milano.",
+    "en": "Certification of the electrical installation, Milan."
+   },
+   "source": "Edil Milano – Elettricista",
+   "url": "https://edil-milano.it/elettricista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Certificazione impianto 140 – 280 €"
+  },
+  {
+   "job": "dico",
+   "low": 100,
+   "high": 250,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "excl",
+   "what": {
+    "it": "Dichiarazione di conformità rilasciata dall’elettricista che ha fatto il lavoro.",
+    "en": "Declaration of conformity issued by the electrician who did the work."
+   },
+   "source": "InstallaPro",
+   "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Quando è fatta dall'elettricista che ha eseguito il lavoro, di solito costa tra 100 e 250 €"
+  },
+  {
+   "job": "dico",
+   "low": 80,
+   "high": 150,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Dichiarazione di conformità, quando non è già compresa nel prezzo.",
+    "en": "Declaration of conformity when not already included."
+   },
+   "source": "PreventivIA",
+   "url": "https://preventivia.it/blog/listino-prezzi-elettricista/",
+   "year": 2026,
+   "page_date": "2026-07-28",
+   "area": "Italia",
+   "quote": "incluso nel prezzi o €80-150 a parte"
+  },
+  {
+   "job": "care_year",
+   "low": 69.99,
+   "high": 69.99,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Un intervento a domicilio di 1 ora e 365 giorni di assistenza da remoto.",
+    "en": "One 1-hour home visit and 365 days of remote support."
+   },
+   "source": "MediaWorld – Servizi a domicilio",
+   "url": "https://www.mediaworld.it/it/service/servizi-a-domicilio",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Italia",
+   "quote": "Intervento a domicilio di 1 ora e 365 giorni di supporto tecnico da remoto"
+  },
+  {
+   "job": "care_year",
+   "low": 120,
+   "high": null,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Manutenzione e controllo annuale dell’impianto di videosorveglianza.",
+    "en": "Annual maintenance and check-up of a camera system."
+   },
+   "source": "Elettricista Milano e Provincia – Videosorveglianza",
+   "url": "https://www.elettricistamilanoeprovincia.it/servizi-elettricista/impianti-videosorveglianza-milano/",
+   "year": 2025,
+   "page_date": "2025",
+   "area": "Milano",
+   "quote": "Manutenzione e check-up annuale impianto … da 120€"
+  },
+  {
+   "job": "care_year",
+   "low": 100,
+   "high": 170,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Manutenzione annuale del citofono.",
+    "en": "Annual intercom maintenance."
+   },
+   "source": "Edil Milano – Citofonista",
+   "url": "https://edil-milano.it/citofonista-milano-e-provincia/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Manutenzione annuale 100 – 170 €"
+  },
+  {
+   "job": "care_year",
+   "low": 80,
+   "high": 150,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Manutenzione dell’antifurto di una casa standard.",
+    "en": "Alarm maintenance for a standard home."
+   },
+   "source": "Protecta Group",
+   "url": "https://www.protectagroup.it/manutenzione-annuale-sistema-antifurto/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Per un impianto casa standard: 80-150€ annui."
+  },
+  {
+   "job": "care_year",
+   "low": 19,
+   "high": null,
+   "unit": {
+    "it": "al mese",
+    "en": "per month"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Monitoraggio, aggiornamenti, backup e assistenza da remoto, prezzo di partenza.",
+    "en": "Monitoring, updates, backups and remote support, starting price."
+   },
+   "source": "Zerofactorys",
+   "url": "https://zerofactorys.com/pricing/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "da 19 €/mese"
+  },
+  {
+   "job": "care_year",
+   "low": 500,
+   "high": 1500,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Contratto residenziale con aggiornamenti, assistenza da remoto e interventi urgenti a domicilio.",
+    "en": "Residential contract with updates, remote support and emergency visits."
+   },
+   "source": "Domus Tech",
+   "url": "https://domustechsrls.com/home-assistant-costo-installazione/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Italia",
+   "quote": "Per installazioni residenziali: 500-1.500€/anno."
+  },
+  {
+   "job": "remote_support",
+   "low": 19.99,
+   "high": 19.99,
+   "unit": {
+    "it": "a sessione di 60 minuti",
+    "en": "per 60-minute session"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza da remoto per configurare e usare i dispositivi.",
+    "en": "Remote help setting up and using devices."
+   },
+   "source": "MediaWorld – Servizi a domicilio",
+   "url": "https://www.mediaworld.it/it/service/servizi-a-domicilio",
+   "year": 2026,
+   "page_date": "2026-12",
+   "area": "Italia",
+   "quote": "ASSISTENZA DA REMOTO A 19,99€ Intervento da remoto* di 60 minuti"
+  },
+  {
+   "job": "remote_support",
+   "low": 40,
+   "high": 40,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Lavoro da remoto, senza costo di uscita.",
+    "en": "Remote work, no call-out fee."
+   },
+   "source": "Consulenza PC Milano",
+   "url": "https://consulenzapc.it/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Da remoto 40 € /ora Senza uscita."
+  },
+  {
+   "job": "remote_support",
+   "low": 30,
+   "high": 30,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza via internet per problemi software. Si aggiunge il 4% di contributi.",
+    "en": "Online help with software problems. A 4% contribution is added."
+   },
+   "source": "OkayComputer Milano",
+   "url": "https://www.okaycomputer.it/prezzi/",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Assistenza computer via internet per problematiche a livello software 30€/h"
+  },
+  {
+   "job": "remote_support",
+   "low": 20,
+   "high": 20,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "what": {
+    "it": "Assistenza da remoto.",
+    "en": "Remote support."
+   },
+   "source": "Riparazione PC Milano",
+   "url": "https://www.riparazionepcmilano.it/costo-assistenza-computer-milano.html",
+   "year": 2026,
+   "page_date": "2026",
+   "area": "Milano",
+   "quote": "Assistenza remota 20€"
+  }
+ ],
+ "recommended": {
+  "callout": {
+   "price": 30,
+   "unit": {
+    "it": "a chiamata",
+    "en": "per call-out"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Consulenza PC Milano e OkayComputer: 30 €; elettricisti a Milano: 30-50 € (Elettricista Milano Pronto Intervento).",
+    "en": "Consulenza PC Milano and OkayComputer: €30; Milan electricians: €30–50 (Elettricista Milano Pronto Intervento)."
+   }
+  },
+  "hour_electrician": {
+   "price": 45,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Dentro la fascia 30-50 € per Milano (Elettricista Milano Pronto Intervento) e 35-55 € per un autonomo (PreventivIA).",
+    "en": "Within €30–50 for Milan (Elettricista Milano Pronto Intervento) and €35–55 for a sole trader (PreventivIA)."
+   }
+  },
+  "hour_it": {
+   "price": 40,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Tariffa pubblicata da Consulenza PC Milano: 40 € all’ora a domicilio.",
+    "en": "Rate published by Consulenza PC Milano: €40 per hour at home."
+   }
+  },
+  "relay": {
+   "price": 50,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Voltio: 50-70 € a punto per un modulo Shelly; Edil Milano: 40-70 € per sostituire un interruttore. Modulo escluso.",
+    "en": "Voltio: €50–70 per point for a Shelly module; Edil Milano: €40–70 to replace a switch. Module excluded."
+   }
+  },
+  "shutter_ctrl": {
+   "price": 70,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Preventivi ProntoPro a Milano: 100 € e 250 € per 2 moduli già acquistati, cioè 50-125 € a tapparella. Modulo escluso.",
+    "en": "ProntoPro quotes in Milan: €100 and €250 for 2 customer-owned modules, i.e. €50–125 per shutter. Module excluded."
+   }
+  },
+  "shutter_motor": {
+   "price": 150,
+   "unit": {
+    "it": "a tapparella",
+    "en": "per shutter"
+   },
+   "vat": "excl",
+   "basis": {
+    "it": "Listino Borromeo Infissi: 150 € di manodopera da manuale a motorizzata. Motore e IVA esclusi.",
+    "en": "Borromeo Infissi price list: €150 labour, manual to motorised. Motor and VAT excluded."
+   }
+  },
+  "energy": {
+   "price": 80,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Dentro la fascia 50-100 € di BalconeSolare.it per un misuratore nel quadro. Fonte nazionale, dispositivo escluso.",
+    "en": "Within the €50–100 given by BalconeSolare.it for a meter in the consumer unit. National source, device excluded."
+   }
+  },
+  "lock": {
+   "price": 110,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: uscita 30 € più 2 ore a 40 € (Consulenza PC); la durata di 1-2 ore è quella di Dedalab per un dispositivo smart. Serratura esclusa. Confronto: Sporext 150 €.",
+    "en": "Calculated: €30 call-out plus 2 hours at €40 (Consulenza PC); the 1–2 hour duration is Dedalab’s for a smart device. Lock excluded. Compare: Sporext €150."
+   }
+  },
+  "intercom": {
+   "price": 100,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Dentro la fascia 80-150 € dei preventivi ProntoPro per un apriporta Wi-Fi su videocitofono BTicino (Sesto San Giovanni). Modulo escluso.",
+    "en": "Within the €80–150 ProntoPro quotes for a Wi-Fi door opener on a BTicino video intercom (Sesto San Giovanni). Module excluded."
+   }
+  },
+  "radiator": {
+   "price": 20,
+   "unit": {
+    "it": "a termosifone",
+    "en": "per radiator"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: 40 € all’ora (Consulenza PC) per 30 minuti, tempo stimato da noi. Solo testina smart su valvola compatibile, durante una visita; il corpo valvola spetta all’idraulico (30-60 € di manodopera, WeAreBlog).",
+    "en": "Calculated: €40 per hour (Consulenza PC) for 30 minutes, our own time estimate. Smart head on a compatible valve only, during a visit; the valve body is a plumber’s job (€30–60 labour, WeAreBlog)."
+   }
+  },
+  "thermostat": {
+   "price": 100,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Preventivi ProntoPro per un termostato fornito dal cliente: 100-150 € a Milano, 100 € a Sesto San Giovanni. Termostato escluso.",
+    "en": "ProntoPro quotes for a customer-supplied thermostat: €100–150 in Milan, €100 in Sesto San Giovanni. Thermostat excluded."
+   }
+  },
+  "ac": {
+   "price": 79,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Prezzo Dedalab per configurare un dispositivo smart, climatizzatori compresi (prezzo scontato, listino 99 €). Nessun prezzo pubblicato per il solo telecomando a infrarossi.",
+    "en": "Dedalab’s price to set up one smart device, air conditioners included (discounted, list price €99). No published price for an infrared controller alone."
+   }
+  },
+  "alarm": {
+   "price": 300,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Elettricista Milano Pronto Intervento: 300-500 € di sola manodopera per un antifurto base; qui il minimo della fascia. Materiali esclusi.",
+    "en": "Elettricista Milano Pronto Intervento: €300–500 labour only for a basic alarm; this is the bottom of that range. Materials excluded."
+   }
+  },
+  "camera": {
+   "price": 100,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Sporext a Milano: 80 € da interno, 100 € da esterno; Dedalab: 119-179 €. Telecamera esclusa.",
+    "en": "Sporext in Milan: €80 indoor, €100 outdoor; Dedalab: €119–179. Camera excluded."
+   }
+  },
+  "wifi": {
+   "price": 80,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Riparazione PC Milano: 80 € per configurare una rete Wi-Fi o LAN. Apparecchi esclusi.",
+    "en": "Riparazione PC Milano: €80 to configure a Wi-Fi or LAN network. Devices excluded."
+   }
+  },
+  "ap": {
+   "price": 150,
+   "unit": {
+    "it": "ad access point",
+    "en": "per access point"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Minimo della fascia BullTech, 150-300 € a punto (prezzo per aziende). Access point e cablaggio esclusi.",
+    "en": "Bottom of BullTech’s €150–300 per point (business price). Access point and cabling excluded."
+   }
+  },
+  "setup_visit": {
+   "price": 110,
+   "unit": {
+    "it": "a visita di 2 ore",
+    "en": "per 2-hour visit"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: uscita 30 € più 2 ore a 40 €, tariffe di Consulenza PC Milano. Confronto: MediaWorld 49,99 € per 60 minuti.",
+    "en": "Calculated: €30 call-out plus 2 hours at €40, Consulenza PC Milano’s rates. Compare: MediaWorld €49.99 for 60 minutes."
+   }
+  },
+  "smoke": {
+   "price": 30,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: 40 € all’ora (Consulenza PC) per 45 minuti, durata indicata da Dedalab. Durante una visita, sensore escluso.",
+    "en": "Calculated: €40 per hour (Consulenza PC) for 45 minutes, the duration given by Dedalab. During a visit, sensor excluded."
+   }
+  },
+  "leak": {
+   "price": 30,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: 40 € all’ora (Consulenza PC) per 45 minuti, durata indicata da Dedalab. Solo sensore, non la valvola. Durante una visita, sensore escluso.",
+    "en": "Calculated: €40 per hour (Consulenza PC) for 45 minutes, the duration given by Dedalab. Sensor only, not the valve. During a visit, sensor excluded."
+   }
+  },
+  "sensor": {
+   "price": 10,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: 40 € all’ora (Consulenza PC) per 15 minuti, tempo stimato da noi. Sensore senza fili, durante una visita, dispositivo escluso.",
+    "en": "Calculated: €40 per hour (Consulenza PC) for 15 minutes, our own time estimate. Wireless sensor, during a visit, device excluded."
+   }
+  },
+  "plug": {
+   "price": 10,
+   "unit": {
+    "it": "cadauno",
+    "en": "each"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Calcolo: 40 € all’ora (Consulenza PC) per 15 minuti, tempo stimato da noi. Presa o lampadina, durante una visita, dispositivo escluso. Confronto: Sporext 25 €.",
+    "en": "Calculated: €40 per hour (Consulenza PC) for 15 minutes, our own time estimate. Plug or bulb, during a visit, device excluded. Compare: Sporext €25."
+   }
+  },
+  "voice": {
+   "price": 50,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "MediaWorld: 49,99 € per 60 minuti a domicilio, assistenti vocali compresi; arrotondato. Dispositivo escluso.",
+    "en": "MediaWorld: €49.99 for 60 minutes at home, voice assistants included; rounded. Device excluded."
+   }
+  },
+  "dico": {
+   "price": 150,
+   "unit": {
+    "it": "a intervento",
+    "en": "per job"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Dentro le fasce di Edil Milano (140-280 €), InstallaPro (100-250 €) e PreventivIA (80-150 €).",
+    "en": "Within the ranges of Edil Milano (€140–280), InstallaPro (€100–250) and PreventivIA (€80–150)."
+   }
+  },
+  "care_year": {
+   "price": 120,
+   "unit": {
+    "it": "all’anno",
+    "en": "per year"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Dentro le fasce di Edil Milano (100-170 €) e Protecta (80-150 €), per citofoni e antifurti. Confronto: MediaWorld 69,99 €.",
+    "en": "Within the ranges of Edil Milano (€100–170) and Protecta (€80–150), for intercoms and alarms. Compare: MediaWorld €69.99."
+   }
+  },
+  "remote_support": {
+   "price": 30,
+   "unit": {
+    "it": "all’ora",
+    "en": "per hour"
+   },
+   "vat": "not stated",
+   "basis": {
+    "it": "Tariffa OkayComputer Milano: 30 € all’ora via internet (più 4% di contributi). Confronto: MediaWorld 19,99 € per 60 minuti, Consulenza PC 40 €.",
+    "en": "OkayComputer Milano’s rate: €30 per hour online (plus 4% contribution). Compare: MediaWorld €19.99 for 60 minutes, Consulenza PC €40."
+   }
+  }
+ },
+ "typical": {
+  "it": [
+   {
+    "text": "Motorizzare una tapparella richiede di solito 1-2 ore.",
+    "source": "Borromeo Infissi (Peschiera Borromeo)",
+    "url": "https://borromeoinfissi.com/quanto-costa-motorizzare-una-tapparella"
+   },
+   {
+    "text": "Rendere smart 4 tapparelle già motorizzate richiede 2-3 ore.",
+    "source": "Voltio (Padova)",
+    "url": "https://voltio.it/blog/automazione-tapparelle-shelly-padova"
+   },
+   {
+    "text": "Sostituire un interruttore o una presa richiede circa 25 minuti.",
+    "source": "InstallaPro",
+    "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/"
+   },
+   {
+    "text": "Montare un videocitofono richiede circa 2 ore e 30 minuti.",
+    "source": "InstallaPro",
+    "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/"
+   },
+   {
+    "text": "Montare un misuratore di energia in un quadro accessibile richiede circa mezz’ora.",
+    "source": "BalconeSolare.it – Shelly EM Gen3",
+    "url": "https://balconesolare.it/recensioni/shelly-em-gen3/"
+   },
+   {
+    "text": "Installare e configurare un dispositivo smart, come un termostato o un assistente vocale, richiede 1-2 ore.",
+    "source": "Dedalab – dispositivi smart",
+    "url": "https://dedalab.net/servizi/configurazione-e-installazione-dispositivi-smart-iot-tv-termostati-riconoscitori-vocali-luci-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/"
+   },
+   {
+    "text": "Installare e configurare un sensore di allagamento Wi-Fi richiede 45 minuti.",
+    "source": "Dedalab – sensori di allagamento",
+    "url": "https://dedalab.net/servizi/configurazione-e-installazione-sensori-di-allagamento-wifi-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese-in-tutta-italia-e-svizzera/"
+   },
+   {
+    "text": "Montare una Nuki Smart Lock Ultra richiede meno di 15 minuti, senza forare, secondo il rivenditore.",
+    "source": "VeroLED",
+    "url": "https://veroled.it/distribuzione/nuki/p/smart-lock-ultra/"
+   }
+  ],
+  "en": [
+   {
+    "text": "Motorising a shutter usually takes 1–2 hours.",
+    "source": "Borromeo Infissi (Peschiera Borromeo)",
+    "url": "https://borromeoinfissi.com/quanto-costa-motorizzare-una-tapparella"
+   },
+   {
+    "text": "Making 4 already motorised shutters smart takes 2–3 hours.",
+    "source": "Voltio (Padova)",
+    "url": "https://voltio.it/blog/automazione-tapparelle-shelly-padova"
+   },
+   {
+    "text": "Replacing a switch or socket takes about 25 minutes.",
+    "source": "InstallaPro",
+    "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/"
+   },
+   {
+    "text": "Fitting a video intercom takes about 2 hours 30 minutes.",
+    "source": "InstallaPro",
+    "url": "https://installapro.it/blog/fac-simile-preventivo-impianto-elettrico/"
+   },
+   {
+    "text": "Fitting an energy meter in an accessible consumer unit takes about half an hour.",
+    "source": "BalconeSolare.it – Shelly EM Gen3",
+    "url": "https://balconesolare.it/recensioni/shelly-em-gen3/"
+   },
+   {
+    "text": "Installing and setting up one smart device, such as a thermostat or voice assistant, takes 1–2 hours.",
+    "source": "Dedalab – dispositivi smart",
+    "url": "https://dedalab.net/servizi/configurazione-e-installazione-dispositivi-smart-iot-tv-termostati-riconoscitori-vocali-luci-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese/"
+   },
+   {
+    "text": "Installing and setting up a Wi-Fi leak sensor takes 45 minutes.",
+    "source": "Dedalab – sensori di allagamento",
+    "url": "https://dedalab.net/servizi/configurazione-e-installazione-sensori-di-allagamento-wifi-a-milano-monza-e-brianza-bergamo-brescia-como-cremona-lecco-lodi-mantova-pavia-sondrio-varese-in-tutta-italia-e-svizzera/"
+   },
+   {
+    "text": "Fitting a Nuki Smart Lock Ultra takes under 15 minutes, without drilling, according to the retailer.",
+    "source": "VeroLED",
+    "url": "https://veroled.it/distribuzione/nuki/p/smart-lock-ultra/"
+   }
+  ]
+ }
+}

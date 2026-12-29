@@ -1,0 +1,277 @@
+{
+ "updated": "2026-12-28",
+ "facts": [
+  {
+   "slot": "rad",
+   "claim": {
+    "it": "In un condominio seguito dall’ENEA, testine termostatiche connesse e contabilizzazione hanno ridotto i consumi di oltre il 16%.",
+    "en": "In a block of flats monitored by ENEA, connected radiator heads and heat metering cut consumption by over 16%."
+   },
+   "number": 16,
+   "unit": "%",
+   "source": "ENEA, RT/2016/15",
+   "url": "https://iris.enea.it/bitstream/20.500.12079/6743/1/RT-2016-15-ENEA.pdf",
+   "year": 2016,
+   "caveat": {
+    "it": "Un solo edificio, valore corretto per il clima. Il risultato dipende da come usi le temperature.",
+    "en": "One building, adjusted for weather. The result depends on how you use the temperatures."
+   }
+  },
+  {
+   "slot": "rad",
+   "claim": {
+    "it": "A Torino, valvole termostatiche e contabilizzazione hanno fatto risparmiare in media il 5,4% in un condominio.",
+    "en": "In Turin, valves and metering saved 5.4% on average in one block of flats."
+   },
+   "number": 5.4,
+   "unit": "%",
+   "source": "Tesi, Politecnico di Torino",
+   "url": "https://webthesis.biblio.polito.it/14591/1/tesi.pdf",
+   "year": 2020,
+   "caveat": {
+    "it": "Da una stagione all’altra si va dall’11% in più al 24% in meno. Testine manuali, non connesse.",
+    "en": "Season by season it ranged from 11% more to 24% less. Manual heads, not connected ones."
+   }
+  },
+  {
+   "slot": "rad",
+   "claim": {
+    "it": "tado dichiara un risparmio del 22% sul riscaldamento.",
+    "en": "tado claims a 22% saving on heating."
+   },
+   "number": 22,
+   "unit": "%",
+   "source": "tado (dichiarazione del produttore)",
+   "url": "https://shop.tado.com/it-it/products/smart-radiator-thermostat-x",
+   "year": 2026,
+   "caveat": {
+    "it": "È un dato del produttore. Le altre misure in questa pagina sono tutte più basse.",
+    "en": "This is a maker’s claim. The other measurements on this page are all lower."
+   }
+  },
+  {
+   "slot": "rad",
+   "claim": {
+    "it": "In una prova nel Regno Unito, testine automatiche su circa metà dei termosifoni hanno ridotto il consumo di gas del 2,8%.",
+    "en": "In a UK trial, automatic heads on about half the radiators cut gas use by 2.8%."
+   },
+   "number": 2.8,
+   "unit": "%",
+   "source": "Ofgem, relazione indipendente su Radbot",
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2022-03/Completed%20DA%20Independent%20Report%20-%20Radbot%20Smart%20TRV.pdf",
+   "year": 2022,
+   "caveat": {
+    "it": "Il produttore si aspettava circa l’8%. Dati di 37 case: in una il consumo è salito del 20%.",
+    "en": "The maker expected about 8%. Data from 37 homes: in one, use rose by 20%."
+   }
+  },
+  {
+   "slot": "energy",
+   "claim": {
+    "it": "Con il contratto da 3 kW il contatore può staccare quando superi i 3,3 kW.",
+    "en": "With a 3 kW contract the meter may trip when you go above 3.3 kW."
+   },
+   "number": 3.3,
+   "unit": "kW",
+   "source": "ARERA",
+   "url": "https://www.arera.it/consumatori/potenza-del-contatore",
+   "year": null,
+   "caveat": {
+    "it": "È la potenza del contratto più la tolleranza del 10%.",
+    "en": "It is the contract power plus the 10% allowance."
+   }
+  },
+  {
+   "slot": "energy",
+   "claim": {
+    "it": "Ogni kW in più di contratto costa circa 26 euro l’anno.",
+    "en": "Each extra kW on the contract costs about 26 euros a year."
+   },
+   "number": 26,
+   "unit": "€/kW",
+   "source": "ARERA",
+   "url": "https://www.arera.it/consumatori/potenza-del-contatore",
+   "year": null,
+   "caveat": {
+    "it": "IVA inclusa. Il cambio può avere un costo iniziale.",
+    "en": "VAT included. Changing may have initial fees."
+   }
+  },
+  {
+   "slot": "light",
+   "claim": {
+    "it": "In Italia il 20% di chi ha più di 65 anni è caduto almeno una volta in un anno, di solito in casa.",
+    "en": "In Italy 20% of over-65s fell at least once in a year, mostly at home."
+   },
+   "number": 20,
+   "unit": "%",
+   "source": "ISS EpiCentro, PASSI d’Argento",
+   "url": "https://www.epicentro.iss.it/passi-argento/info/archivio-2025",
+   "year": 2024,
+   "caveat": {
+    "it": "Dati raccolti con interviste nel 2023 e 2024.",
+    "en": "Data from interviews in 2023 and 2024."
+   }
+  },
+  {
+   "slot": "move",
+   "claim": {
+    "it": "Togliere i pericoli di casa, tra cui la luce scarsa, probabilmente riduce le cadute degli anziani del 26%.",
+    "en": "Removing home hazards, poor lighting included, probably reduces falls among older people by 26%."
+   },
+   "number": 26,
+   "unit": "%",
+   "source": "Cochrane, CD013258",
+   "url": "https://www.cochrane.org/CD013258",
+   "year": 2021,
+   "caveat": {
+    "it": "Prove raccolte fino a gennaio 2021. Vale per tutti gli interventi insieme, non per la sola luce. In chi rischia di più si arriva al 38%.",
+    "en": "Evidence up to January 2021. This covers all measures together, not lighting alone. For people at higher risk it reaches 38%."
+   }
+  },
+  {
+   "slot": "move",
+   "claim": {
+    "it": "Tra gli over 65 vittime di incidenti domestici, il 76,9% è caduto.",
+    "en": "Among over-65s who had an accident at home, 76.9% had a fall."
+   },
+   "number": 76.9,
+   "unit": "%",
+   "source": "Istat, citato da ISS EpiCentro",
+   "url": "https://www.epicentro.iss.it/passi-argento/dati/cadute-30-giorni",
+   "year": 2014,
+   "caveat": {
+    "it": "Dato del 2014. La stessa pagina indica la luce scarsa tra le cause.",
+    "en": "2014 figure. The same page lists poor lighting among the causes."
+   }
+  },
+  {
+   "slot": "alarm",
+   "claim": {
+    "it": "In provincia di Milano nel 2024 sono stati denunciati 9.451 furti in casa.",
+    "en": "In the province of Milan 9,451 home burglaries were reported in 2024."
+   },
+   "number": 9451,
+   "unit": "",
+   "source": "Il Giorno, su dati del Ministero dell’Interno e Censis",
+   "url": "https://www.ilgiorno.it/cronaca/furti-rapine-lombardia-ucdcazou",
+   "year": 2024,
+   "caveat": {
+    "it": "È il numero più alto in Lombardia, ma in rapporto agli abitanti la provincia è 43ª in Italia.",
+    "en": "It is the highest number in Lombardy, but relative to population the province ranks 43rd in Italy."
+   }
+  },
+  {
+   "slot": "alarm",
+   "claim": {
+    "it": "Il 72,6% di chi ha subito un furto dice che la casa era vuota.",
+    "en": "72.6% of burglary victims say the home was empty."
+   },
+   "number": 72.6,
+   "unit": "%",
+   "source": "Censis e Verisure",
+   "url": "https://www.censis.it/wp-content/uploads/2025/11/Rapporto-Verisure-Censis.-Sintesi-dei-principali-risultati.pdf",
+   "year": 2025,
+   "caveat": {
+    "it": "Indagine fatta con un produttore di allarmi. Si basa sui ricordi delle vittime.",
+    "en": "Survey run with an alarm company. It relies on victims’ memory."
+   }
+  },
+  {
+   "slot": "door",
+   "claim": {
+    "it": "Il 46,4% dei ladri è entrato da una finestra o portafinestra.",
+    "en": "46.4% of burglars came in through a window or balcony door."
+   },
+   "number": 46.4,
+   "unit": "%",
+   "source": "Censis e Verisure",
+   "url": "https://www.censis.it/wp-content/uploads/2025/11/Rapporto-Verisure-Censis.-Sintesi-dei-principali-risultati.pdf",
+   "year": 2025,
+   "caveat": {
+    "it": "Indagine fatta con un produttore di allarmi. Un sensore avvisa, non rende la finestra più robusta.",
+    "en": "Survey run with an alarm company. A sensor warns you, it does not make the window stronger."
+   }
+  },
+  {
+   "slot": "alarm",
+   "claim": {
+    "it": "In dieci anni le famiglie che hanno subito un furto in casa sono scese da 16,3 a 8,5 ogni 1.000.",
+    "en": "In ten years the households burgled fell from 16.3 to 8.5 per 1,000."
+   },
+   "number": 8.5,
+   "unit": "/1.000",
+   "source": "Istat, BES 2024",
+   "url": "https://www.istat.it/wp-content/uploads/2025/11/07-Sicurezza.pdf",
+   "year": 2024,
+   "caveat": {
+    "it": "Media italiana. Nel 2023 era 8,3. Un allarme può servire, ma il rischio non sta crescendo di colpo.",
+    "en": "Italian average. It was 8.3 in 2023. An alarm can help, but the risk is not soaring."
+   }
+  },
+  {
+   "slot": "leak",
+   "claim": {
+    "it": "Nel Regno Unito una perdita d’acqua in casa ha portato in media a un rimborso di 1.200 sterline.",
+    "en": "In the UK an internal water leak led to an average payout of £1,200."
+   },
+   "number": 1200,
+   "unit": "£",
+   "source": "Which?",
+   "url": "https://www.which.co.uk/news/article/the-most-common-home-insurance-claims-ajOQH1x0W5fK",
+   "year": 2024,
+   "caveat": {
+    "it": "Dato inglese: non abbiamo trovato un dato italiano pubblico altrettanto chiaro.",
+    "en": "UK figure: we found no Italian public figure as clear."
+   }
+  },
+  {
+   "slot": "smoke",
+   "claim": {
+    "it": "Negli Stati Uniti il rischio di morire in un incendio domestico è più basso del 54% dove il rilevatore funziona.",
+    "en": "In the United States the risk of dying in a home fire is 54% lower where smoke alarms work."
+   },
+   "number": 54,
+   "unit": "%",
+   "source": "NFPA",
+   "url": "https://www1.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/nfpa_smoke_alarms_in_u.s._home_fires.pdf",
+   "year": 2019,
+   "caveat": {
+    "it": "Dati statunitensi, incendi segnalati ai pompieri. Le case italiane sono costruite in modo diverso.",
+    "en": "US data, fires reported to fire departments. Italian homes are built differently."
+   }
+  },
+  {
+   "slot": "smoke",
+   "claim": {
+    "it": "In Italia si stimano 500-600 morti l’anno per monossido di carbonio.",
+    "en": "In Italy an estimated 500 to 600 people a year die from carbon monoxide."
+   },
+   "number": "500-600",
+   "unit": "",
+   "source": "Ministero della Salute, citato da Il Post",
+   "url": "https://www.ilpost.it/2025/01/02/avvelenamento-monossido-di-carbonio-allarmi/",
+   "year": 2015,
+   "caveat": {
+    "it": "Circa due terzi sono gesti volontari. I sensori di fumo in catalogo non sentono il monossido: serve un rilevatore apposito.",
+    "en": "About two thirds are intentional. The smoke alarms in our list do not detect it: you need a dedicated carbon monoxide alarm."
+   }
+  },
+  {
+   "slot": "bell",
+   "claim": {
+    "it": "Dal 2% al 25% delle consegne a casa va a vuoto al primo tentativo.",
+    "en": "Between 2% and 25% of home deliveries fail at the first attempt."
+   },
+   "number": "2-25",
+   "unit": "%",
+   "source": "ShippyPro",
+   "url": "https://www.shippypro.com/blog/it/consegna-fuori-casa-mercato-trend-2026",
+   "year": 2026,
+   "caveat": {
+    "it": "Dipende da paese e corriere: è la stima di un’azienda di spedizioni, non un dato su Milano.",
+    "en": "It depends on country and carrier: a shipping company’s estimate, not a Milan figure."
+   }
+  }
+ ]
+}

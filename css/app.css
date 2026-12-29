@@ -1,0 +1,14 @@
+/* Your app: the 3D flat above, the wall tablet under it, the phone beside both */
+.ga-top{padding:clamp(24px,3vw,42px) 0 clamp(36px,4vw,64px)}.ga-top header{display:grid;gap:12px;padding-bottom:22px}
+.ga-bar{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding-bottom:16px}.ga-bar label{display:flex;align-items:center;gap:10px;font-weight:600}.ga-bar select{width:auto;max-width:270px}
+.ga-try [aria-pressed=true]{background:var(--yel);color:var(--ink)}
+.ga-live{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:28px;align-items:start}.ga-l{display:grid;gap:12px}
+.ga-3d #stage{height:clamp(320px,52vh,560px)}.ga-3d{background:#101215}.ga-top #hint{min-height:21px;text-align:left;max-width:none;margin:0}
+.ga-reset{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--yel);color:var(--ink);padding:12px 16px}
+.ga-tab{background:#050607;padding:12px;border-radius:14px;box-shadow:0 0 0 1px #3a3f46,0 24px 50px #0009;aspect-ratio:16/10.4;min-width:790px}.ga-tab g3n-panel{border-radius:4px}
+.ga-tabw{overflow-x:auto}.ga-ph{position:sticky;top:84px;background:#050607;border-radius:44px;padding:11px;height:min(800px,calc(100vh - 104px));min-height:620px;box-shadow:0 0 0 1px #4a5058,0 24px 50px #0009}.ga-ph g3n-panel{border-radius:34px}
+.ga-seg{display:none!important}
+.ga-how{display:grid;gap:28px}.ga-how ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;border-top:6px solid var(--red)}.ga-how li{padding-top:22px;position:relative}.ga-how li::before{content:"";position:absolute;top:-14px;left:0;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 5px var(--red)}.ga-how li b{font-size:20px;font-weight:800;display:block;padding-bottom:6px}
+.ga-two{display:grid;grid-template-columns:1.35fr 1fr;gap:32px clamp(32px,5vw,80px);align-items:start}.ga-two>div{display:grid;gap:16px}.ga-two td{min-width:130px}.ga-no{padding-left:20px;display:grid;gap:12px}
+@media(max-width:1080px){.ga-seg{display:flex!important;padding-bottom:14px}.ga-live{grid-template-columns:minmax(0,1fr);gap:16px}.ga-ph{position:relative;top:0;width:100%;max-width:390px;height:760px;margin-inline:auto}.ga-live[data-v=phone] .ga-tabw,.ga-live[data-v=tab] .ga-ph{display:none}.ga-two{grid-template-columns:minmax(0,1fr)}.ga-how ol{grid-template-columns:1fr 1fr;border:0}.ga-how li::before{top:-6px}}
+@media(max-width:600px){.ga-how ol{grid-template-columns:1fr}.ga-3d #stage{height:74vw}.ga-ph{margin-inline:-6px;width:auto;max-width:none;border-radius:34px;padding:8px;height:720px}.ga-ph g3n-panel{border-radius:27px}.ga-bar label,.ga-bar select{width:100%;max-width:none}}

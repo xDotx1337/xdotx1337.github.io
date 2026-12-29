@@ -1,0 +1,1718 @@
+[
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 5, 4 GB",
+  "brand": "Raspberry Pi",
+  "tier": "mid",
+  "price": 125.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-5-4gb-ram",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, Wi-Fi 5, Bluetooth 5.0",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore da 27 W a parte",
+   "en": "USB-C, 27 W supply sold separately"
+  },
+  "use": {
+   "it": "Il cuore della centralina: esegue Home Assistant e la nostra app, e tiene le regole in casa.",
+   "en": "The heart of the hub: it runs Home Assistant and our app, and keeps the rules at home."
+  },
+  "limit": {
+   "it": "È solo la scheda: servono alimentatore, raffreddamento, memoria, custodia e antenna.",
+   "en": "This is the board alone: you still need the supply, cooling, storage, a case and an antenna."
+  },
+  "why": {
+   "it": "Per una casa normale basta questa: Home Assistant chiede almeno 2 GB.",
+   "en": "Enough for a normal home: Home Assistant asks for at least 2 GB."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Raspberry Pi",
+   "url": "https://www.home-assistant.io/integrations/raspberry_pi/",
+   "class": null,
+   "note": {
+    "it": "Il sistema ci gira sopra: non è un dispositivo da collegare.",
+    "en": "The system runs on it: it is not a device to connect."
+   }
+  },
+  "dims": [
+   85,
+   56,
+   17
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Alimentatore, memoria e antenna",
+   "en": "Supply, storage and antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 5, 8 GB",
+  "brand": "Raspberry Pi",
+  "tier": "top",
+  "price": 200.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-5-8gb-ram",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, Wi-Fi 5, Bluetooth 5.0",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore da 27 W a parte",
+   "en": "USB-C, 27 W supply sold separately"
+  },
+  "use": {
+   "it": "Stessa scheda con il doppio della memoria, per chi aggiunge telecamere con riconoscimento o molte app.",
+   "en": "The same board with twice the memory, for homes with camera recognition or many apps."
+  },
+  "limit": {
+   "it": "Costa 75 € più della versione da 4 GB. Per luci, tapparelle e termosifoni non cambia nulla.",
+   "en": "It costs €75 more than the 4 GB version. For lights, shutters and radiators it changes nothing."
+  },
+  "why": {
+   "it": "Se vuoi riconoscere persone nelle telecamere in casa, senza cloud.",
+   "en": "If you want to recognise people on cameras at home, without a cloud."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Raspberry Pi",
+   "url": "https://www.home-assistant.io/integrations/raspberry_pi/",
+   "class": null,
+   "note": {
+    "it": "Il sistema ci gira sopra: non è un dispositivo da collegare.",
+    "en": "The system runs on it: it is not a device to connect."
+   }
+  },
+  "dims": [
+   85,
+   56,
+   17
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Alimentatore, memoria e antenna",
+   "en": "Supply, storage and antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 5, 16 GB",
+  "brand": "Raspberry Pi",
+  "tier": "pro",
+  "price": 415.9,
+  "source": "BerryBase, con IVA",
+  "url": "https://www.berrybase.de/raspberry-pi-5-16gb-ram",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, Wi-Fi 5, Bluetooth 5.0",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore da 27 W a parte",
+   "en": "USB-C, 27 W supply sold separately"
+  },
+  "use": {
+   "it": "La versione con più memoria, pensata per calcoli pesanti e non per una casa.",
+   "en": "The version with the most memory, meant for heavy computing rather than a home."
+  },
+  "limit": {
+   "it": "Costa più di un mini PC completo con processore Intel N150.",
+   "en": "It costs more than a complete mini PC with an Intel N150 processor."
+  },
+  "why": {
+   "it": "Quasi nessuno: a questo prezzo guarda un mini PC.",
+   "en": "Almost nobody: at this price, look at a mini PC."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Raspberry Pi",
+   "url": "https://www.home-assistant.io/integrations/raspberry_pi/",
+   "class": null,
+   "note": {
+    "it": "Il sistema ci gira sopra: non è un dispositivo da collegare.",
+    "en": "The system runs on it: it is not a device to connect."
+   }
+  },
+  "dims": [
+   85,
+   56,
+   17
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Alimentatore, memoria e antenna",
+   "en": "Supply, storage and antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 4 Model B, 2 GB",
+  "brand": "Raspberry Pi",
+  "tier": "low",
+  "price": 56.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-4-computer-model-b-2gb-ram",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, Wi-Fi 5, Bluetooth 5.0",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore da 15 W a parte",
+   "en": "USB-C, 15 W supply sold separately"
+  },
+  "use": {
+   "it": "Fa girare Home Assistant in una casa piccola con pochi dispositivi.",
+   "en": "Runs Home Assistant in a small home with few devices."
+  },
+  "limit": {
+   "it": "Ha solo il minimo di memoria richiesto e nessun attacco per un SSD M.2: il disco va su USB.",
+   "en": "It has only the minimum memory required and no M.2 SSD connector: the disk goes on USB."
+  },
+  "why": {
+   "it": "Per provare spendendo poco, non per un cliente.",
+   "en": "To try it out cheaply, not for a client."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Raspberry Pi",
+   "url": "https://www.home-assistant.io/integrations/raspberry_pi/",
+   "class": null,
+   "note": {
+    "it": "Il sistema ci gira sopra: non è un dispositivo da collegare.",
+    "en": "The system runs on it: it is not a device to connect."
+   }
+  },
+  "dims": [
+   85,
+   56,
+   17
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Alimentatore, memoria e antenna",
+   "en": "Supply, storage and antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 27W USB-C Power Supply",
+  "brand": "Raspberry Pi",
+  "tier": "mid",
+  "price": 13.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-5-power-supply-white-eu",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "USB-C",
+  "radio": [],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Dà al Raspberry Pi 5 la corrente che serve anche con disco e antenna collegati.",
+   "en": "Gives the Raspberry Pi 5 the current it needs with a disk and an antenna attached."
+  },
+  "limit": {
+   "it": "Un caricabatterie da telefono può non bastare: la scheda riduce la corrente alle porte USB.",
+   "en": "A phone charger may not be enough: the board then limits the current on its USB ports."
+  },
+  "why": {
+   "it": "Sempre: è quello consigliato dal produttore.",
+   "en": "Always: it is the one the maker recommends."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi Active Cooler",
+  "brand": "Raspberry Pi",
+  "tier": "mid",
+  "price": 5.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-5-active-cooler",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Connettore ventola",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Dissipatore con ventola: gira solo quando il processore si scalda.",
+   "en": "Heatsink with a fan: it turns only when the processor warms up."
+  },
+  "limit": {
+   "it": "Non sta sotto l’M.2 HAT+ Compact né sotto il coperchio della custodia ufficiale.",
+   "en": "It does not fit under the M.2 HAT+ Compact or under the lid of the official case."
+  },
+  "why": {
+   "it": "In ogni Raspberry Pi 5 acceso tutto l’anno.",
+   "en": "In every Raspberry Pi 5 that stays on all year."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi M.2 HAT+",
+  "brand": "Raspberry Pi",
+  "tier": "mid",
+  "price": 7.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-m2-hat",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "PCIe 2.0 x1",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Scheda che collega un disco SSD M.2 al Raspberry Pi 5, sopra il dissipatore.",
+   "en": "Board that connects an M.2 SSD to the Raspberry Pi 5, above the cooler."
+  },
+  "limit": {
+   "it": "Accetta solo dischi 2230 e 2242. Nella custodia ufficiale entra solo senza coperchio e ventola.",
+   "en": "Takes only 2230 and 2242 drives. It fits the official case only without its lid and fan."
+  },
+  "why": {
+   "it": "Quando vuoi il disco interno al posto della scheda microSD.",
+   "en": "When you want an internal disk instead of a microSD card."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5 e un SSD M.2",
+   "en": "A Raspberry Pi 5 and an M.2 SSD"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi SSD Kit 512 GB",
+  "brand": "Raspberry Pi",
+  "tier": "top",
+  "price": 165,
+  "source": "Kubii, con IVA",
+  "url": "https://www.kubii.com/it/supporti-di-archiviazione/5287-kit-ssd-nvme-512-gb-con-m2-hat-per-raspberry-pi-5-5056561805023.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "NVMe PCIe",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Disco ufficiale già montato sull’M.2 HAT+: si avvita e basta.",
+   "en": "The official disk already fitted to the M.2 HAT+: you just screw it on."
+  },
+  "limit": {
+   "it": "512 GB sono molti più di quelli che Home Assistant usa. La versione da 256 GB oggi era esaurita da Melopero.",
+   "en": "512 GB is far more than Home Assistant uses. The 256 GB version was sold out at Melopero today."
+  },
+  "why": {
+   "it": "Se vuoi tutto della stessa marca, già assemblato.",
+   "en": "If you want one brand, already assembled."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Waveshare SSD NVMe M.2 2242, 256 GB",
+  "brand": "Waveshare",
+  "tier": "mid",
+  "price": 89.55,
+  "source": "Kubii, con IVA",
+  "url": "https://www.kubii.com/it/supporti-di-archiviazione/4997-2583-hard-disk-ssd-nvme-m2-2242-3272496325340.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "NVMe PCIe",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Il disco dove stanno sistema, storico e copie: regge le scritture continue meglio di una microSD.",
+   "en": "The disk that holds system, history and backups: it stands constant writing better than a microSD."
+  },
+  "limit": {
+   "it": "Il prezzo delle memorie è salito. Sul Raspberry Pi 5 c’è un problema aperto con i dischi NVMe e Home Assistant OS 18: leggi la pagina Il cervello.",
+   "en": "Memory prices have gone up. On the Raspberry Pi 5 there is an open problem with NVMe disks and Home Assistant OS 18: see the page The brain."
+  },
+  "why": {
+   "it": "È la misura giusta per l’M.2 HAT+.",
+   "en": "It is the right size for the M.2 HAT+."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   42,
+   22,
+   4
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "M.2 HAT+",
+   "en": "M.2 HAT+"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi AI HAT+ 13 TOPS",
+  "brand": "Raspberry Pi",
+  "tier": "top",
+  "price": 81.5,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/raspberry_pi_shield_-_ai_ai_13_tops_raspberry_pi_5-390446",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "PCIe",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Aiuta a riconoscere persone e auto nelle immagini delle telecamere, senza mandarle fuori casa.",
+   "en": "Helps recognise people and cars in camera images, without sending them outside."
+  },
+  "limit": {
+   "it": "Occupa lo stesso connettore del disco M.2: con l’M.2 HAT+ ufficiale non stanno insieme.",
+   "en": "It uses the same connector as the M.2 disk: it cannot be combined with the official M.2 HAT+."
+  },
+  "why": {
+   "it": "Solo se le telecamere sono il motivo dell’acquisto.",
+   "en": "Only if cameras are the reason you buy."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi Touch Display 2, 7\"",
+  "brand": "Raspberry Pi",
+  "tier": "mid",
+  "price": 68.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-touch-display-2-7-inch",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "DSI",
+  "radio": [],
+  "power": {
+   "it": "Dal connettore del Raspberry Pi 5",
+   "en": "From the Raspberry Pi 5 connector"
+  },
+  "use": {
+   "it": "Schermo touch da 7 pollici da collegare direttamente al Raspberry Pi.",
+   "en": "A 7-inch touch screen that connects straight to the Raspberry Pi."
+  },
+  "limit": {
+   "it": "Il cavo è corto: lo schermo obbliga a tenere lì anche la centralina. Un tablet a muro è più libero.",
+   "en": "The cable is short, so the hub must sit right there too. A wall tablet gives you more freedom."
+  },
+  "why": {
+   "it": "Per un pannello tutto in uno costruito su misura.",
+   "en": "For a custom all-in-one panel."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Raspberry Pi 5 Case",
+  "brand": "Raspberry Pi",
+  "tier": "low",
+  "price": 11.95,
+  "source": "Melopero, prezzo per l’Italia con IVA",
+  "url": "https://melopero.com/products/raspberry-pi-5-case-white",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Custodia",
+  "radio": [],
+  "power": {
+   "it": "Nessuna, la ventola usa la scheda",
+   "en": "None, the fan is powered by the board"
+  },
+  "use": {
+   "it": "Custodia ufficiale con ventola, bianca e rossa oppure nera.",
+   "en": "The official case with a fan, white and red or black."
+  },
+  "limit": {
+   "it": "Con l’Active Cooler e l’M.2 HAT+ non si chiude. Accetta l’M.2 HAT+ Compact con dischi 2230.",
+   "en": "It does not close over the Active Cooler and M.2 HAT+. It takes the M.2 HAT+ Compact with 2230 drives."
+  },
+  "why": {
+   "it": "Se parti dalla microSD e non aggiungi altro.",
+   "en": "If you start from a microSD card and add nothing else."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "KKSB Dual HAT Case per Raspberry Pi 5",
+  "brand": "KKSB",
+  "tier": "mid",
+  "price": 29.55,
+  "source": "Kubii, con IVA",
+  "url": "https://www.kubii.com/it/case-fissaggio/5209-custodia-kksb-per-raspberry-pi-5-e-doppio-hat-7350001162249.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Custodia",
+  "radio": [],
+  "power": {
+   "it": "Nessuna",
+   "en": "None"
+  },
+  "use": {
+   "it": "Custodia in alluminio e acciaio con spazio per dissipatore ufficiale e disco, pulsante esterno e fori per il muro.",
+   "en": "Aluminium and steel case with room for the official cooler and the disk, an outside button and wall-mount holes."
+  },
+  "limit": {
+   "it": "Il metallo scherma le radio: la centralina va collegata con il cavo di rete e l’antenna sta fuori.",
+   "en": "Metal shields radio: wire the hub to the network and keep the antenna outside."
+  },
+  "why": {
+   "it": "È quella che usiamo nella centralina G3n.",
+   "en": "The one we use in the G3n hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un Raspberry Pi 5",
+   "en": "A Raspberry Pi 5"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Waveshare PoE HAT per Raspberry Pi 5",
+  "brand": "Waveshare",
+  "tier": "mid",
+  "price": 22.66,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/raspberry_pi_-_schermata_poe_per_raspberry_5b-392015",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "PoE 802.3af/at",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Dal cavo di rete",
+   "en": "Through the network cable"
+  },
+  "use": {
+   "it": "Un solo cavo porta rete e corrente: utile se la centralina sta nel quadro dati.",
+   "en": "One cable carries network and power: useful if the hub lives in the network cabinet."
+  },
+  "limit": {
+   "it": "Serve uno switch o un iniettore PoE+. Occupa il posto sopra la scheda.",
+   "en": "It needs a PoE+ switch or injector. It takes the space above the board."
+  },
+  "why": {
+   "it": "Se in casa c’è già un armadietto di rete.",
+   "en": "If the home already has a network cabinet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   56.5,
+   70,
+   null
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Switch PoE",
+   "en": "PoE switch"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Gigabyte BRIX N150",
+  "brand": "Gigabyte",
+  "tier": "mid",
+  "price": 204.99,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/pc_barebone_brix_processore_intel_n150-441291",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Alimentatore incluso",
+   "en": "Supply included"
+  },
+  "use": {
+   "it": "Mini PC Intel per chi vuole anche telecamere, archivio o altri programmi.",
+   "en": "Intel mini PC for homes that also want cameras, storage or other programs."
+  },
+  "limit": {
+   "it": "È venduto senza memoria e senza disco: vanno aggiunti al prezzo.",
+   "en": "It is sold without memory and without a disk: add them to the price."
+  },
+  "why": {
+   "it": "Se sai già scegliere e montare memoria e disco.",
+   "en": "If you can already choose and fit memory and disk."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   117,
+   56,
+   113
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Memoria DDR5, SSD e antenna",
+   "en": "DDR5 memory, SSD and antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "FUTURENUC N150, 12 GB, SSD 256 GB",
+  "brand": "FUTURENUC",
+  "tier": "top",
+  "price": 394.9,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/sistema_pc_completo_n150_ssd_da_256_gb_12_gb_di_ram_win11pro-444475",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Alimentatore esterno da 35 W",
+   "en": "External 35 W supply"
+  },
+  "use": {
+   "it": "Mini PC completo: si accende, si installa Home Assistant e regge più telecamere.",
+   "en": "A complete mini PC: switch it on, install Home Assistant, and it handles several cameras."
+  },
+  "limit": {
+   "it": "Paghi anche Windows, che non userai. Consuma di più di un Raspberry Pi.",
+   "en": "You also pay for Windows, which you will not use. It draws more power than a Raspberry Pi."
+  },
+  "why": {
+   "it": "Case grandi con molte telecamere.",
+   "en": "Large homes with many cameras."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   108,
+   23,
+   106
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Antenna Zigbee o Thread",
+   "en": "Zigbee or Thread antenna"
+  }
+ },
+ {
+  "slot": "diy",
+  "cat": "diy",
+  "name": "Espressif ESP32-C6-DevKitC-1",
+  "brand": "Espressif",
+  "tier": "low",
+  "price": 12.25,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/scheda_di_sviluppo_esp32-c6-wroom-1_u_-380385",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi 6, Bluetooth, Zigbee, Thread",
+  "radio": [
+   "wifi",
+   "ble",
+   "zigbee",
+   "thread"
+  ],
+  "power": {
+   "it": "USB-C",
+   "en": "USB-C"
+  },
+  "use": {
+   "it": "Schedina per costruire sensori su misura o un ponte Bluetooth con ESPHome.",
+   "en": "A small board for custom sensors or a Bluetooth bridge with ESPHome."
+  },
+  "limit": {
+   "it": "È un componente nudo, senza custodia: non è un prodotto da lasciare a un cliente così com’è.",
+   "en": "It is a bare part with no case: not something to leave with a client as it is."
+  },
+  "why": {
+   "it": "Per prove e pezzi unici.",
+   "en": "For tests and one-offs."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "ESPHome",
+   "url": "https://www.home-assistant.io/integrations/esphome/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "hub",
+  "cat": "hub",
+  "name": "Home Assistant Green",
+  "brand": "Home Assistant",
+  "tier": "low",
+  "price": 179,
+  "source": "home-assistant.io, prezzo consigliato con tasse",
+  "url": "https://www.home-assistant.io/green",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, USB",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Alimentatore 12 V incluso",
+   "en": "12 V supply included"
+  },
+  "use": {
+   "it": "Centralina con Home Assistant già installato: la colleghi al router e parti.",
+   "en": "A hub with Home Assistant already installed: connect it to the router and start."
+  },
+  "limit": {
+   "it": "Non ha radio Zigbee o Thread: serve la ZBT-2, 45 €. Oggi era esaurita da reichelt, disponibile da altri rivenditori da verificare.",
+   "en": "It has no Zigbee or Thread radio: add the ZBT-2, €45. It was sold out at reichelt today, so check other dealers."
+  },
+  "why": {
+   "it": "Chi vuole un prodotto finito e certificato, senza montare niente.",
+   "en": "Anyone who wants a finished, certified product with nothing to assemble."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   112,
+   32,
+   112
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "ZBT-2 per Zigbee o Thread",
+   "en": "ZBT-2 for Zigbee or Thread"
+  }
+ },
+ {
+  "slot": "hub",
+  "cat": "hub",
+  "name": "Philips Hue Bridge",
+  "brand": "Philips Hue",
+  "tier": "mid",
+  "price": 79.99,
+  "source": "philips-hue.com Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-hue-bridge/8719514342620",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Ethernet, Matter",
+  "radio": [
+   "zigbee",
+   "eth",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Gestisce le luci Hue con scene, risveglio e gruppi.",
+   "en": "Runs Hue lights with scenes, wake-up and groups."
+  },
+  "limit": {
+   "it": "Serve per le luci, non per tutta la casa. Va collegato al router con il cavo.",
+   "en": "It is for lights, not for the whole home. It must be wired to the router."
+  },
+  "why": {
+   "it": "Chi compra quasi solo luci Hue.",
+   "en": "Anyone buying mostly Hue lights."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "hub",
+  "cat": "hub",
+  "name": "Philips Hue Bridge Pro",
+  "brand": "Philips Hue",
+  "tier": "top",
+  "price": 149.99,
+  "source": "philips-hue.com Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-bridge-pro/8720169155114",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Wi-Fi, Ethernet, Matter",
+  "radio": [
+   "zigbee",
+   "wifi",
+   "eth",
+   "matter"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Per case con molte luci Hue. Si collega anche in Wi-Fi.",
+   "en": "For homes with many Hue lights. It also connects over Wi-Fi."
+  },
+  "limit": {
+   "it": "Costa quasi il doppio del Bridge normale: con poche lampade non serve.",
+   "en": "It costs almost twice the normal Bridge: with few lamps you do not need it."
+  },
+  "why": {
+   "it": "Case grandi illuminate solo con Hue.",
+   "en": "Large homes lit only with Hue."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Philips Hue",
+   "url": "https://www.home-assistant.io/integrations/hue/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "hub",
+  "cat": "hub",
+  "name": "SwitchBot Hub 3",
+  "brand": "SwitchBot",
+  "tier": "mid",
+  "price": 129.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-hub-3",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Bluetooth, Wi-Fi, IR, Matter",
+  "radio": [
+   "ble",
+   "wifi",
+   "ir",
+   "matter"
+  ],
+  "power": {
+   "it": "USB-C, alimentatore",
+   "en": "USB-C, power adapter"
+  },
+  "use": {
+   "it": "Porta in rete i dispositivi SwitchBot e comanda TV e condizionatore a infrarossi, con schermo e manopola.",
+   "en": "Brings SwitchBot devices online and controls TV and air conditioner by infrared, with a screen and a dial."
+  },
+  "limit": {
+   "it": "Rende con i dispositivi SwitchBot. Non parla Zigbee.",
+   "en": "It pays off with SwitchBot devices. It does not speak Zigbee."
+  },
+  "why": {
+   "it": "Chi ha già tende o serratura SwitchBot.",
+   "en": "Anyone who already has SwitchBot curtains or a lock."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push",
+   "note": {
+    "it": "Classe del collegamento Bluetooth. Quello via cloud è un’integrazione diversa.",
+    "en": "Class of the Bluetooth link. The cloud link is a separate integration."
+   }
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "hub",
+  "cat": "hub",
+  "name": "Aqara Hub M100",
+  "brand": "Aqara",
+  "tier": "low",
+  "price": 29.99,
+  "source": "Aqara EU",
+  "url": "https://eu.aqara.com/products/aqara-smart-hub-m100",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Thread, Matter, Wi-Fi",
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter",
+   "wifi"
+  ],
+  "power": {
+   "it": "USB, alimentatore a parte",
+   "en": "USB, adapter sold separately"
+  },
+  "use": {
+   "it": "Chiavetta USB che collega i sensori Aqara e fa da router di confine Thread.",
+   "en": "A USB stick that connects Aqara sensors and acts as a Thread border router."
+  },
+  "limit": {
+   "it": "Tiene pochi dispositivi rispetto alla M3 e lavora in Wi-Fi.",
+   "en": "It handles fewer devices than the M3 and works over Wi-Fi."
+  },
+  "why": {
+   "it": "Il modo più economico per partire con Aqara.",
+   "en": "The cheapest way to start with Aqara."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "Home Assistant Connect ZBT-2",
+  "brand": "Home Assistant",
+  "tier": "mid",
+  "price": 45,
+  "source": "home-assistant.io, prezzo consigliato con tasse",
+  "url": "https://www.home-assistant.io/connect/zbt-2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee 3.0 oppure Thread",
+  "radio": [
+   "zigbee",
+   "thread"
+  ],
+  "power": {
+   "it": "USB, cavo da 1,5 m incluso",
+   "en": "USB, 1.5 m cable included"
+  },
+  "use": {
+   "it": "Dà alla centralina la voce Zigbee o Thread. Il cavo lungo la tiene lontana dai disturbi.",
+   "en": "Gives the hub its Zigbee or Thread voice. The long cable keeps it away from interference."
+  },
+  "limit": {
+   "it": "Una lingua per volta: per Zigbee e Thread insieme ne servono due.",
+   "en": "One language at a time: for both Zigbee and Thread you need two."
+  },
+  "why": {
+   "it": "La scelta semplice con Home Assistant.",
+   "en": "The simple choice with Home Assistant."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   83,
+   179,
+   83
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Una centralina con USB",
+   "en": "A hub with USB"
+  }
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "Home Assistant Connect ZWA-2",
+  "brand": "Home Assistant",
+  "tier": "top",
+  "price": 59,
+  "source": "home-assistant.io, prezzo consigliato con tasse",
+  "url": "https://www.home-assistant.io/connect/zwa-2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Z-Wave",
+  "radio": [
+   "zwave"
+  ],
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Antenna Z-Wave a lunga portata per serrature, sirene e sensori Z-Wave.",
+   "en": "Long-range Z-Wave antenna for Z-Wave locks, sirens and sensors."
+  },
+  "limit": {
+   "it": "Alta 31,5 cm. In Italia i prodotti Z-Wave nei negozi sono pochi.",
+   "en": "It stands 31.5 cm tall. Few Z-Wave products are sold in Italian shops."
+  },
+  "why": {
+   "it": "Chi ha già dispositivi Z-Wave.",
+   "en": "Anyone who already owns Z-Wave devices."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Z-Wave",
+   "url": "https://www.home-assistant.io/integrations/zwave_js/",
+   "class": "Local Push"
+  },
+  "dims": [
+   125,
+   315,
+   125
+  ],
+  "lamp": null,
+  "needs": {
+   "it": "Una centralina con USB",
+   "en": "A hub with USB"
+  }
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "SONOFF ZBDongle-E",
+  "brand": "SONOFF",
+  "tier": "low",
+  "price": 20.45,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/gateway_zigbee-425115",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee 3.0",
+  "radio": [
+   "zigbee"
+  ],
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Chiavetta Zigbee economica, molto usata con Home Assistant.",
+   "en": "A cheap Zigbee stick, widely used with Home Assistant."
+  },
+  "limit": {
+   "it": "La prolunga USB si compra a parte ed è necessaria.",
+   "en": "The USB extension cable is sold separately and you do need it."
+  },
+  "why": {
+   "it": "Per spendere il minimo.",
+   "en": "To spend the least."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Una centralina con USB",
+   "en": "A hub with USB"
+  }
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "SONOFF Dongle-M",
+  "brand": "SONOFF",
+  "tier": "mid",
+  "price": 35.78,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/gateway_zigbee_thread_poe-425112",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Thread, Ethernet, PoE",
+  "radio": [
+   "zigbee",
+   "thread",
+   "eth"
+  ],
+  "power": {
+   "it": "PoE o USB",
+   "en": "PoE or USB"
+  },
+  "use": {
+   "it": "Antenna che si collega con il cavo di rete: puoi metterla al centro della casa, lontana dalla centralina.",
+   "en": "An antenna on a network cable: place it in the middle of the home, far from the hub."
+  },
+  "limit": {
+   "it": "Serve un punto rete dove la metti. Se cade lo switch, cade la radio.",
+   "en": "It needs a network point where you place it. If the switch fails, so does the radio."
+  },
+  "why": {
+   "it": "Case lunghe con cavi di rete già passati.",
+   "en": "Long homes with network cables already in place."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Presa di rete",
+   "en": "Network point"
+  }
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "SMLIGHT SLZB-06MG24U",
+  "brand": "SMLIGHT",
+  "tier": "mid",
+  "price": 37,
+  "source": "Domadoo, tasse incluse",
+  "url": "https://www.domadoo.fr/it/box-domotique/7612-smlight-slzb-06mg24u-adattatore-usb-ethernet-poe-zigbee-30-efr32mg24.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee 3.0, Ethernet, PoE, Wi-Fi",
+  "radio": [
+   "zigbee",
+   "eth",
+   "wifi"
+  ],
+  "power": {
+   "it": "PoE o USB-C",
+   "en": "PoE or USB-C"
+  },
+  "use": {
+   "it": "Coordinatore Zigbee in rete: funziona anche se la centralina sta nel mobile del router.",
+   "en": "A networked Zigbee coordinator: it works even if the hub sits in the router cupboard."
+  },
+  "limit": {
+   "it": "Va aggiornato dalla sua pagina web, separata da Home Assistant.",
+   "en": "It is updated from its own web page, separate from Home Assistant."
+  },
+  "why": {
+   "it": "Quando l’antenna deve stare lontana dal cervello.",
+   "en": "When the antenna must sit away from the brain."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SMLIGHT SLZB",
+   "url": "https://www.home-assistant.io/integrations/smlight/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Presa di rete",
+   "en": "Network point"
+  }
+ },
+ {
+  "slot": "stick",
+  "cat": "stick",
+  "name": "SMLIGHT SLZB-MR1U",
+  "brand": "SMLIGHT",
+  "tier": "top",
+  "price": 50.99,
+  "source": "Domadoo, tasse incluse",
+  "url": "https://www.domadoo.fr/it/domotica-prodotti/8370-smlight-slzb-mr1u-adattatore-usb-ethernet-poe-zigbee-e-thread-cc2652p-efr32mg21.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee e Thread insieme, Ethernet, PoE",
+  "radio": [
+   "zigbee",
+   "thread",
+   "eth",
+   "wifi"
+  ],
+  "power": {
+   "it": "PoE o USB-C",
+   "en": "PoE or USB-C"
+  },
+  "use": {
+   "it": "Due radio nella stessa scatola: Zigbee e Thread lavorano insieme.",
+   "en": "Two radios in one box: Zigbee and Thread work side by side."
+  },
+  "limit": {
+   "it": "Più impostazioni da capire rispetto alla ZBT-2. Se si guasta perdi entrambe le reti.",
+   "en": "More settings to understand than with the ZBT-2. If it fails you lose both networks."
+  },
+  "why": {
+   "it": "Case con prodotti Zigbee e Thread mescolati.",
+   "en": "Homes that mix Zigbee and Thread products."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "SMLIGHT SLZB",
+   "url": "https://www.home-assistant.io/integrations/smlight/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Presa di rete",
+   "en": "Network point"
+  }
+ },
+ {
+  "slot": "ups",
+  "cat": "ups",
+  "name": "APC Back-UPS Connect Mini 12 V",
+  "brand": "APC",
+  "tier": "low",
+  "price": 56.34,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/back-ups_connect_mini_12_v_cc_36_w_br_-360771",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "12 V CC, 36 W",
+  "radio": [],
+  "power": {
+   "it": "Alimentatore del router",
+   "en": "The router’s supply"
+  },
+  "use": {
+   "it": "Tiene acceso il router quando manca la corrente: internet e avvisi continuano.",
+   "en": "Keeps the router on in a power cut: internet and alerts keep working."
+  },
+  "limit": {
+   "it": "Dà 12 V: non alimenta un Raspberry Pi, che vuole 5 V.",
+   "en": "It gives 12 V: it cannot feed a Raspberry Pi, which needs 5 V."
+  },
+  "why": {
+   "it": "Solo per il router.",
+   "en": "For the router only."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   99,
+   25,
+   109
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "ups",
+  "cat": "ups",
+  "name": "Eaton 3S 550 DIN",
+  "brand": "Eaton",
+  "tier": "mid",
+  "price": 116.05,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/ups_550_va_330_w_porta_usb-272483",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "230 V, 550 VA / 330 W, USB",
+  "radio": [],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Tiene accesi centralina, router e antenna e dice al sistema quando spegnersi in ordine.",
+   "en": "Keeps hub, router and antenna on, and tells the system when to shut down cleanly."
+  },
+  "limit": {
+   "it": "È lungo 32,5 cm e la batteria invecchia: va cambiata dopo qualche anno.",
+   "en": "It is 32.5 cm long and the battery ages: it needs replacing after some years."
+  },
+  "why": {
+   "it": "La scelta giusta per centralina e router insieme.",
+   "en": "The right choice for hub and router together."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "Network UPS Tools (NUT)",
+   "url": "https://www.home-assistant.io/integrations/nut/",
+   "class": "Local Polling",
+   "note": {
+    "it": "La compatibilità del modello va verificata nella lista NUT.",
+    "en": "Check the model in the NUT compatibility list."
+   }
+  },
+  "dims": [
+   325,
+   140,
+   86
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "ups",
+  "cat": "ups",
+  "name": "APC Back-UPS BE650G2-GR",
+  "brand": "APC",
+  "tier": "top",
+  "price": 133.27,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/back_ups_650_va_230_v_usb-269970",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "230 V, 650 VA, USB",
+  "radio": [],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Ciabatta con batteria: otto prese per rete, centralina e telefono.",
+   "en": "A power strip with a battery: eight sockets for network, hub and phone."
+  },
+  "limit": {
+   "it": "Pesa 4 kg. Non tutte le prese sono sotto batteria: leggi l’etichetta.",
+   "en": "It weighs 4 kg. Not every socket is on the battery: read the label."
+  },
+  "why": {
+   "it": "Se nello stesso angolo hai anche altri apparecchi.",
+   "en": "If other equipment sits in the same corner."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "APC UPS Daemon",
+   "url": "https://www.home-assistant.io/integrations/apcupsd/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   130,
+   120,
+   365
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "wifi",
+  "cat": "wifi",
+  "name": "FRITZ!Box 7690",
+  "brand": "FRITZ!",
+  "tier": "top",
+  "price": 322.02,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/fritz_box_7690-379938",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi 7, DSL, Ethernet, DECT, Zigbee",
+  "radio": [
+   "wifi",
+   "eth",
+   "zigbee"
+  ],
+  "power": {
+   "it": "Presa di corrente, 13 W dichiarati",
+   "en": "Mains socket, 13 W stated"
+  },
+  "use": {
+   "it": "Router completo con telefonia e rete ospiti, al posto di quello dell’operatore.",
+   "en": "A full router with telephony and a guest network, instead of the provider’s."
+  },
+  "limit": {
+   "it": "È per linee DSL: con la fibra serve il terminale dell’operatore. Grande, 25 cm.",
+   "en": "It is for DSL lines: with fibre you still need the provider’s terminal. Large, 25 cm."
+  },
+  "why": {
+   "it": "Chi vuole un router proprio, con assistenza in italiano.",
+   "en": "Anyone who wants their own router, with support in Italian."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "FRITZ!Box Tools",
+   "url": "https://www.home-assistant.io/integrations/fritz/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   254,
+   63,
+   191
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "wifi",
+  "cat": "wifi",
+  "name": "TP-Link Deco X60, 2 pezzi",
+  "brand": "TP-Link",
+  "tier": "mid",
+  "price": 292.17,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/sistema_wlan_mesh_2976_mbit_s_2_dispositivi-291631",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi 6 mesh, Ethernet",
+  "radio": [
+   "wifi",
+   "eth"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Due apparecchi uguali che portano il Wi-Fi in fondo al corridoio.",
+   "en": "Two matching units that carry Wi-Fi to the far end of the corridor."
+  },
+  "limit": {
+   "it": "Si gestisce dall’app TP-Link. Con muri spessi conviene collegarli con un cavo.",
+   "en": "It is managed from the TP-Link app. With thick walls, link them with a cable."
+  },
+  "why": {
+   "it": "Case da 80 a 120 m² senza cavi di rete.",
+   "en": "Homes of 80 to 120 m² without network cables."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   110,
+   114,
+   110
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "wifi",
+  "cat": "wifi",
+  "name": "TP-Link TL-SG1005P",
+  "brand": "TP-Link",
+  "tier": "low",
+  "price": 34.86,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/switch_5_porte_gigabit_ethernet_poe-264391",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, PoE",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Alimentatore esterno",
+   "en": "External supply"
+  },
+  "use": {
+   "it": "Cinque prese di rete, alcune con corrente: alimenta antenne e telecamere con un solo cavo.",
+   "en": "Five network ports, some with power: it feeds antennas and cameras through one cable."
+  },
+  "limit": {
+   "it": "Non si comanda da remoto: se una telecamera si blocca, stacchi il cavo a mano.",
+   "en": "It cannot be controlled remotely: if a camera hangs, you unplug it by hand."
+  },
+  "why": {
+   "it": "Per una o due antenne PoE.",
+   "en": "For one or two PoE antennas."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": null,
+  "dims": [
+   100,
+   25,
+   98
+  ],
+  "lamp": null,
+  "needs": null
+ },
+ {
+  "slot": "wifi",
+  "cat": "wifi",
+  "name": "UniFi Switch Lite 8 PoE",
+  "brand": "Ubiquiti",
+  "tier": "top",
+  "price": 138.39,
+  "source": "reichelt elektronik Italia, IVA 22% inclusa",
+  "url": "https://www.reichelt.com/it/it/shop/prodotto/switch_8_porte_gigabit_ethernet_poe_-338038",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Ethernet, PoE+",
+  "radio": [
+   "eth"
+  ],
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Switch gestito: puoi spegnere e riaccendere una telecamera dall’app.",
+   "en": "A managed switch: you can power-cycle a camera from the app."
+  },
+  "limit": {
+   "it": "Ha senso solo insieme agli altri apparecchi UniFi.",
+   "en": "It only makes sense with other UniFi equipment."
+  },
+  "why": {
+   "it": "Case con telecamere e antenne UniFi.",
+   "en": "Homes with UniFi cameras and access points."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "ha": {
+   "name": "UniFi Network",
+   "url": "https://www.home-assistant.io/integrations/unifi/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "lamp": null,
+  "needs": {
+   "it": "Un gestore UniFi",
+   "en": "A UniFi controller"
+  }
+ }
+]

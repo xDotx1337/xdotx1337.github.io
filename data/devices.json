@@ -1,0 +1,2417 @@
+[
+ {
+  "slot": "hub",
+  "name": "Home Assistant Green + ZBT-2",
+  "brand": "Home Assistant",
+  "price": 224,
+  "source": "home-assistant.io",
+  "url": "https://www.home-assistant.io/green",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee / Thread, Matter, Wi-Fi",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Tiene insieme marche diverse: esci di casa e un solo comando spegne le luci, abbassa le tapparelle e mette i termosifoni al minimo.",
+   "en": "Ties different brands together: when you go out, one command turns off the lights, lowers the shutters and turns the radiators down."
+  },
+  "limit": {
+   "it": "Va aggiornato con regolarità. Il prezzo è la somma di Green (179 €) e chiavetta ZBT-2 (45 €), che usa Zigbee oppure Thread, non entrambi insieme.",
+   "en": "It needs regular updates. The price adds up Green (€179) and the ZBT-2 stick (€45), which runs Zigbee or Thread, not both at once."
+  },
+  "sub": {
+   "it": "Facoltativo: Home Assistant Link per l’accesso da fuori casa, 7,50 €/mese o 75 €/anno",
+   "en": "Optional: Home Assistant Link for remote access, €7.50/month or €75/year"
+  },
+  "flags": {
+   "full": 1,
+   "ha": 1
+  }
+ },
+ {
+  "slot": "hub",
+  "name": "Raspberry Pi 5 G3n",
+  "brand": "G3n Home",
+  "price": 317.9,
+  "source": "Somma di 7 pezzi: Melopero, Kubii, home-assistant.io",
+  "url": "https://melopero.com/products/raspberry-pi-5-4gb-ram",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee / Thread, Matter, Ethernet, Wi-Fi",
+  "power": {
+   "it": "Presa di corrente, alimentatore da 27 W",
+   "en": "Mains socket, 27 W supply"
+  },
+  "use": {
+   "it": "È il cervello della casa: tiene le regole, comanda marche diverse e mostra la nostra app. Se internet cade, luci e tapparelle continuano.",
+   "en": "It is the brain of the home: it holds the rules, controls different brands and runs our app. If the internet fails, lights and shutters keep working."
+  },
+  "limit": {
+   "it": "Lo montiamo noi, quindi la responsabilità del prodotto è nostra. Costa più di Home Assistant Green. Sul Raspberry Pi 5 con disco NVMe c’è un difetto aperto di Home Assistant OS 18: va provato prima di consegnarlo.",
+   "en": "We assemble it, so the product is our responsibility. It costs more than Home Assistant Green. On the Raspberry Pi 5 with an NVMe disk, Home Assistant OS 18 has an open fault: test it before handing it over."
+  },
+  "sub": {
+   "it": "Facoltativo: Home Assistant Link per l’accesso da fuori casa, 7,50 €/mese o 75 €/anno",
+   "en": "Optional: Home Assistant Link for remote access, €7.50/month or €75/year"
+  },
+  "flags": {
+   "full": 1,
+   "ha": 1
+  },
+  "parts": [
+   {
+    "key": "board",
+    "name": "Raspberry Pi 5, 4 GB",
+    "price": 125.95,
+    "url": "https://melopero.com/products/raspberry-pi-5-4gb-ram"
+   },
+   {
+    "key": "psu",
+    "name": "Raspberry Pi 27W USB-C Power Supply",
+    "price": 13.95,
+    "url": "https://melopero.com/products/raspberry-pi-5-power-supply-white-eu"
+   },
+   {
+    "key": "cooler",
+    "name": "Raspberry Pi Active Cooler",
+    "price": 5.95,
+    "url": "https://melopero.com/products/raspberry-pi-5-active-cooler"
+   },
+   {
+    "key": "hat",
+    "name": "Raspberry Pi M.2 HAT+",
+    "price": 7.95,
+    "url": "https://melopero.com/products/raspberry-pi-m2-hat"
+   },
+   {
+    "key": "ssd",
+    "name": "Waveshare SSD NVMe M.2 2242, 256 GB",
+    "price": 89.55,
+    "url": "https://www.kubii.com/it/supporti-di-archiviazione/4997-2583-hard-disk-ssd-nvme-m2-2242-3272496325340.html"
+   },
+   {
+    "key": "case",
+    "name": "KKSB Dual HAT Case per Raspberry Pi 5",
+    "price": 29.55,
+    "url": "https://www.kubii.com/it/case-fissaggio/5209-custodia-kksb-per-raspberry-pi-5-e-doppio-hat-7350001162249.html"
+   },
+   {
+    "key": "zbt",
+    "name": "Home Assistant Connect ZBT-2",
+    "price": 45,
+    "url": "https://www.home-assistant.io/connect/zbt-2"
+   }
+  ],
+  "cat": "hub",
+  "tier": "top",
+  "radio": [
+   "eth",
+   "wifi",
+   "ble",
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "ha": null,
+  "needs": null,
+  "dims": null,
+  "why": {
+   "it": "Chi vuole la nostra app, un disco vero e pezzi che si cambiano uno per uno.",
+   "en": "Anyone who wants our app, a real disk and parts that can be replaced one by one."
+  },
+  "link": {
+   "brain": 1
+  }
+ },
+ {
+  "slot": "hub",
+  "name": "Homey Pro",
+  "brand": "Homey",
+  "price": 449,
+  "source": "homey.app",
+  "url": "https://homey.app/it-it/homey-pro/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Z-Wave, Thread, Matter, Wi-Fi, 433 MHz, IR",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Una sola app per tutta la casa: al mattino alza le tapparelle, accende la luce del bagno e porta il soggiorno a 20 gradi.",
+   "en": "One app for the whole home: in the morning it raises the shutters, lights the bathroom and brings the living room to 20 degrees."
+  },
+  "limit": {
+   "it": "Costa più di tutte le altre centraline. Prima di comprarlo controlla che esista l’app Homey per ogni tuo dispositivo.",
+   "en": "It costs more than every other hub here. Before buying, check that a Homey app exists for each of your devices."
+  },
+  "sub": {
+   "it": "Facoltativo: backup in cloud, 10 €/anno",
+   "en": "Optional: cloud backups, €10/year"
+  },
+  "flags": {
+   "full": 1,
+   "t": 1
+  }
+ },
+ {
+  "slot": "hub",
+  "name": "Homey Pro mini",
+  "brand": "Homey",
+  "price": 279,
+  "source": "homey.app",
+  "url": "https://homey.app/it-it/homey-pro-mini/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Thread, Matter, Ethernet",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "In un bilocale gestisce luci, sensori e termostati da una sola app: rientri la sera, apri la porta e si accende l’ingresso.",
+   "en": "In a one-bedroom flat it runs lights, sensors and thermostats from one app: you come home, open the door and the hall lights up."
+  },
+  "limit": {
+   "it": "Si collega al router con il cavo di rete. Per Z-Wave, infrarossi e 433 MHz serve il Homey Bridge a parte, 69 €.",
+   "en": "It connects to the router by network cable. Z-Wave, infrared and 433 MHz need the separate Homey Bridge, €69."
+  },
+  "sub": {
+   "it": "Facoltativo: backup in cloud, 10 €/anno",
+   "en": "Optional: cloud backups, €10/year"
+  },
+  "flags": {
+   "full": 1
+  }
+ },
+ {
+  "slot": "hub",
+  "name": "Aqara Hub M3",
+  "brand": "Aqara",
+  "price": 159.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-smart-hub-m3",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Thread, Matter, Wi-Fi, IR",
+  "power": {
+   "it": "USB-C (alimentatore non incluso) o PoE",
+   "en": "USB-C (adapter not included) or PoE"
+  },
+  "use": {
+   "it": "Collega i sensori Aqara e fa scattare le automazioni in casa: se il sensore sotto il lavello sente acqua, suona e ti avvisa.",
+   "en": "Connects Aqara sensors and runs automations inside the home: if the sensor under the sink detects water, it sounds and alerts you."
+  },
+  "limit": {
+   "it": "Rende al meglio con dispositivi Aqara e Matter. Le altre marche restano spesso nella loro app.",
+   "en": "Works best with Aqara and Matter devices. Other brands often stay in their own app."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "hub",
+  "name": "IKEA DIRIGERA",
+  "brand": "IKEA",
+  "price": 89.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/dirigera-hub-prodotti-smart-bianco-smart-10503406/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Thread, Matter",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Fa funzionare lampadine, prese e sensori IKEA: premi un pulsante sul comodino e si spegne tutta la casa.",
+   "en": "Runs IKEA bulbs, plugs and sensors: press one button on the bedside table and the whole home goes dark."
+  },
+  "limit": {
+   "it": "Va collegato al router con il cavo di rete. È adatto se quasi tutto è IKEA o Matter, altrimenti ti sta stretto.",
+   "en": "It must be wired to the router. It suits homes that are mostly IKEA or Matter; otherwise you will outgrow it."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "light",
+  "name": "Shelly 1 Mini Gen4",
+  "brand": "Shelly",
+  "price": 19.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-1-mini-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Si nasconde dietro l’interruttore che hai già: accendi la luce dal muro come sempre, o la spegni dal letto col telefono.",
+   "en": "Hides behind the switch you already have: use the wall as usual, or turn the light off from bed with your phone."
+  },
+  "limit": {
+   "it": "Serve il filo neutro nella scatola, che nelle case vecchie di Milano spesso manca. Regge fino a 8 A.",
+   "en": "It needs a neutral wire in the wall box, often missing in older Milan flats. Rated up to 8 A."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "light",
+  "name": "Shelly 1L Gen4",
+  "brand": "Shelly",
+  "price": 33.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-1l-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Fa lo stesso lavoro negli impianti vecchi: comandi la luce del corridoio dal telefono senza rompere il muro per passare un filo.",
+   "en": "Does the same job in older wiring: control the hall light from your phone without opening the wall to run a wire."
+  },
+  "limit": {
+   "it": "Funziona senza neutro, ma va montato un bypass vicino alla lampada. Bisogna quindi arrivare anche al punto luce.",
+   "en": "Works without a neutral, but a bypass has to be fitted near the lamp, so the light fitting must be reachable too."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "light",
+  "name": "Shelly Dimmer Gen3",
+  "brand": "Shelly",
+  "price": 29.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-dimmer-gen3",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "La sera tieni premuto il pulsante e la luce del soggiorno scende al 30% per guardare un film.",
+   "en": "In the evening, hold the button and the living-room light drops to 30% for a film."
+  },
+  "limit": {
+   "it": "Le lampade devono essere dimmerabili. Senza neutro e sotto i 20 W serve anche un bypass.",
+   "en": "The bulbs must be dimmable. Without a neutral and below 20 W it also needs a bypass."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "light",
+  "name": "SONOFF MINI ONE Zigbee",
+  "brand": "SONOFF",
+  "price": 18.56,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-mini-one-zigbee-smart-switch-mini-zb1gs",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Comanda una luce che hai già: quella del ripostiglio, per esempio, si spegne da sola dopo dieci minuti.",
+   "en": "Makes an existing light controllable: the storage-room light, for example, turns itself off after ten minutes."
+  },
+  "limit": {
+   "it": "Serve una centralina Zigbee. Il prezzo in euro segue il cambio del dollaro e varia di qualche decina di centesimi.",
+   "en": "It needs a Zigbee hub. The euro price follows the dollar rate and moves by some tens of cents."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "zb"
+  }
+ },
+ {
+  "slot": "light",
+  "name": "BTicino Living Now K4003C",
+  "brand": "BTicino",
+  "price": 63.75,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-K4003C",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "Zigbee (gateway BTicino)",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Sostituisce il comando a muro e resta coordinato alla placca: accendi a mano, dall’app o a voce, anche quando sei fuori.",
+   "en": "Replaces the wall switch and matches the plate: use it by hand, from the app or by voice, even when you are out."
+  },
+  "limit": {
+   "it": "Serve il neutro e, una volta per casa, il gateway K4500C: 253,23 € + IVA, circa 309 €. Placca e supporto sono a parte.",
+   "en": "It needs a neutral and, once per home, the K4500C gateway: €253.23 + VAT, about €309. Plate and frame are extra."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "g": "bt",
+   "t": 1
+  }
+ },
+ {
+  "slot": "light",
+  "name": "IKEA KAJPLATS bulb",
+  "brand": "IKEA",
+  "price": 9.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/kajplats-lampadina-a-led-e27-1055-lumen-smart-spettro-bianco-globo-opalino-20608592/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "Attacco E27, 230 V",
+   "en": "E27 socket, 230 V"
+  },
+  "use": {
+   "it": "La avviti nella piantana e la sera la luce diventa più calda e bassa, senza toccare l’impianto. Va bene anche in affitto.",
+   "en": "Screw it into a floor lamp and the light gets warmer and dimmer in the evening, with no wiring. Fine for rentals too."
+  },
+  "limit": {
+   "it": "L’interruttore a muro deve restare acceso, altrimenti la lampadina non risponde. Serve una centralina Matter con Thread, per esempio DIRIGERA.",
+   "en": "The wall switch must stay on or the bulb stops responding. It needs a Matter hub with Thread, such as DIRIGERA."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "light",
+  "name": "Philips Hue White E27",
+  "brand": "Philips Hue",
+  "price": 16.23,
+  "source": "Philips Hue Italia",
+  "url": "https://www.philips-hue.com/it-it/p/hue-white-lampadina-singola-e27/8719514288232",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 24.99,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee, Bluetooth",
+  "power": {
+   "it": "Attacco E27, 230 V",
+   "en": "E27 socket, 230 V"
+  },
+  "use": {
+   "it": "In camera si accende piano dieci minuti prima della sveglia, senza lavori sull’impianto.",
+   "en": "In the bedroom it brightens slowly ten minutes before the alarm, with no work on the wiring."
+  },
+  "limit": {
+   "it": "L’interruttore a muro deve restare acceso. Col solo Bluetooth la comandi da vicino: per il resto serve una centralina.",
+   "en": "The wall switch must stay on. Over Bluetooth alone you control it only nearby; anything more needs a hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "zb",
+   "chk": 1
+  }
+ },
+ {
+  "slot": "light",
+  "name": "Vimar Linea 30802 View Wireless",
+  "brand": "Vimar",
+  "price": 82.92,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/30802",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Bluetooth o Zigbee",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Un comando Vimar al posto del vecchio deviatore: spegni la luce della camera dal muro, dal letto o a voce.",
+   "en": "A Vimar control in place of the old switch: turn off the bedroom light from the wall, from bed or by voice."
+  },
+  "limit": {
+   "it": "Serve il neutro. Per app e voce ci vuole il gateway 30807 (143,47 € + IVA, uno per casa) oppure una centralina Zigbee. Tasto e placca sono a parte.",
+   "en": "It needs a neutral. App and voice need the 30807 gateway (€143.47 + VAT, one per home) or a Zigbee hub. Button and plate are extra."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "shut",
+  "name": "Shelly 2PM Gen4",
+  "brand": "Shelly",
+  "price": 29.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-2pm-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Alza e abbassa la tapparella all’ora che vuoi: d’estate chiude il lato al sole alle 14, prima che la stanza si scaldi.",
+   "en": "Raises and lowers the shutter when you want: in summer it closes the sunny side at 2 pm, before the room heats up."
+  },
+  "limit": {
+   "it": "La tapparella deve già avere un motore a 230 V con finecorsa. Se usi la cinghia, prima va montato il motore.",
+   "en": "The shutter must already have a 230 V motor with limit switches. If you pull a strap, a motor has to be fitted first."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "shut",
+  "name": "BTicino Living Now K4027C",
+  "brand": "BTicino",
+  "price": 96.5,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-K4027C",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "Zigbee (gateway BTicino)",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Comando tapparella coordinato con le altre placche: la sera chiudi tutta la casa dall’app o con un comando generale.",
+   "en": "Shutter control that matches your other plates: in the evening, close the whole home from the app or one master button."
+  },
+  "limit": {
+   "it": "Servono tapparelle motorizzate, il neutro e il gateway K4500C (253,23 € + IVA, uno per casa).",
+   "en": "It needs motorised shutters, a neutral wire and the K4500C gateway (€253.23 + VAT, one per home)."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "g": "bt",
+   "t": 1
+  }
+ },
+ {
+  "slot": "shut",
+  "name": "Shelly Pro Dual Cover",
+  "brand": "Shelly",
+  "price": 105.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-pro-dual-cover-shutter-pm",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, LAN, Bluetooth",
+  "power": {
+   "it": "230 V, nel quadro",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Comanda due tapparelle dal quadro elettrico: alle 8 si aprono camera e soggiorno, e le scatole a muro non si toccano.",
+   "en": "Runs two shutters from the consumer unit: at 8 am bedroom and living room open, and the wall boxes stay untouched."
+  },
+  "limit": {
+   "it": "Ha senso solo se i cavi dei motori arrivano al quadro, cosa rara senza una ristrutturazione.",
+   "en": "It only makes sense if the motor cables reach the consumer unit, which is rare without a renovation."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "per": 2
+  }
+ },
+ {
+  "slot": "shut",
+  "name": "Vimar Linea 30804 View Wireless",
+  "brand": "Vimar",
+  "price": 121.3,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/30804",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Bluetooth o Zigbee",
+  "power": {
+   "it": "230 V, dentro la scatola",
+   "en": "230 V, inside the wall box"
+  },
+  "use": {
+   "it": "Alza, abbassa e ferma a metà la tapparella. La sera le chiudi tutte insieme, con gli altri comandi Vimar.",
+   "en": "Raises, lowers and stops the shutter halfway, and closes them all in the evening along with other Vimar controls."
+  },
+  "limit": {
+   "it": "La tapparella deve essere motorizzata e serve il neutro. Per l’app ci vuole il gateway 30807 (143,47 € + IVA, uno per casa) oppure una centralina Zigbee.",
+   "en": "The shutter must be motorised and a neutral is needed. The app needs the 30807 gateway (€143.47 + VAT, one per home) or a Zigbee hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "shut",
+  "name": "Somfy Oximo RTS 20/17 (motore)",
+  "brand": "Somfy",
+  "price": 338.66,
+  "source": "Dieffematic (IVA non specificata in pagina)",
+  "url": "https://dieffematic.com/products/motore-per-tapparelle-somfy-oximo-rts-20-17-vvf-3m-bar-1041380-automazione",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 356.48,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Radio Somfy RTS",
+  "power": {
+   "it": "230 V, nel rullo",
+   "en": "230 V, inside the roller"
+  },
+  "use": {
+   "it": "Se oggi tiri la cinghia, questo motore va nel rullo: alzi la tapparella pesante del soggiorno con un telecomando.",
+   "en": "If you pull a strap today, this motor goes inside the roller: raise the heavy living-room shutter with a remote."
+  },
+  "limit": {
+   "it": "Va scelto in base al peso e al rullo, e serve una linea a 230 V nel cassonetto. Telecomando e centralina per l’app sono a parte.",
+   "en": "It must be sized to the shutter and roller, and needs 230 V in the shutter box. Remote and app controller are extra."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "rad",
+  "name": "Aqara W600",
+  "brand": "Aqara",
+  "price": 49.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/radiator-thermostat-w600",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread, Zigbee, Matter",
+  "power": {
+   "it": "2 pile AA",
+   "en": "2 AA batteries"
+  },
+  "use": {
+   "it": "Scalda il bagno alle 7 e tiene bassa la camera di giorno. Utile col riscaldamento centralizzato, dove regoli solo i tuoi termosifoni.",
+   "en": "Heats the bathroom at 7 am and keeps the bedroom low by day. Useful with central building heating, where you only control your radiators."
+  },
+  "limit": {
+   "it": "Va su termosifoni che hanno già una valvola termostatica (attacco M30 o adattatore). Per usarlo a distanza serve una centralina Thread o Zigbee.",
+   "en": "It fits radiators that already have a thermostatic valve (M30 or an adapter). Remote use needs a Thread or Zigbee hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th"
+  }
+ },
+ {
+  "slot": "rad",
+  "name": "IKEA LILJEBAGGE",
+  "brand": "IKEA",
+  "price": 19.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/liljebagge-termostato-per-termosifone-bianco-smart-80622062/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "2 pile AA (non incluse)",
+   "en": "2 AA batteries (not included)"
+  },
+  "use": {
+   "it": "Abbassa il termosifone della camera quando esci e lo riporta su prima che torni: con poco rendi autonoma ogni stanza.",
+   "en": "Turns the bedroom radiator down when you leave and back up before you return: a cheap way to control each room."
+  },
+  "limit": {
+   "it": "Solo per termosifoni ad acqua. Serve una centralina Matter con Thread, per esempio DIRIGERA.",
+   "en": "Water radiators only. It needs a Matter hub with Thread, such as DIRIGERA."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "rad",
+  "name": "SONOFF TRV Gen2",
+  "brand": "SONOFF",
+  "price": 36.19,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-trv-gen2-zigbee-thermostatic-radiator-valve-trv-zbt",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile AA",
+   "en": "AA batteries"
+  },
+  "use": {
+   "it": "Tieni 20 gradi in soggiorno la sera e 17 nello studio che usi poco, stanza per stanza.",
+   "en": "Keep 20 degrees in the living room in the evening and 17 in the study you rarely use, room by room."
+  },
+  "limit": {
+   "it": "Serve una centralina Zigbee. Va su termosifoni che hanno già una valvola termostatica.",
+   "en": "It needs a Zigbee hub. It fits radiators that already have a thermostatic valve."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "zb"
+  }
+ },
+ {
+  "slot": "rad",
+  "name": "Shelly BLU TRV V2",
+  "brand": "Shelly",
+  "price": 35.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-blu-trv-v2",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth, Zigbee",
+  "power": {
+   "it": "2 pile AA incluse",
+   "en": "2 AA batteries, included"
+  },
+  "use": {
+   "it": "Programmi ogni termosifone per conto suo: il bagno è caldo al mattino, il resto della casa la sera.",
+   "en": "Schedule each radiator on its own: warm bathroom in the morning, the rest of the home in the evening."
+  },
+  "limit": {
+   "it": "Non ha il Wi-Fi: serve uno Shelly che faccia da ponte Bluetooth, per esempio il BLU Gateway Gen3 da 17,90 €.",
+   "en": "It has no Wi-Fi: it needs a Shelly device acting as a Bluetooth bridge, such as the €17.90 BLU Gateway Gen3."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "rad",
+  "name": "Netatmo Original",
+  "brand": "Netatmo",
+  "price": 59.99,
+  "source": "Netatmo Italia",
+  "url": "https://www.netatmo.com/it-it/radiator-valve-original",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Radio Netatmo, Matter via Thermo Hub",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Regola ogni termosifone dal telefono: abbassi la camera degli ospiti e la rialzi solo quando arriva qualcuno.",
+   "en": "Sets each radiator from your phone: turn the guest room down and warm it only when someone is coming."
+  },
+  "limit": {
+   "it": "Serve il Thermo Hub Netatmo, venduto a parte. Solo termosifoni ad acqua; Netatmo non chiarisce bene cosa resta attivo senza internet.",
+   "en": "It needs the Netatmo Thermo Hub, sold separately. Water radiators only; Netatmo is not clear on what still works without internet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "chk": 1
+  }
+ },
+ {
+  "slot": "rad",
+  "name": "tado X",
+  "brand": "tado°",
+  "price": 69.9,
+  "source": "tado° Shop Italia",
+  "url": "https://shop.tado.com/it-it/products/smart-radiator-thermostat-x",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 99.99,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "Batteria ricaricabile USB-C",
+   "en": "USB-C rechargeable battery"
+  },
+  "use": {
+   "it": "Imposti gli orari stanza per stanza in un’app chiara: camera a 18 gradi di notte, cucina calda a colazione.",
+   "en": "Set schedules room by room in a clear app: bedroom at 18 degrees at night, kitchen warm at breakfast."
+  },
+  "limit": {
+   "it": "Serve il Bridge X (69,99 € di listino) o un altro router Thread. Senza internet restano solo i comandi di base.",
+   "en": "It needs Bridge X (list price €69.99) or another Thread border router. Without internet only basic control remains."
+  },
+  "sub": {
+   "it": "Facoltativo: 3,99 €/mese o 29,99 €/anno per la geolocalizzazione e il rilevamento delle finestre aperte",
+   "en": "Optional: €3.99/month or €29.99/year for automatic location and open-window features"
+  },
+  "flags": {
+   "g": "td",
+   "r": "th"
+  }
+ },
+ {
+  "slot": "ac",
+  "name": "Shelly IR Controller Gen4",
+  "brand": "Shelly",
+  "price": 24.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-ir-controller-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, infrarossi",
+  "power": {
+   "it": "USB-C",
+   "en": "USB-C"
+  },
+  "use": {
+   "it": "Fa da telecomando al condizionatore: a luglio lo accendi dal tram e trovi la camera fresca.",
+   "en": "Acts as the air conditioner’s remote: in July you switch it on from the tram and find the bedroom cool."
+  },
+  "limit": {
+   "it": "Deve vedere lo split: ne serve uno per stanza. Se usi il vecchio telecomando, l’app può non accorgersene.",
+   "en": "It must be in sight of the unit, so one per room. If you use the old remote, the app may not notice."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "ac",
+  "name": "tado Smart AC Control V3+",
+  "brand": "tado°",
+  "price": 69.99,
+  "source": "tado° Shop Italia",
+  "url": "https://shop.tado.com/it-it/products/smart-ac-control-v3",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 109.99,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, infrarossi",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Programma il condizionatore per fasce orarie: la notte si ferma da solo quando la camera arriva a 25 gradi.",
+   "en": "Puts the air conditioner on a schedule: at night it stops by itself once the bedroom reaches 25 degrees."
+  },
+  "limit": {
+   "it": "Serve un telecomando a infrarossi con un display che mostra le impostazioni. Senza internet non lo comandi dall’app.",
+   "en": "It needs an infrared remote whose display shows the settings. Without internet you cannot control it from the app."
+  },
+  "sub": {
+   "it": "Facoltativo: 3,99 €/mese o 29,99 €/anno per la geolocalizzazione e il rilevamento delle finestre aperte",
+   "en": "Optional: €3.99/month or €29.99/year for automatic location and open-window features"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "energy",
+  "name": "Shelly Pro EM-50",
+  "brand": "Shelly",
+  "price": 101.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-pro-em-50",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, LAN, Bluetooth",
+  "power": {
+   "it": "230 V, nel quadro",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Con forno e lavatrice accesi insieme, stacca lo scaldabagno prima che salti il contatore da 3 kW, poi lo riattacca.",
+   "en": "With oven and washing machine both on, it cuts the water heater before the 3 kW meter trips, then turns it back on."
+  },
+  "limit": {
+   "it": "Per staccare lo scaldabagno serve anche un contattore, e la regola va programmata e provata in casa tua.",
+   "en": "Cutting the water heater also needs a contactor, and the rule has to be programmed and tested in your home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "shed": 1
+  }
+ },
+ {
+  "slot": "energy",
+  "name": "BTicino FC80GCS",
+  "brand": "BTicino",
+  "price": 196.7,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-FC80GCS",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "Zigbee (gateway BTicino)",
+  "power": {
+   "it": "230 V, nel quadro",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Quando superi la potenza del contratto spegne da solo i carichi meno importanti, come lo scaldabagno, e non resti al buio.",
+   "en": "When you exceed your contracted power it switches off less important loads, such as the water heater, so the lights stay on."
+  },
+  "limit": {
+   "it": "Si usa con il sistema connesso BTicino: metti in conto anche il gateway K4500C (253,23 € + IVA).",
+   "en": "It belongs to the BTicino connected system: allow for the K4500C gateway too (€253.23 + VAT)."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "shed": 1,
+   "g": "bt",
+   "t": 1
+  }
+ },
+ {
+  "slot": "energy",
+  "name": "Shelly EM Gen3",
+  "brand": "Shelly",
+  "price": 58.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-em-gen3",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "power": {
+   "it": "230 V, nel quadro",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Vedi sul telefono quanto consuma la casa in quel momento e ricevi un avviso se superi i 3 kW.",
+   "en": "See on your phone what the home is using right now, and get a warning if you go over 3 kW."
+  },
+  "limit": {
+   "it": "Nella confezione c’è una pinza da 50 A. Da solo avvisa; per staccare un carico servono contattore e regola.",
+   "en": "The box includes one 50 A clamp. On its own it only warns; cutting a load needs a contactor and a rule."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "energy",
+  "name": "Shelly EM Mini Gen4",
+  "brand": "Shelly",
+  "price": 20.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-em-mini-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "power": {
+   "it": "230 V, scatola o quadro",
+   "en": "230 V, wall box or consumer unit"
+  },
+  "use": {
+   "it": "Misura una linea sola, per esempio quella dello scaldabagno: scopri quanto ti costa e quando conviene accenderlo.",
+   "en": "Measures a single circuit, such as the water heater: see what it costs and when it is best to run it."
+  },
+  "limit": {
+   "it": "Arriva a 16 A, quindi va bene per una linea e non per l’intera casa. Misura soltanto, non spegne nulla.",
+   "en": "It is limited to 16 A, so it suits one circuit, not the whole home. It only measures; it switches nothing off."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "energy",
+  "name": "Hager ESC225 (contattore 25 A)",
+  "brand": "Hager",
+  "price": 74.98,
+  "source": "Catalogo Hager (listino + IVA 22%)",
+  "url": "https://hager.com/it/catalogo/prodotti/esc225-contattore-eco-2na-230vac-25a-1m",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Cablato",
+  "power": {
+   "it": "230 V, nel quadro",
+   "en": "230 V, in the consumer unit"
+  },
+  "use": {
+   "it": "Fa da interruttore comandato: quando il misuratore dà l’ordine, stacca e riattacca lo scaldabagno.",
+   "en": "It works as a remote-controlled switch: on the meter’s command, it cuts and restores the water heater."
+  },
+  "limit": {
+   "it": "Da solo non è smart: va abbinato a un misuratore con uscita di comando, come lo Shelly Pro EM-50.",
+   "en": "It is not smart by itself: it must be paired with a meter that has a control output, such as the Shelly Pro EM-50."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "acc": 1
+  }
+ },
+ {
+  "slot": "lock",
+  "name": "Nuki Smart Lock Pro",
+  "brand": "Nuki",
+  "price": 279,
+  "source": "Nuki Italia",
+  "url": "https://nuki.io/it-it/prodotti/smart-lock-pro-5a-gen",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread, Wi-Fi, Bluetooth",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Esci con le mani piene e la porta si chiude da sola; alla signora delle pulizie dai un accesso solo il martedì mattina.",
+   "en": "Leave with your hands full and the door locks itself; give the cleaner access on Tuesday mornings only."
+  },
+  "limit": {
+   "it": "Il cilindro europeo deve sporgere all’interno di qualche millimetro e aprirsi da fuori anche con la chiave inserita. Niente serrature a doppia mappa.",
+   "en": "The euro cylinder must stick out a few millimetres inside and still open from outside with a key inserted. No double-bit (doppia mappa) locks."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "lock",
+  "name": "Nuki Smart Lock Ultra",
+  "brand": "Nuki",
+  "price": 369,
+  "source": "Nuki Italia",
+  "url": "https://nuki.io/it-it/prodotti/smart-lock-ultra",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread, Wi-Fi, Bluetooth",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Apri dal telefono quando arrivano i figli da scuola. È piccola e quasi non si nota dietro la porta.",
+   "en": "Open from your phone when the kids get back from school. It is small and barely visible on the inside."
+  },
+  "limit": {
+   "it": "Il cilindro va sostituito con quello incluso: prima si misura la porta blindata e si controlla cosa chiede l’assicurazione.",
+   "en": "The cylinder is replaced with the one supplied: first measure the security door and check what your insurer requires."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "lock",
+  "name": "Nuki Smart Lock Go",
+  "brand": "Nuki",
+  "price": 149,
+  "source": "Nuki Italia",
+  "url": "https://nuki.io/it-it/prodotti/smart-lock-go",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread, Wi-Fi, Bluetooth",
+  "power": {
+   "it": "4 pile AA incluse",
+   "en": "4 AA batteries, included"
+  },
+  "use": {
+   "it": "Apri e chiudi casa dal telefono e dai una chiave digitale a chi vive con te, senza cambiare la serratura.",
+   "en": "Lock and unlock from your phone and give a digital key to the people you live with, without changing the lock."
+  },
+  "limit": {
+   "it": "Il controllo da fuori casa si sblocca a parte. Va verificato il cilindro, e la doppia mappa non è compatibile.",
+   "en": "Control from outside the home is a paid extra. The cylinder must be checked, and double-bit locks do not work."
+  },
+  "sub": {
+   "it": "Nessun canone: Remote Access si paga una volta sola",
+   "en": "No subscription: Remote Access is a one-off payment"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "lock",
+  "name": "Aqara U200",
+  "brand": "Aqara",
+  "price": 189.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-smart-lock-u200",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread, Bluetooth, NFC",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Il tastierino fuori dalla porta legge impronta o codice: rientri dalla corsa al parco senza chiavi in tasca.",
+   "en": "The keypad outside reads a fingerprint or code: come back from a run in the park with no keys in your pocket."
+  },
+  "limit": {
+   "it": "Il tastierino va fissato sul pianerottolo, visibile a tutti. Per usarla a distanza serve una centralina Thread/Matter.",
+   "en": "The keypad is mounted on the shared landing, in plain sight. Remote use needs a Thread/Matter hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "lock",
+  "name": "SwitchBot Lock Ultra",
+  "brand": "SwitchBot",
+  "price": 159.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-lock-ultra",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Bluetooth, Matter via hub",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Si monta sopra la serratura che hai e apri dal telefono o dall’orologio quando torni con la spesa.",
+   "en": "Fits over your existing lock, so you open from phone or watch when you come back with the shopping."
+  },
+  "limit": {
+   "it": "Da vicino usa il Bluetooth; per Matter e per aprire da lontano serve una centralina SwitchBot. Va provata sul tuo cilindro.",
+   "en": "Nearby it uses Bluetooth; Matter and remote opening need a SwitchBot hub. It must be tested on your cylinder."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "lock",
+  "name": "Yale Linus L2",
+  "brand": "Yale",
+  "price": 239.99,
+  "source": "Yale Italia",
+  "url": "https://yalehome.it/smart-lock-linus-l2-argento/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter, Wi-Fi, Bluetooth",
+  "power": {
+   "it": "Batteria ricaricabile USB-C",
+   "en": "USB-C rechargeable battery"
+  },
+  "use": {
+   "it": "Il sensore ti dice se la porta è chiusa davvero: sei in ufficio, controlli e la blocchi senza tornare indietro.",
+   "en": "The sensor tells you if the door is really shut: check from the office and lock it without going back."
+  },
+  "limit": {
+   "it": "Il cilindro europeo deve sporgere almeno 3 mm all’interno, altrimenti serve il cilindro regolabile Yale. Doppia mappa esclusa.",
+   "en": "The euro cylinder must stick out at least 3 mm inside, otherwise you need Yale’s adjustable cylinder. No double-bit locks."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "chk": 1
+  }
+ },
+ {
+  "slot": "lock",
+  "name": "Yale Linus L2 Lite",
+  "brand": "Yale",
+  "price": 139,
+  "source": "Yale Italia",
+  "url": "https://yalehome.it/linus-l2-lite-argento/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Matter over Thread, Bluetooth",
+  "power": {
+   "it": "3 pile CR123A incluse",
+   "en": "3 CR123A batteries, included"
+  },
+  "use": {
+   "it": "Quando ti avvicini apri dal telefono, e la sera controlli dal divano se la porta è bloccata.",
+   "en": "Unlock from your phone as you arrive, and check from the sofa in the evening that the door is locked."
+  },
+  "limit": {
+   "it": "Il cilindro deve essere frizionato e sporgere almeno 3 mm. Con Matter serve un router di confine Thread; con la sola app Yale, da fuori casa, serve il bridge Wi-Fi a parte.",
+   "en": "The cylinder must open with a key inside and stick out at least 3 mm. Matter needs a Thread border router; with Yale’s app alone, remote use needs the Wi-Fi bridge, sold separately."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "bell",
+  "name": "Ring Intercom Audio",
+  "brand": "Ring",
+  "price": 29.99,
+  "source": "Ring Italia",
+  "url": "https://ring.com/it/it/products/intercom",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 79.99,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Suona il corriere mentre sei al lavoro: rispondi dal telefono e apri il portone del condominio.",
+   "en": "The courier rings while you are at work: answer on your phone and open the street door."
+  },
+  "limit": {
+   "it": "Va controllato il modello del citofono nella lista Ring prima di comprarlo. Senza internet resta solo la cornetta.",
+   "en": "Check your intercom model against Ring’s list before buying. Without internet you only have the handset."
+  },
+  "sub": {
+   "it": "Facoltativo: Ring Solo 3,99 €/mese o 39,99 €/anno, per lo storico delle chiamate",
+   "en": "Optional: Ring Solo €3.99/month or €39.99/year, for call history"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "bell",
+  "name": "Ring Intercom Video",
+  "brand": "Ring",
+  "price": 47.99,
+  "source": "Ring Italia",
+  "url": "https://ring.com/it/it/products/intercom-video",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 99.99,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Vedi sul telefono chi suona al portone e decidi se aprire, anche se sei fuori Milano.",
+   "en": "See on your phone who is ringing at the street door and decide whether to open, even when you are out of town."
+  },
+  "limit": {
+   "it": "Il video c’è solo se il condominio ha già un videocitofono compatibile. Sui citofoni audio non aggiunge la telecamera.",
+   "en": "You only get video if the building already has a compatible video intercom. It adds no camera to audio systems."
+  },
+  "sub": {
+   "it": "Facoltativo: Ring Solo 3,99 €/mese o 39,99 €/anno, per lo storico delle chiamate",
+   "en": "Optional: Ring Solo €3.99/month or €39.99/year, for call history"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "bell",
+  "name": "Nuki Opener",
+  "brand": "Nuki",
+  "price": 129,
+  "source": "Nuki Italia",
+  "url": "https://nuki.io/it-it/prodotti/opener",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Bluetooth, Wi-Fi via Bridge",
+  "power": {
+   "it": "4 pile AAA",
+   "en": "4 AAA batteries"
+  },
+  "use": {
+   "it": "Torni con le borse della spesa e il portone si apre da solo quando suoni al tuo citofono.",
+   "en": "Come home with shopping bags and the street door opens by itself when you ring your own bell."
+  },
+  "limit": {
+   "it": "Va verificato il citofono sul sito Nuki. Per aprire da fuori casa serve il Bridge, che le serrature nuove non sostituiscono.",
+   "en": "Check your intercom on Nuki’s site. Opening remotely needs the Bridge, which the newer locks do not replace."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "bell",
+  "name": "BTicino Classe 100X16E",
+  "brand": "BTicino",
+  "price": 561.21,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/pdf/scheda-prodotto/BTI-344682",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "no",
+  "protocol": "2 fili BTicino, Wi-Fi",
+  "power": {
+   "it": "Dal bus 2 fili",
+   "en": "From the 2-wire bus"
+  },
+  "use": {
+   "it": "Sostituisce il videocitofono in casa: schermo da 5 pollici, e se non ci sei la chiamata arriva sul telefono.",
+   "en": "Replaces the indoor video unit: 5-inch screen, and when you are out the call reaches your phone."
+  },
+  "limit": {
+   "it": "Solo per condomini con impianto BTicino a 2 fili. Prima di cambiarlo senti l’amministratore.",
+   "en": "Only for buildings with a BTicino 2-wire system. Speak to the building manager before replacing it."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "bell",
+  "name": "Vimar Tab 5S Up 40515",
+  "brand": "Vimar",
+  "price": 673.98,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/40515",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Due Fili Plus, Wi-Fi",
+  "power": {
+   "it": "Dal bus Due Fili Plus",
+   "en": "From the Due Fili Plus bus"
+  },
+  "use": {
+   "it": "Videocitofono da parete con segreteria: se non rispondi, rivedi chi ha suonato o ricevi la chiamata sul telefono.",
+   "en": "Wall video intercom with a message memory: if you miss a call, see who rang or take it on your phone."
+  },
+  "limit": {
+   "it": "Solo per impianti Vimar-Elvox Due Fili Plus. La chiamata sul telefono richiede Wi-Fi e internet.",
+   "en": "Only for Vimar-Elvox Due Fili Plus systems. Calls to your phone need Wi-Fi and internet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "leak",
+  "name": "IKEA KLIPPBOK",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/klippbok-sensore-perdite-acqua-smart-90624640/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "2 pile AAA (non incluse)",
+   "en": "2 AAA batteries (not included)"
+  },
+  "use": {
+   "it": "Lo appoggi dietro la lavatrice: se perde acqua ti avvisa prima che arrivi al vicino di sotto.",
+   "en": "Put it behind the washing machine: if it leaks, you know before the water reaches the neighbour below."
+  },
+  "limit": {
+   "it": "Serve una centralina Matter con Thread, per esempio DIRIGERA. A inizio 2026 Alexa non gestiva i sensori di perdita: da verificare se usi Echo.",
+   "en": "It needs a Matter hub with Thread, such as DIRIGERA. In early 2026 Alexa did not support leak sensors: check first if you use Echo."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "leak",
+  "name": "Shelly Flood S Gen4",
+  "brand": "Shelly",
+  "price": 18.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-flood-s-gen4",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Zigbee, Matter",
+  "power": {
+   "it": "1 pila CR123A inclusa",
+   "en": "1 CR123A battery, included"
+  },
+  "use": {
+   "it": "Sotto il lavello della cucina: sente l’acqua, suona sul posto e ti manda un avviso sul telefono.",
+   "en": "Under the kitchen sink: it senses water, sounds on the spot and alerts your phone."
+  },
+  "limit": {
+   "it": "Avvisa, ma non chiude l’acqua. Il Wi-Fi deve arrivare bene fin dentro il mobile.",
+   "en": "It warns you but does not shut off the water. Wi-Fi has to reach well inside the cabinet."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "leak",
+  "name": "Aqara Water Leak Sensor",
+  "brand": "Aqara",
+  "price": 19.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-water-leak-sensor",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "1 pila CR2032",
+   "en": "1 CR2032 battery"
+  },
+  "use": {
+   "it": "Così piccolo che sta sotto lo scaldabagno o la lavastoviglie: ti avvisa alla prima goccia.",
+   "en": "Small enough to sit under the water heater or dishwasher: it alerts you at the first drops."
+  },
+  "limit": {
+   "it": "Serve una centralina Zigbee. Il sensore non suona da solo: l’allarme lo dà la centralina o il telefono.",
+   "en": "It needs a Zigbee hub. The sensor has no siren of its own: the hub or your phone raises the alarm."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "zb"
+  }
+ },
+ {
+  "slot": "leak",
+  "name": "Ajax LeaksProtect",
+  "brand": "Ajax",
+  "price": 97.6,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/leaksprotect/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller (868 MHz)",
+  "power": {
+   "it": "Pile incluse, fino a 5 anni",
+   "en": "Batteries included, up to 5 years"
+  },
+  "use": {
+   "it": "Se la lavastoviglie perde mentre sei in vacanza, la sirena suona e arriva la notifica a te e a chi ha le chiavi.",
+   "en": "If the dishwasher leaks while you are on holiday, the siren sounds and both you and your keyholder are notified."
+  },
+  "limit": {
+   "it": "Funziona solo con una centrale Ajax: non ha senso comprarlo da solo.",
+   "en": "It only works with an Ajax hub: there is no point buying it on its own."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "g": "ax",
+   "t": 1
+  }
+ },
+ {
+  "slot": "leak",
+  "name": "Aqara Valve Controller T1",
+  "brand": "Aqara",
+  "price": 69.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-valve-controller-t1",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "4 pile AA",
+   "en": "4 AA batteries"
+  },
+  "use": {
+   "it": "Si aggancia alla leva del rubinetto generale: se un sensore sente acqua sotto la lavatrice, chiude l’acqua.",
+   "en": "Clamps onto the main tap’s lever: if a sensor finds water under the washing machine, it shuts the supply."
+  },
+  "limit": {
+   "it": "Il rubinetto deve essere a leva o a farfalla, da 1/2 a 1 pollice, e girare senza sforzo. Servono una centralina Aqara e un sensore, a parte.",
+   "en": "The tap must have a lever or butterfly handle, 1/2 to 1 inch, and turn easily. Aqara hub and leak sensor are extra."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "acc": 1
+  }
+ },
+ {
+  "slot": "door",
+  "name": "IKEA MYGGBETT",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/myggbett-sensore-porta-finestra-smart-00624705/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "1 pila AAA (non inclusa)",
+   "en": "1 AAA battery (not included)"
+  },
+  "use": {
+   "it": "Prima di uscire guardi il telefono e sai se hai lasciato aperta la finestra del bagno.",
+   "en": "Before you leave, one look at your phone tells you if the bathroom window is still open."
+  },
+  "limit": {
+   "it": "Non è un antifurto: ti dice solo se è aperto o chiuso. Serve una centralina Matter con Thread, per esempio DIRIGERA.",
+   "en": "It is not an alarm: it only tells you open or closed. It needs a Matter hub with Thread, such as DIRIGERA."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "door",
+  "name": "Ajax DoorProtect Plus",
+  "brand": "Ajax",
+  "price": 111.02,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/doorprotect/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller (868 MHz)",
+  "power": {
+   "it": "Pila inclusa",
+   "en": "Battery included"
+  },
+  "use": {
+   "it": "Sulla portafinestra del balcone: l’allarme parte già quando qualcuno forza il vetro, prima che entri.",
+   "en": "On the balcony door: the alarm starts when someone forces the glass, before they get in."
+  },
+  "limit": {
+   "it": "Serve la centrale Ajax e va tarato, altrimenti gli urti forti possono farlo scattare.",
+   "en": "It needs the Ajax hub and careful tuning, otherwise hard knocks can set it off."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "g": "ax",
+   "t": 1
+  }
+ },
+ {
+  "slot": "move",
+  "name": "IKEA MYGGSPRAY",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/myggspray-sensore-di-movimento-wireless-smart-30624695/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "2 pile AAA (non incluse)",
+   "en": "2 AAA batteries (not included)"
+  },
+  "use": {
+   "it": "Di notte ti alzi e il corridoio si illumina piano fino al bagno, senza cercare l’interruttore.",
+   "en": "Get up at night and the hall lights softly up to the bathroom, with no hunting for the switch."
+  },
+  "limit": {
+   "it": "Sente il movimento, non la presenza: se stai fermo alla scrivania la luce può spegnersi. Serve una centralina Matter con Thread, per esempio DIRIGERA.",
+   "en": "It senses movement, not presence: if you sit still at a desk the light may go off. It needs a Matter hub with Thread, such as DIRIGERA."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "move",
+  "name": "Aqara FP300",
+  "brand": "Aqara",
+  "price": 49.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/presence-multi-sensor-fp300",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread, Zigbee, Matter",
+  "power": {
+   "it": "2 pile CR2450",
+   "en": "2 CR2450 batteries"
+  },
+  "use": {
+   "it": "Capisce che sei ancora in bagno o alla scrivania anche se non ti muovi, e la luce resta accesa.",
+   "en": "It knows you are still in the bathroom or at your desk even when you do not move, so the light stays on."
+  },
+  "limit": {
+   "it": "Serve una centralina Thread o Zigbee. Ventilatori e animali possono ingannarlo: va regolata la portata.",
+   "en": "It needs a Thread or Zigbee hub. Fans and pets can fool it, so the range has to be adjusted."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "t": 1
+  }
+ },
+ {
+  "slot": "move",
+  "name": "Ajax MotionProtect",
+  "brand": "Ajax",
+  "price": 119.56,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/motionprotect/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller (868 MHz)",
+  "power": {
+   "it": "Pile incluse, fino a 5 anni",
+   "en": "Batteries included, up to 5 years"
+  },
+  "use": {
+   "it": "Sorveglia il soggiorno quando sei via, e il gatto che gira per casa di norma non lo fa scattare.",
+   "en": "Watches the living room while you are away, and the cat wandering around normally does not set it off."
+  },
+  "limit": {
+   "it": "Serve la centrale Ajax. Va montato in alto e lontano da mobili su cui l’animale può salire.",
+   "en": "It needs the Ajax hub. It must be mounted high, away from furniture a pet can climb."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "g": "ax"
+  }
+ },
+ {
+  "slot": "temp",
+  "name": "IKEA TIMMERFLOTTE",
+  "brand": "IKEA",
+  "price": 7.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/timmerflotte-sensore-di-temperatura-umidita-smart-60618952/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "2 pile AAA (non incluse)",
+   "en": "2 AAA batteries (not included)"
+  },
+  "use": {
+   "it": "In bagno controlli l’umidità dopo la doccia e sai quando arieggiare, prima che spunti la muffa.",
+   "en": "Check the bathroom humidity after a shower and know when to air the room, before mould appears."
+  },
+  "limit": {
+   "it": "Sul display la temperatura è arrotondata al grado. Serve una centralina Matter con Thread, per esempio DIRIGERA.",
+   "en": "The display rounds temperature to whole degrees. It needs a Matter hub with Thread, such as DIRIGERA."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1,
+   "t": 1
+  }
+ },
+ {
+  "slot": "temp",
+  "name": "Aqara Climate Sensor W100",
+  "brand": "Aqara",
+  "price": 39.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-climate-sensor-w100",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread, Zigbee, Matter",
+  "power": {
+   "it": "2 pile CR2450",
+   "en": "2 CR2450 batteries"
+  },
+  "use": {
+   "it": "Sta sul comodino, mostra temperatura e umidità e con i suoi tasti alzi il riscaldamento senza prendere il telefono.",
+   "en": "Sits on the bedside table, shows temperature and humidity, and its buttons turn up the heating without your phone."
+  },
+  "limit": {
+   "it": "I tasti comandano il termostato solo se centralina e termostato sono compatibili. Serve una centralina Thread o Zigbee.",
+   "en": "The buttons control the thermostat only if hub and thermostat are compatible. It needs a Thread or Zigbee hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "plug",
+  "name": "IKEA GRILLPLATS",
+  "brand": "IKEA",
+  "price": 6.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/grillplats-spina-smart-60604238/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter over Thread",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Accende la lampada del soggiorno al tramonto e spegne tutto quando vai a dormire.",
+   "en": "Turns the living-room lamp on at sunset and everything off when you go to bed."
+  },
+  "limit": {
+   "it": "Serve una centralina Matter con Thread, per esempio DIRIGERA. Non usarla per stufette o elettrodomestici da lasciare accesi senza nessuno in casa.",
+   "en": "It needs a Matter hub with Thread, such as DIRIGERA. Do not use it for heaters or appliances left running with nobody home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "th",
+   "b": 1
+  }
+ },
+ {
+  "slot": "plug",
+  "name": "Shelly Plug M Gen3",
+  "brand": "Shelly",
+  "price": 12.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-plug-m-gen3-white",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth, Matter",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Ti dice quanto consuma il frigorifero vecchio e ti avvisa quando la lavatrice ha finito.",
+   "en": "Tells you what the old fridge uses and lets you know when the washing machine has finished."
+  },
+  "limit": {
+   "it": "Arriva a 13 A e 3.000 W. Il Wi-Fi deve arrivare bene fino alla presa.",
+   "en": "Rated 13 A and 3,000 W. Wi-Fi has to reach the socket well."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "cam",
+  "name": "Reolink E1 Pro",
+  "brand": "Reolink",
+  "price": 59.99,
+  "source": "Reolink Italia",
+  "url": "https://reolink.com/it/product/e1-pro/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, LAN, ONVIF/RTSP",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Dal lavoro giri la telecamera e controlli il cane in soggiorno; i video restano nella scheda in casa.",
+   "en": "From work, turn the camera to check on the dog in the living room; recordings stay on the card at home."
+  },
+  "limit": {
+   "it": "La microSD si compra a parte. Va avvisato chi lavora o vive in casa, e non deve inquadrare pianerottolo o cortile.",
+   "en": "The microSD card is sold separately. Tell anyone who lives or works in the home, and do not film the landing or courtyard."
+  },
+  "sub": {
+   "it": "Nessuno, se registri su microSD",
+   "en": "None, if you record to microSD"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "cam",
+  "name": "Aqara G100",
+  "brand": "Aqara",
+  "price": 39.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-camera-g100",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, RTSP, HomeKit",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Tieni d’occhio la porta d’ingresso quando sei via e parli con chi è in casa dal telefono.",
+   "en": "Keep an eye on the entrance while you are away and talk to whoever is home from your phone."
+  },
+  "limit": {
+   "it": "Inquadratura fissa, microSD a parte. Avvisi e app usano internet. Va avvisato chi lavora o vive in casa, e non deve inquadrare pianerottolo o cortile.",
+   "en": "Fixed view, microSD sold separately. Alerts and app use the internet. Tell anyone who lives or works in the home, and do not film the landing or courtyard."
+  },
+  "sub": {
+   "it": "Facoltativo: cloud Aqara da 4,99 €/mese per una telecamera",
+   "en": "Optional: Aqara cloud from €4.99/month for one camera"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "cam",
+  "name": "TP-Link Tapo C210",
+  "brand": "TP-Link Tapo",
+  "price": 25.99,
+  "source": "Amazon.it, prezzo riportato da Tom’s Hardware",
+  "url": "https://www.tomshw.it/altro/tapo-c210-sorveglia-casa-a-360-e-costa-solo-2599eur",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 39.99,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, RTSP",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "In camera dei bimbi la giri dal telefono e senti se il piccolo si è svegliato.",
+   "en": "In the kids’ room, turn it from your phone and hear whether the little one has woken up."
+  },
+  "limit": {
+   "it": "Avvisi e accesso da fuori passano da internet; per registrare serve una microSD. Va avvisato chi lavora o vive in casa, e non deve inquadrare pianerottolo o cortile.",
+   "en": "Alerts and remote access go through the internet; recording needs a microSD card. Tell anyone who lives or works in the home, and do not film the landing or courtyard."
+  },
+  "sub": {
+   "it": "Facoltativo: Tapo Care, prezzo visibile solo nell’app. Con la microSD non serve",
+   "en": "Optional: Tapo Care, price shown only in the app. Not needed with a microSD card"
+  },
+  "flags": {
+   "chk": 1,
+   "b": 1
+  }
+ },
+ {
+  "slot": "cam",
+  "name": "eufy Indoor Cam C220",
+  "brand": "eufy",
+  "price": 39.99,
+  "source": "eufy Italia",
+  "url": "https://www.eufy.com/eu-it/products/t8w11321",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Segue il gatto mentre gira in soggiorno e registra sulla scheda, senza canone.",
+   "en": "Follows the cat around the living room and records to the card, with no monthly fee."
+  },
+  "limit": {
+   "it": "microSD fino a 128 GB, a parte. Avvisi e app usano internet. Va avvisato chi lavora o vive in casa, e non deve inquadrare pianerottolo o cortile.",
+   "en": "microSD up to 128 GB, sold separately. Alerts and app use the internet. Tell anyone who lives or works in the home, and do not film the landing or courtyard."
+  },
+  "sub": {
+   "it": "Nessuno, se registri su microSD",
+   "en": "None, if you record to microSD"
+  },
+  "flags": {
+   "chk": 1
+  }
+ },
+ {
+  "slot": "cam",
+  "name": "eufy Indoor Cam E220",
+  "brand": "eufy",
+  "price": 49.99,
+  "source": "eufy Italia",
+  "url": "https://www.eufy.com/eu-it/products/t8410322",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Quando i nonni sono soli in casa, guardi se è tutto a posto e parli con loro dalla telecamera.",
+   "en": "When the grandparents are home alone, check all is well and talk to them through the camera."
+  },
+  "limit": {
+   "it": "Avvisi e app usano internet; per registrare in casa serve una microSD. Va avvisato chi lavora o vive in casa, e non deve inquadrare pianerottolo o cortile.",
+   "en": "Alerts and app use the internet; recording at home needs a microSD card. Tell anyone who lives or works in the home, and do not film the landing or courtyard."
+  },
+  "sub": {
+   "it": "Nessuno, se registri su microSD",
+   "en": "None, if you record to microSD"
+  },
+  "flags": {
+   "chk": 1
+  }
+ },
+ {
+  "slot": "alarm",
+  "name": "Ajax StarterKit",
+  "brand": "Ajax",
+  "price": 541.68,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/starterkits/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller, Ethernet, 2G",
+  "power": {
+   "it": "Centrale a 230 V, sensori a pile",
+   "en": "Hub on mains, sensors on batteries"
+  },
+  "use": {
+   "it": "Esci e inserisci l’allarme dal telecomando; se qualcuno apre la porta o si muove in soggiorno, lo sai subito.",
+   "en": "Set the alarm with the remote as you leave; if someone opens the door or moves in the living room, you know at once."
+  },
+  "limit": {
+   "it": "Il kit base ha un sensore porta e uno di movimento: per un trilocale va ampliato. La sirena è a parte.",
+   "en": "The basic kit has one door and one motion sensor: a two-bedroom flat needs more. The siren is extra."
+  },
+  "sub": {
+   "it": "Nessuno per l’app. La vigilanza, se la vuoi, è un contratto a parte",
+   "en": "None for the app. A monitoring company, if you want one, is a separate contract"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "alarm",
+  "name": "Ajax StarterKit 4G",
+  "brand": "Ajax",
+  "price": 802.76,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/starterkits/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller, Ethernet, 4G",
+  "power": {
+   "it": "Centrale a 230 V, sensori a pile",
+   "en": "Hub on mains, sensors on batteries"
+  },
+  "use": {
+   "it": "Se salta la fibra o qualcuno taglia il cavo, l’allarme continua ad avvisarti con la rete mobile.",
+   "en": "If the broadband fails or someone cuts the cable, the alarm keeps alerting you over the mobile network."
+  },
+  "limit": {
+   "it": "Per la rete mobile serve una SIM dati. Un sensore porta e uno di movimento: il resto si aggiunge.",
+   "en": "The mobile link needs a data SIM. One door and one motion sensor included; the rest is added."
+  },
+  "sub": {
+   "it": "Nessuno per l’app; la SIM dati e l’eventuale vigilanza sono contratti a parte",
+   "en": "None for the app; the data SIM and any monitoring company are separate contracts"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "alarm",
+  "name": "Ajax StarterKit Cam Plus",
+  "brand": "Ajax",
+  "price": 1118.74,
+  "source": "Ajax Italia (prezzo consigliato + IVA 22%)",
+  "url": "https://ajax.systems/it/products/starterkits/",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ajax Jeweller, Ethernet, Wi-Fi, 4G",
+  "power": {
+   "it": "Centrale a 230 V, sensori a pile",
+   "en": "Hub on mains, sensors on batteries"
+  },
+  "use": {
+   "it": "Quando scatta l’allarme ricevi le foto della stanza e capisci subito se è un ladro o tuo fratello.",
+   "en": "When the alarm goes off you get photos of the room and see at once if it is a burglar or your brother."
+  },
+  "limit": {
+   "it": "Scatta foto solo in allarme, non è una telecamera sempre accesa. Va spiegato a chi vive o lavora in casa.",
+   "en": "It takes photos only on alarm; it is not an always-on camera. Tell anyone who lives or works in the home."
+  },
+  "sub": {
+   "it": "Nessuno per l’app; la SIM dati e l’eventuale vigilanza sono contratti a parte",
+   "en": "None for the app; the data SIM and any monitoring company are separate contracts"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "smoke",
+  "name": "Shelly Plus Smoke Alarm",
+  "brand": "Shelly",
+  "price": 42.9,
+  "source": "Shelly Italia",
+  "url": "https://www.shelly.com/it/products/shelly-plus-smoke-alarm",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Bluetooth",
+  "power": {
+   "it": "A pila",
+   "en": "Battery"
+  },
+  "use": {
+   "it": "Se il fumo parte dalla cucina mentre sei fuori, suona in casa e ti arriva l’avviso sul telefono.",
+   "en": "If smoke starts in the kitchen while you are out, it sounds at home and alerts your phone."
+  },
+  "limit": {
+   "it": "Rileva il fumo, non il gas né il monossido. Meglio nel corridoio: vicino ai fornelli dà falsi allarmi.",
+   "en": "It detects smoke, not gas or carbon monoxide. Best in the hall: near the hob it gives false alarms."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "smoke",
+  "name": "Aqara Smoke Detector",
+  "brand": "Aqara",
+  "price": 44.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-smoke-detector",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Batteria integrata, fino a 10 anni",
+   "en": "Built-in battery, up to 10 years"
+  },
+  "use": {
+   "it": "Di notte suona, avvisa il telefono e può accendere le luci del corridoio per farti uscire.",
+   "en": "At night it sounds, alerts your phone and can turn on the hall lights so you can get out."
+  },
+  "limit": {
+   "it": "Per gli avvisi sul telefono serve una centralina Aqara o Zigbee. Non rileva gas né monossido.",
+   "en": "Phone alerts need an Aqara or Zigbee hub. It does not detect gas or carbon monoxide."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "r": "zb",
+   "t": 1
+  }
+ },
+ {
+  "slot": "wifi",
+  "name": "UniFi Dream Router 7",
+  "brand": "Ubiquiti",
+  "price": 330,
+  "source": "Ubiquiti Store Europa (IVA e contributi inclusi)",
+  "url": "https://eu.store.ui.com/eu/en/products/udr7",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi 7, Ethernet",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Un solo apparecchio al posto del router dell’operatore: videochiamate stabili e una rete separata per gli ospiti.",
+   "en": "One box instead of the provider’s router: steady video calls and a separate network for guests."
+  },
+  "limit": {
+   "it": "Con muri portanti spessi non copre tutto un appartamento grande. Va verificato che la tua linea accetti un router tuo.",
+   "en": "Thick load-bearing walls stop it covering a large flat. Check that your line accepts your own router."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "wifi",
+  "name": "UniFi Cloud Gateway + U7 Lite",
+  "brand": "Ubiquiti",
+  "price": 236.4,
+  "source": "Ubiquiti Store Europa (IVA e contributi inclusi)",
+  "url": "https://eu.store.ui.com/eu/en/products/ucg-ultra",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi 7, Ethernet",
+  "power": {
+   "it": "Presa per il router, PoE per l’antenna",
+   "en": "Socket for the router, PoE for the access point"
+  },
+  "use": {
+   "it": "L’antenna a soffitto sta al centro della casa, così il telefono prende bene anche in camera.",
+   "en": "The ceiling access point sits in the middle of the home, so your phone works well in the bedroom too."
+  },
+  "limit": {
+   "it": "Serve un cavo di rete fino al soffitto e un alimentatore PoE, a parte. Il prezzo somma 118,80 € e 117,60 €.",
+   "en": "It needs a network cable to the ceiling and a PoE injector, sold separately. The price adds up €118.80 and €117.60."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1
+  }
+ },
+ {
+  "slot": "wifi",
+  "name": "UniFi Dream Router 7 + two U7 Lite",
+  "brand": "Ubiquiti",
+  "price": 565.2,
+  "source": "Ubiquiti Store Europa (IVA e contributi inclusi)",
+  "url": "https://eu.store.ui.com/eu/en/products/u7-lite",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi 7, Ethernet",
+  "power": {
+   "it": "Presa per il router, PoE per le antenne",
+   "en": "Socket for the router, PoE for the access points"
+  },
+  "use": {
+   "it": "In 120 metri quadri con muri spessi guardi un film in camera mentre qualcuno lavora in fondo al corridoio.",
+   "en": "In 120 square metres with thick walls, watch a film in the bedroom while someone works at the far end."
+  },
+  "limit": {
+   "it": "Servono due cavi di rete dal router; l’alimentazione PoE per la seconda antenna può essere a parte. Prezzo: 330 € più 2 × 117,60 €.",
+   "en": "It needs two network cables from the router; PoE power for the second access point may be extra. Price: €330 plus 2 × €117.60."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "t": 1
+  }
+ },
+ {
+  "slot": "voice",
+  "name": "Amazon Echo Dot Max",
+  "brand": "Amazon",
+  "price": 54.99,
+  "source": "Amazon.it, prezzo riportato da Tom’s Hardware",
+  "url": "https://www.tomshw.it/altro/echo-dot-max-al-58-comandi-la-casa-e-ascolti-musica-con-5499eur",
+  "checked": "2026-12-28",
+  "promo": true,
+  "list": 129.99,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, Zigbee, Thread, Matter",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Con le mani in pasta gli chiedi di accendere la luce o di mettere il timer. Fa anche da centralina per lampadine e sensori.",
+   "en": "With dough on your hands, ask it to turn on the light or set a timer. It is also a hub for bulbs and sensors."
+  },
+  "limit": {
+   "it": "Senza internet non capisce i comandi vocali. Il prezzo di listino è 129,99 €: le offerte cambiano spesso.",
+   "en": "Without internet it does not understand voice commands. The list price is €129.99; offers change often."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {
+   "b": 1,
+   "t": 1
+  }
+ },
+ {
+  "slot": "voice",
+  "name": "Google Home Speaker",
+  "brand": "Google",
+  "price": 119.99,
+  "source": "Google Store Italia",
+  "url": "https://store.google.com/it/product/google_home_speaker?hl=it",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, Thread, Matter",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "In cucina chiedi il meteo, avvii il timer della pasta e spegni le luci del soggiorno a voce.",
+   "en": "In the kitchen, ask for the weather, start the pasta timer and turn off the living-room lights by voice."
+  },
+  "limit": {
+   "it": "Senza internet la voce non funziona. Comanda i dispositivi Matter, ma non ha la radio Zigbee.",
+   "en": "Voice does not work without internet. It controls Matter devices but has no Zigbee radio."
+  },
+  "sub": {
+   "it": "Facoltativo: Google Home Premium da 10 €/mese o 100 €/anno",
+   "en": "Optional: Google Home Premium from €10/month or €100/year"
+  },
+  "flags": {}
+ },
+ {
+  "slot": "voice",
+  "name": "Apple HomePod mini 2",
+  "brand": "Apple",
+  "price": 169,
+  "source": "Apple Italia",
+  "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini",
+  "checked": "2026-12-28",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Thread, Matter",
+  "power": {
+   "it": "Presa di corrente",
+   "en": "Mains socket"
+  },
+  "use": {
+   "it": "Chiedi a Siri di abbassare le tapparelle, e da fuori controlli casa con l’iPhone perché fa anche da centralina.",
+   "en": "Ask Siri to lower the shutters, and check on your home from your iPhone while out, because it is also a hub."
+  },
+  "limit": {
+   "it": "Serve un iPhone o iPad. I dispositivi devono essere compatibili con Apple Home o Matter.",
+   "en": "You need an iPhone or iPad. Devices must be compatible with Apple Home or Matter."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "flags": {}
+ }
+]

@@ -1,0 +1,3711 @@
+[
+ {
+  "cat": "thermo",
+  "tier": "low",
+  "name": "SONOFF Thermostat Core",
+  "brand": "SONOFF",
+  "price": 41.38,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-thermostat-core-zigbee-smart-thermostat-tp-wgzba",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Termostato a parete per dare comandi a un impianto da Home Assistant spendendo poco.",
+   "en": "A wall thermostat that lets Home Assistant run a heating circuit for little money."
+  },
+  "limit": {
+   "it": "Va scelta la variante giusta per il tuo impianto: controlla uscita e portata sulla scheda prima di collegarlo alla caldaia. Senza centralina Zigbee resta un termostato locale.",
+   "en": "Pick the right variant for the system: check output type and rating on the data sheet before wiring it to a boiler. Without a Zigbee hub it is just a local thermostat."
+  },
+  "why": {
+   "it": "Per chi ha già Home Assistant e un elettricista che verifica i contatti.",
+   "en": "For homes that already have Home Assistant and an electrician to check the contacts."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee",
+   "wire"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   86,
+   86,
+   45.5
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "thermo",
+  "tier": "mid",
+  "name": "tado Termostato X cablato 2ª gen.",
+  "brand": "tado",
+  "price": 99.99,
+  "source": "tado° Shop Italia",
+  "url": "https://shop.tado.com/it-it/products/wired-smart-thermostat-x-2nd-gen",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Matter su Thread",
+  "power": {
+   "it": "Dal cavo del vecchio termostato o a pile, da verificare",
+   "en": "From the old thermostat wiring or batteries, to be checked"
+  },
+  "use": {
+   "it": "Sostituisce il termostato a filo della caldaia e abbassa quando la casa è vuota.",
+   "en": "Replaces the wired boiler thermostat and turns the heat down when nobody is home."
+  },
+  "limit": {
+   "it": "Da solo non basta: serve il Bridge X o un border router Thread. Non regola le singole stanze. Alcune funzioni automatiche sono a pagamento.",
+   "en": "Not enough on its own: it needs a Bridge X or a Thread border router. It does not control single rooms. Some automatic features cost extra."
+  },
+  "why": {
+   "it": "Per chi ha caldaia autonoma e due fili già a muro, e pensa di aggiungere le testine tado X.",
+   "en": "For homes with their own boiler and wires already in the wall, planning to add tado X radiator valves."
+  },
+  "sub": {
+   "it": "Facoltativo",
+   "en": "Optional"
+  },
+  "radio": [
+   "thread",
+   "matter",
+   "wire"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Bridge X o border router Thread",
+   "en": "Bridge X or Thread border router"
+  },
+  "list": 119.99
+ },
+ {
+  "cat": "thermo",
+  "tier": "mid",
+  "name": "Netatmo Termostato ORIGINAL senza fili",
+  "brand": "Netatmo",
+  "price": 149.99,
+  "source": "Netatmo Italia",
+  "url": "https://www.netatmo.com/it-it/wireless-thermostat-original",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi e radio propria",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Lo sposti nella stanza dove vivi e comanda la caldaia via radio.",
+   "en": "Put it in the room you live in; it drives the boiler by radio."
+  },
+  "limit": {
+   "it": "Home Assistant passa dal cloud Netatmo: senza internet perdi app e automazioni, non il termostato. Non serve con riscaldamento centralizzato.",
+   "en": "Home Assistant goes through the Netatmo cloud: without internet you lose app and automations, not the thermostat. No use with central heating for the whole building."
+  },
+  "why": {
+   "it": "Per chi vuole un termostato bello, senza abbonamento e senza rompere il muro.",
+   "en": "For people who want a good-looking thermostat with no subscription and no wall work."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "thermo",
+  "tier": "mid",
+  "name": "Aqara W500 (pavimento radiante)",
+  "brand": "Aqara",
+  "price": 69.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-floor-heating-thermostat-w500",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Regola il pavimento radiante stanza per stanza.",
+   "en": "Controls underfloor heating room by room."
+  },
+  "limit": {
+   "it": "Solo per pavimento radiante: non è un termostato per termosifoni. Vuole la 230 V nella scatola.",
+   "en": "Underfloor heating only: not for radiators. Needs 230 V in the box."
+  },
+  "why": {
+   "it": "Per appartamenti nuovi con impianto radiante e testine sul collettore.",
+   "en": "For new flats with underfloor heating and actuators on the manifold."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter",
+   "wire"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": [
+   86,
+   86,
+   45
+  ],
+  "needs": {
+   "it": "Centralina Aqara o border router Thread",
+   "en": "Aqara hub or Thread border router"
+  }
+ },
+ {
+  "cat": "thermo",
+  "tier": "top",
+  "name": "Netatmo Termostato Modulante",
+  "brand": "Netatmo",
+  "price": 219.99,
+  "source": "Netatmo Italia",
+  "url": "https://www.netatmo.com/it-it/smart-modulating-thermostat",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, OpenTherm",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Regola la potenza della fiamma invece di accendere e spegnere: temperatura più stabile.",
+   "en": "Adjusts the flame instead of switching it on and off, so the temperature stays steadier."
+  },
+  "limit": {
+   "it": "Ha senso solo con una caldaia modulante compatibile: verifica marca e modello prima di vendere. Le automazioni passano dal cloud.",
+   "en": "Only makes sense with a compatible modulating boiler: check brand and model before selling. Automations go through the cloud."
+  },
+  "why": {
+   "it": "Per caldaie a condensazione recenti con ingresso compatibile.",
+   "en": "For recent condensing boilers with a compatible input."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "wire"
+  ],
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "thermo",
+  "tier": "top",
+  "name": "BTicino Smarther 2 with Netatmo XM8002",
+  "brand": "BTicino",
+  "price": 241.13,
+  "source": "Catalogo BTicino (listino + IVA 22%)",
+  "url": "https://catalogo.bticino.it/BTI-XM8002-IT",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Termostato da parete della stessa famiglia dei comandi Living Now, con app.",
+   "en": "Wall thermostat from the same family as Living Now switches, with an app."
+  },
+  "limit": {
+   "it": "Non per riscaldamento centralizzato senza valvola di zona. Prezzo di listino: il grossista fa spesso meno.",
+   "en": "Not for building-wide heating without a zone valve. This is the list price: wholesalers are often lower."
+  },
+  "why": {
+   "it": "Per chi ristruttura con BTicino e vuole tutto della stessa marca.",
+   "en": "For renovations done with BTicino where everything should match."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "wire"
+  ],
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling",
+   "note": {
+    "it": "La pagina cita i prodotti BTicino with Netatmo. Prova questo modello prima di prometterlo.",
+    "en": "The page covers BTicino with Netatmo products. Test this model before promising it."
+   }
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "thermo",
+  "tier": "pro",
+  "name": "Vimar 02974 termostato connesso View Wireless",
+  "brand": "Vimar",
+  "price": 262.92,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/02974",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Bluetooth mesh View Wireless",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Termostato a rotella da incasso, due moduli, comanda anche fan-coil a tre velocità.",
+   "en": "Flush dial thermostat, two modules, also drives three-speed fan coils."
+  },
+  "limit": {
+   "it": "Serve il gateway View Wireless per l’app. Non c’è un’integrazione ufficiale Vimar in Home Assistant.",
+   "en": "The app needs the View Wireless gateway. Home Assistant has no official Vimar integration."
+  },
+  "why": {
+   "it": "Per case Vimar con fan-coil o due zone, dove conta la placca coordinata.",
+   "en": "For Vimar homes with fan coils or two zones, where matching plates matter."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble",
+   "wire"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Gateway Vimar View Wireless",
+   "en": "Vimar View Wireless gateway"
+  }
+ },
+ {
+  "cat": "rad",
+  "tier": "low",
+  "name": "SwitchBot Testina termostatica smart",
+  "brand": "SwitchBot",
+  "price": 39.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-smart-radiator-thermostat",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Testina a pile per programmare un termosifone.",
+   "en": "Battery valve head that schedules one radiator."
+  },
+  "limit": {
+   "it": "Il Bluetooth arriva in poche stanze: in una casa lunga serve un hub o un proxy. Il termosifone deve avere già la valvola termostatica.",
+   "en": "Bluetooth only covers a few rooms: a long flat needs a hub or a proxy. The radiator must already have a thermostatic valve body."
+  },
+  "why": {
+   "it": "Per una o due stanze vicine alla centralina.",
+   "en": "For one or two rooms close to the hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble"
+  ],
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Bluetooth vicino alla centralina o un hub SwitchBot",
+   "en": "Bluetooth near the hub, or a SwitchBot hub"
+  }
+ },
+ {
+  "cat": "rad",
+  "tier": "top",
+  "name": "Eve Thermo",
+  "brand": "Eve",
+  "price": 79.95,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/riscaldamento-smart/7069-eve-thermo-valvola-intelligente-per-radiatori-compatibile-con-homekit-4260195392007.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread / HomeKit",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Testina con i comandi sul corpo, senza cloud e senza account.",
+   "en": "Valve head with controls on it, no cloud and no account."
+  },
+  "limit": {
+   "it": "Costa il doppio di una Zigbee. Chiedi al venditore se il pezzo è già Matter: questa scheda dice HomeKit.",
+   "en": "Twice the price of a Zigbee one. Ask the seller whether the unit is already Matter: this listing says HomeKit."
+  },
+  "why": {
+   "it": "Per chi usa iPhone e non vuole dati fuori casa.",
+   "en": "For iPhone users who want no data leaving the house."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "thread",
+   "ble"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router Thread e controller Matter",
+   "en": "Thread border router and Matter controller"
+  }
+ },
+ {
+  "cat": "ac",
+  "tier": "low",
+  "name": "SwitchBot Hub Mini Matter",
+  "brand": "SwitchBot",
+  "price": 69.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-hub-mini-matter-enabled",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, infrarossi",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Impara il telecomando del condizionatore e lo accende dall’app.",
+   "en": "Learns the air conditioner remote and switches it from the app."
+  },
+  "limit": {
+   "it": "L’infrarosso è a senso unico: se qualcuno usa il telecomando vero, l’app non lo sa. Copre una stanza sola.",
+   "en": "Infrared is one-way: if somebody uses the real remote, the app does not know. One room only."
+  },
+  "why": {
+   "it": "Per un condizionatore vecchio che non ha Wi-Fi.",
+   "en": "For an old air conditioner without Wi-Fi."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "ir",
+   "ble"
+  ],
+  "ha": {
+   "name": "SwitchBot Cloud",
+   "url": "https://www.home-assistant.io/integrations/switchbot_cloud/",
+   "class": "Cloud Polling"
+  },
+  "dims": [
+   65,
+   65,
+   20
+  ],
+  "needs": null
+ },
+ {
+  "cat": "ac",
+  "tier": "top",
+  "name": "Daikin ATXF25E 9000 BTU con scheda Wi-Fi",
+  "brand": "Daikin",
+  "price": 599.0,
+  "source": "Unieuro",
+  "url": "https://www.unieuro.it/online/Condizionatori-fissi-monosplit/Daikin-Monosplit-9000BTu-ATXF25E--ARXF25E-condizionatore-fisso-pidDAKKITATXF25EARXFEWF",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Climatizzatore nuovo già connesso: niente scatolette a infrarossi, stato sempre vero.",
+   "en": "A new air conditioner that is already connected: no infrared box, and the state is always true."
+  },
+  "limit": {
+   "it": "Posa a parte e solo da installatore con patentino F-gas. L’accesso locale dipende dalla scheda Wi-Fi montata: verifica prima.",
+   "en": "Installation is extra and only by an F-gas certified installer. Local access depends on the Wi-Fi board fitted: check first."
+  },
+  "why": {
+   "it": "Per chi cambia comunque il climatizzatore.",
+   "en": "For people replacing the air conditioner anyway."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "wire"
+  ],
+  "ha": {
+   "name": "Daikin AC",
+   "url": "https://www.home-assistant.io/integrations/daikin/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "air",
+  "tier": "low",
+  "name": "IKEA ALPSTUGA",
+  "brand": "IKEA",
+  "price": 29.95,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/alpstuga-sensore-della-qualita-dellaria-smart-50604187/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Mostra la qualità dell’aria sul comodino e può far partire la ventilazione.",
+   "en": "Shows air quality on the bedside table and can start the ventilation."
+  },
+  "limit": {
+   "it": "Non è un allarme per gas o monossido. Va collegato a una presa USB.",
+   "en": "It is not a gas or carbon monoxide alarm. It needs USB power."
+  },
+  "why": {
+   "it": "Il primo sensore d’aria da mettere in camera.",
+   "en": "The first air sensor to put in a bedroom."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router Thread e controller Matter",
+   "en": "Thread border router and Matter controller"
+  }
+ },
+ {
+  "cat": "air",
+  "tier": "mid",
+  "name": "SONOFF AirGuard CO2",
+  "brand": "SONOFF",
+  "price": 51.75,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-airguard-co2-matter-over-wi-fi-air-quality-monitor-sawf-08p",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Legge l’anidride carbonica: ti dice quando aprire la finestra dello studio.",
+   "en": "Reads carbon dioxide: tells you when to open the study window."
+  },
+  "limit": {
+   "it": "Misura la CO2, non il monossido di carbonio (CO): non salva la vita.",
+   "en": "It measures CO2, not carbon monoxide (CO): it is not a life-safety device."
+  },
+  "why": {
+   "it": "Per chi lavora in casa con la porta chiusa.",
+   "en": "For people who work at home behind a closed door."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "matter"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Controller Matter, per esempio Home Assistant",
+   "en": "Matter controller, such as Home Assistant"
+  }
+ },
+ {
+  "cat": "air",
+  "tier": "mid",
+  "name": "SwitchBot Meter Pro CO2",
+  "brand": "SwitchBot",
+  "price": 69.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "power": {
+   "it": "Pile o USB",
+   "en": "Batteries or USB"
+  },
+  "use": {
+   "it": "Schermo grande con CO2, temperatura e umidità, leggibile dalla scrivania.",
+   "en": "Large display with CO2, temperature and humidity, readable from the desk."
+  },
+  "limit": {
+   "it": "A pile aggiorna la CO2 più di rado. Fuori dal raggio Bluetooth serve un hub.",
+   "en": "On batteries it refreshes CO2 less often. Outside Bluetooth range it needs a hub."
+  },
+  "why": {
+   "it": "Per chi vuole leggere il numero senza aprire l’app.",
+   "en": "For people who want to read the number without opening an app."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble"
+  ],
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": [
+   92,
+   79,
+   25
+  ],
+  "needs": null
+ },
+ {
+  "cat": "air",
+  "tier": "top",
+  "name": "Netatmo Stazione Meteo ORIGINAL 2ª gen.",
+  "brand": "Netatmo",
+  "price": 169.99,
+  "source": "Netatmo Italia",
+  "url": "https://www.netatmo.com/it-it/weather-station-original-sand",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi e radio propria",
+  "power": {
+   "it": "Modulo interno a spina, esterno a pile",
+   "en": "Indoor unit plugged in, outdoor on batteries"
+  },
+  "use": {
+   "it": "Dentro misura l’aria, fuori il tempo sul balcone: utile per tende e tapparelle.",
+   "en": "Measures indoor air and the weather on the balcony: useful for awnings and shutters."
+  },
+  "limit": {
+   "it": "Il vento e la pioggia sono moduli a parte. Dipende dal cloud, quindi non usarla da sola per proteggere una tenda.",
+   "en": "Wind and rain gauges are sold separately. It depends on the cloud, so do not rely on it alone to protect an awning."
+  },
+  "why": {
+   "it": "Per chi ha terrazzo e curiosità per il meteo.",
+   "en": "For people with a terrace and an interest in the weather."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "rf868"
+  ],
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "temp",
+  "tier": "low",
+  "name": "SONOFF SNZB-02DR2 (display 3,6 pollici)",
+  "brand": "SONOFF",
+  "price": 15.45,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-airguard-th-3-6-lcd-zigbee-temperature-and-humidity-sensor-snzb-02dr2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Termometro da mensola con numeri grandi, che parla con la casa.",
+   "en": "Shelf thermometer with big digits that talks to the house."
+  },
+  "limit": {
+   "it": "Non misura CO2. Vicino al termosifone sbaglia: mettilo a metà parete.",
+   "en": "No CO2 reading. Next to a radiator it reads wrong: put it halfway up a wall."
+  },
+  "why": {
+   "it": "Uno per stanza con poca spesa.",
+   "en": "One per room for little money."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   95,
+   70,
+   18.2
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "purif",
+  "tier": "low",
+  "name": "IKEA STARKVIND",
+  "brand": "IKEA",
+  "price": 149.0,
+  "source": "IKEA Italia",
+  "url": "https://www.ikea.com/it/it/p/starkvind-purificatore-daria-nero-smart-60502013/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Purificatore con sensore di polveri: accelera da solo quando cucini.",
+   "en": "Purifier with a dust sensor: speeds up by itself while you cook."
+  },
+  "limit": {
+   "it": "Il filtro va cambiato e il filtro per odori è a parte. Non raffresca e non toglie la CO2.",
+   "en": "Filters need replacing and the odour filter is extra. It does not cool and does not remove CO2."
+  },
+  "why": {
+   "it": "Il modo più semplice per avere un purificatore dentro Home Assistant.",
+   "en": "The simplest purifier to bring into Home Assistant."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "DIRIGERA o coordinatore Zigbee",
+   "en": "DIRIGERA or a Zigbee coordinator"
+  }
+ },
+ {
+  "cat": "purif",
+  "tier": "mid",
+  "name": "SwitchBot Air Purifier",
+  "brand": "SwitchBot",
+  "price": 239.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-air-purifier",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth, Wi-Fi",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Filtra soggiorno o camera e si lascia comandare dalle automazioni.",
+   "en": "Filters the living room or bedroom and obeys automations."
+  },
+  "limit": {
+   "it": "Occupa spazio a terra ed è alto mezzo metro. I filtri sono una spesa ricorrente.",
+   "en": "Takes floor space and is half a metre tall. Filters are a recurring cost."
+  },
+  "why": {
+   "it": "Per chi ha animali e vuole una macchina più grande dello STARKVIND.",
+   "en": "For homes with pets that want something bigger than STARKVIND."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble",
+   "wifi"
+  ],
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": [
+   250,
+   490,
+   250
+  ],
+  "needs": null
+ },
+ {
+  "cat": "purif",
+  "tier": "top",
+  "name": "Dyson HushJet HJ10",
+  "brand": "Dyson",
+  "price": 329.0,
+  "source": "Dyson Italia",
+  "url": "https://www.dyson.it/trattamento-aria/purificatori-ventilatori/hushjet/bianco-argento",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Purificatore compatto, dichiarato dal produttore fino a 100 m², con filtro di lunga durata.",
+   "en": "Compact purifier, rated by the maker up to 100 m², with a long-life filter."
+  },
+  "limit": {
+   "it": "Home Assistant non ha un’integrazione ufficiale Dyson: serve un componente non ufficiale, che può smettere di funzionare. La scheda segnava alcune versioni esaurite.",
+   "en": "Home Assistant has no official Dyson integration: it takes an unofficial add-on that may stop working. Some versions were shown as sold out."
+  },
+  "why": {
+   "it": "Per chi lo compra per il silenzio e l’aspetto, non per le automazioni.",
+   "en": "For people buying it for quiet and looks, not for automations."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null,
+  "list": 399
+ },
+ {
+  "cat": "lock",
+  "tier": "low",
+  "name": "Tedee GO",
+  "brand": "Tedee",
+  "price": 129.0,
+  "source": "Tedee Shop",
+  "url": "https://tedee.com/shop/",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Bluetooth",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Si monta sul cilindro e apre la porta dal telefono.",
+   "en": "Fits on the cylinder and opens the door from the phone."
+  },
+  "limit": {
+   "it": "La cilindrata deve essere compatibile: misura prima. Home Assistant la vede solo con il Bridge Tedee, venduto a parte.",
+   "en": "The cylinder must be compatible: measure first. Home Assistant sees it only through the Tedee Bridge, sold separately."
+  },
+  "why": {
+   "it": "Per provare la serratura smart spendendo poco.",
+   "en": "For trying a smart lock without spending much."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble"
+  ],
+  "ha": {
+   "name": "Tedee",
+   "url": "https://www.home-assistant.io/integrations/tedee/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Tedee Bridge per Home Assistant e apertura da fuori",
+   "en": "Tedee Bridge for Home Assistant and remote opening"
+  },
+  "list": 164.9
+ },
+ {
+  "cat": "lock",
+  "tier": "mid",
+  "name": "Tedee GO2",
+  "brand": "Tedee",
+  "price": 169.0,
+  "source": "Tedee Shop",
+  "url": "https://tedee.com/shop/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Bluetooth",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Versione più silenziosa della GO, stessa posa sul cilindro.",
+   "en": "Quieter version of the GO, fitted the same way on the cylinder."
+  },
+  "limit": {
+   "it": "Non è per porte blindate con maniglia da tirare o cilindro senza chiave da dentro quando fuori c’è una chiave: controlla il cilindro. Bridge a parte.",
+   "en": "Not every armoured door suits it: check that the cylinder turns from inside with a key left outside. Bridge sold separately."
+  },
+  "why": {
+   "it": "Per chi vuole Home Assistant in locale e una serratura piccola.",
+   "en": "For people who want local Home Assistant control and a small lock."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble"
+  ],
+  "ha": {
+   "name": "Tedee",
+   "url": "https://www.home-assistant.io/integrations/tedee/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Tedee Bridge per Home Assistant e apertura da fuori",
+   "en": "Tedee Bridge for Home Assistant and remote opening"
+  }
+ },
+ {
+  "cat": "lock",
+  "tier": "mid",
+  "name": "SwitchBot Lock Pro",
+  "brand": "SwitchBot",
+  "price": 149.99,
+  "source": "SwitchBot EU",
+  "url": "https://eu.switch-bot.com/products/switchbot-lock-pro-matter-enabled",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Bluetooth",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Gira la chiave dall’interno: la porta fuori resta uguale, ideale in affitto.",
+   "en": "Turns the key from inside: the outside of the door stays the same, good for rentals."
+  },
+  "limit": {
+   "it": "È ingombrante e si attacca con adesivo o viti: misura lo spazio intorno alla chiave. Le aperture da lontano richiedono un hub.",
+   "en": "It is bulky and held by adhesive or screws: measure the space around the key. Opening from afar needs a hub."
+  },
+  "why": {
+   "it": "Per inquilini che non possono cambiare il cilindro.",
+   "en": "For tenants who cannot change the cylinder."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "ble"
+  ],
+  "ha": {
+   "name": "SwitchBot Bluetooth",
+   "url": "https://www.home-assistant.io/integrations/switchbot/",
+   "class": "Local Push"
+  },
+  "dims": [
+   59,
+   120,
+   83.9
+  ],
+  "needs": null
+ },
+ {
+  "cat": "lock",
+  "tier": "top",
+  "name": "EZVIZ DL05 con impronta",
+  "brand": "EZVIZ",
+  "price": 189.0,
+  "source": "Dieffematic",
+  "url": "https://dieffematic.com/products/ezviz-smart-fingerprint-lock-dl05-serratura-smart-con-impronta-digitale-entrance",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Bluetooth",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Serratura con impronta e app per l’ingresso di una villetta, un ufficio o un b&b.",
+   "en": "Lock with fingerprint and app for the entrance of a house, an office or a B&B."
+  },
+  "limit": {
+   "it": "Richiede di lavorare sulla porta: controlla serratura e interasse prima di ordinare. Non darla per adatta a una porta blindata italiana. Nessuna integrazione ufficiale per la serratura trovata in Home Assistant.",
+   "en": "It needs work on the door: check the lock case and spacing before ordering. Do not assume it fits an Italian armoured door. We found no official Home Assistant integration for the lock."
+  },
+  "why": {
+   "it": "Per porte leggere dove vuoi eliminare le chiavi.",
+   "en": "For light doors where you want to do without keys."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null,
+  "list": 199.99
+ },
+ {
+  "cat": "dbell",
+  "tier": "low",
+  "name": "Tapo D210",
+  "brand": "TP-Link Tapo",
+  "price": 79.99,
+  "source": "Tapo Store Italia",
+  "url": "https://it.store.tapo.com/products/tapo-d210-video-campanello-2k-3mp-visione-notturna-a-colori-batteria-6400mah",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Campanello con video a batteria: vedi chi suona dal telefono.",
+   "en": "Battery video doorbell: see who is ringing from your phone."
+  },
+  "limit": {
+   "it": "Non apre il portone e non sostituisce il citofono condominiale. Non compare tra i modelli citati da Home Assistant.",
+   "en": "It does not open the street door or replace the building intercom. It is not among the models Home Assistant lists."
+  },
+  "why": {
+   "it": "Per una porta sul pianerottolo o una villetta, spendendo poco.",
+   "en": "For a landing door or small house on a budget."
+  },
+  "sub": {
+   "it": "Cloud facoltativo",
+   "en": "Optional cloud plan"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "dbell",
+  "tier": "mid",
+  "name": "Reolink Video Doorbell WiFi",
+  "brand": "Reolink",
+  "price": 129.99,
+  "source": "Reolink Italia",
+  "url": "https://reolink.com/it/product/reolink-video-doorbell-wifi/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Cavo, vedi scheda tecnica",
+   "en": "Wired, see data sheet"
+  },
+  "use": {
+   "it": "Campanello sempre acceso, registra su scheda e manda tutto a Home Assistant.",
+   "en": "Always-on doorbell that records to a card and feeds Home Assistant."
+  },
+  "limit": {
+   "it": "Serve un’alimentazione fissa alla porta. Inquadra solo la tua soglia: sul pianerottolo contano le regole sulla privacy.",
+   "en": "Needs fixed power at the door. Frame only your own threshold: privacy rules apply on shared landings."
+  },
+  "why": {
+   "it": "La scelta migliore per chi vuole video senza cloud e senza canone.",
+   "en": "The best choice for video with no cloud and no fee."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Reolink",
+   "url": "https://www.home-assistant.io/integrations/reolink/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "dbell",
+  "tier": "mid",
+  "name": "Aqara G410",
+  "brand": "Aqara",
+  "price": 144.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-video-doorbell-g410",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Zigbee, Thread",
+  "power": {
+   "it": "Pile o cavo",
+   "en": "Batteries or wired"
+  },
+  "use": {
+   "it": "Campanello con ripetitore interno che fa anche da centralina Aqara.",
+   "en": "Doorbell whose indoor chime also works as an Aqara hub."
+  },
+  "limit": {
+   "it": "Dentro Home Assistant entrano le funzioni HomeKit, non tutte quelle dell’app. A pile non registra in continuo.",
+   "en": "Home Assistant gets the HomeKit functions, not everything in the app. On batteries it does not record continuously."
+  },
+  "why": {
+   "it": "Per chi usa iPhone e altri sensori Aqara.",
+   "en": "For iPhone users with other Aqara sensors."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": [
+   65,
+   141.5,
+   30.4
+  ],
+  "needs": null
+ },
+ {
+  "cat": "cam",
+  "tier": "mid",
+  "name": "eufy Indoor Cam S350",
+  "brand": "eufy",
+  "price": 129.99,
+  "source": "eufy Italia",
+  "url": "https://it.eufy.com/products/t8416321",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Due obiettivi e motore: segue chi entra in soggiorno.",
+   "en": "Two lenses and a motor: follows whoever enters the living room."
+  },
+  "limit": {
+   "it": "Mai in camera o in bagno di ospiti. Non c’è integrazione ufficiale eufy in Home Assistant: verifica il flusso RTSP sul tuo modello.",
+   "en": "Never in guests’ bedrooms or bathrooms. No official eufy integration in Home Assistant: check RTSP on your model."
+  },
+  "why": {
+   "it": "Per una stanza grande da coprire con una sola telecamera.",
+   "en": "For covering a large room with one camera."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "cam",
+  "tier": "mid",
+  "name": "Aqara Camera Hub G350",
+  "brand": "Aqara",
+  "price": 139.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/camera-hub-g350",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Zigbee, Thread",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Telecamera motorizzata che fa anche da centralina per i sensori Aqara.",
+   "en": "Motorised camera that is also a hub for Aqara sensors."
+  },
+  "limit": {
+   "it": "Il supporto alle telecamere Matter è recente: prova video e audio prima di venderla. Se hai già il Raspberry, la centralina dentro è un doppione.",
+   "en": "Matter camera support is new: test video and sound before selling it. If you have the Raspberry Pi, the built-in hub is redundant."
+  },
+  "why": {
+   "it": "Per chi vuole un solo oggetto invece di due.",
+   "en": "For people who want one object instead of two."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "cam",
+  "tier": "top",
+  "name": "Netatmo Videocamera Interna ADVANCE",
+  "brand": "Netatmo",
+  "price": 249.99,
+  "source": "Netatmo Italia",
+  "url": "https://www.netatmo.com/it-it/indoor-camera-advance-white",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Telecamera discreta, video salvati in casa e nessun canone.",
+   "en": "Discreet camera, video kept at home and no fee."
+  },
+  "limit": {
+   "it": "Costa molto più di una Tapo. Home Assistant passa dal cloud Netatmo.",
+   "en": "Costs far more than a Tapo. Home Assistant goes through the Netatmo cloud."
+  },
+  "why": {
+   "it": "Per chi ha già termostato e valvole Netatmo.",
+   "en": "For people who already have Netatmo thermostat and valves."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Netatmo",
+   "url": "https://www.home-assistant.io/integrations/netatmo/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "ocam",
+  "tier": "low",
+  "name": "Tapo C520WS",
+  "brand": "TP-Link Tapo",
+  "price": 59.99,
+  "source": "Tapo Store Italia",
+  "url": "https://it.store.tapo.com/products/tapo-c520ws-telecamera-wi-fi-esterno-2k-4mp-360-visuale-visione-notturna-a-colori-starlight-wi-fi-ethernet-non-a-batteria",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Ethernet",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Gira a 360 gradi e copre un cortile privato con una telecamera.",
+   "en": "Turns 360 degrees and covers a private courtyard with one camera."
+  },
+  "limit": {
+   "it": "Serve una presa vicina. Non può riprendere strada o parti comuni senza regole e cartello.",
+   "en": "Needs a socket nearby. It must not film the street or shared areas without a sign and proper rules."
+  },
+  "why": {
+   "it": "Il miglior rapporto tra prezzo e funzioni per un balcone o un giardino.",
+   "en": "The best price for features on a balcony or in a garden."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "eth"
+  ],
+  "ha": {
+   "name": "TP-Link Smart Home",
+   "url": "https://www.home-assistant.io/integrations/tplink/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "ocam",
+  "tier": "mid",
+  "name": "Reolink RLC-810A (PoE)",
+  "brand": "Reolink",
+  "price": 94.99,
+  "source": "Reolink Italia",
+  "url": "https://reolink.com/it/product/rlc-810a/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ethernet PoE",
+  "power": {
+   "it": "PoE, un solo cavo di rete",
+   "en": "PoE, one network cable"
+  },
+  "use": {
+   "it": "Telecamera 4K fissa: dati e corrente sullo stesso cavo, niente Wi-Fi che cade.",
+   "en": "Fixed 4K camera: data and power on one cable, no Wi-Fi drops."
+  },
+  "limit": {
+   "it": "Bisogna portare un cavo di rete e avere uno switch PoE. Non ruota.",
+   "en": "You must run a network cable and have a PoE switch. It does not turn."
+  },
+  "why": {
+   "it": "Per villette in ristrutturazione, dove il cavo si può posare.",
+   "en": "For houses under renovation, where cable can be run."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "eth"
+  ],
+  "ha": {
+   "name": "Reolink",
+   "url": "https://www.home-assistant.io/integrations/reolink/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Switch o registratore PoE",
+   "en": "PoE switch or recorder"
+  }
+ },
+ {
+  "cat": "ocam",
+  "tier": "mid",
+  "name": "eufy SoloCam S340",
+  "brand": "eufy",
+  "price": 169.99,
+  "source": "eufy Italia",
+  "url": "https://it.eufy.com/products/t81703w1",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria con pannello solare",
+   "en": "Battery with solar panel"
+  },
+  "use": {
+   "it": "Nessun cavo: il pannello solare tiene carica la batteria.",
+   "en": "No cables: the solar panel keeps the battery charged."
+  },
+  "limit": {
+   "it": "Su un balcone a nord il pannello non basta. Non registra in continuo. Nessuna integrazione ufficiale in Home Assistant.",
+   "en": "On a north-facing balcony the panel is not enough. No continuous recording. No official Home Assistant integration."
+  },
+  "why": {
+   "it": "Per seconde case e giardini senza prese.",
+   "en": "For holiday homes and gardens without sockets."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "ocam",
+  "tier": "pro",
+  "name": "UniFi G6 Bullet",
+  "brand": "Ubiquiti",
+  "price": 236.4,
+  "source": "Ubiquiti Store Europa (IVA e contributi inclusi)",
+  "url": "https://eu.store.ui.com/eu/en/products/uvc-g6-bullet",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Ethernet PoE",
+  "power": {
+   "it": "PoE, un solo cavo di rete",
+   "en": "PoE, one network cable"
+  },
+  "use": {
+   "it": "Telecamera 4K che registra su un apparecchio in casa, senza canoni.",
+   "en": "4K camera recording to a box in the house, with no fees."
+  },
+  "limit": {
+   "it": "Da sola non funziona: serve una console UniFi con Protect e un disco.",
+   "en": "Does nothing on its own: it needs a UniFi console running Protect and a disk."
+  },
+  "why": {
+   "it": "Per chi ha già la rete UniFi.",
+   "en": "For homes already on a UniFi network."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "eth"
+  ],
+  "ha": {
+   "name": "UniFi Protect",
+   "url": "https://www.home-assistant.io/integrations/unifiprotect/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Console UniFi con Protect e disco",
+   "en": "UniFi console with Protect and a disk"
+  }
+ },
+ {
+  "cat": "alarm",
+  "tier": "low",
+  "name": "Yale Starter Kit Allarme Smart",
+  "brand": "Yale",
+  "price": 249.99,
+  "source": "Yale Italia",
+  "url": "https://yalehome.it/allarme-smart-starter-kit/",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Radio propria, Wi-Fi o Ethernet",
+  "power": {
+   "it": "Spina con batteria di riserva, sensori a pile",
+   "en": "Plug-in hub with backup battery, sensors on batteries"
+  },
+  "use": {
+   "it": "Allarme senza fili che monti da solo in un bilocale.",
+   "en": "Wireless alarm you can fit yourself in a two-room flat."
+  },
+  "limit": {
+   "it": "Non è un impianto certificato da istituto di vigilanza. Se l’assicurazione chiede un grado preciso, scegli altro.",
+   "en": "Not a monitored, graded system. If the insurer asks for a specific grade, choose something else."
+  },
+  "why": {
+   "it": "Per chi vuole un deterrente e avvisi sul telefono, senza canone.",
+   "en": "For people who want a deterrent and phone alerts, with no fee."
+  },
+  "sub": {
+   "it": "Facoltativo, da verificare",
+   "en": "Optional, to be checked"
+  },
+  "radio": [
+   "rf868",
+   "wifi",
+   "eth"
+  ],
+  "ha": {
+   "name": "Yale Smart Living",
+   "url": "https://www.home-assistant.io/integrations/yale_smart_alarm/",
+   "class": "Cloud Polling"
+  },
+  "dims": null,
+  "needs": null,
+  "list": 349.99
+ },
+ {
+  "cat": "alarm",
+  "tier": "mid",
+  "name": "Hikvision AX PRO DS-PWA64-Kit-WE",
+  "brand": "Hikvision",
+  "price": 352.09,
+  "source": "Setik",
+  "url": "https://www.setik.biz/it/kit-completi/6828-hikvision-ds-pwa64-kit-we-hikvision-axpro-kit-di-allarme-professionale-64-zone-868mhz-wireless-senza-fili.html",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Radio Tri-X 868 MHz, Wi-Fi, Ethernet, SIM",
+  "power": {
+   "it": "230 V con batteria, sensori a pile",
+   "en": "230 V with battery, sensors on batteries"
+  },
+  "use": {
+   "it": "Kit senza fili da 64 zone, montato dall’elettricista, meno caro di Ajax.",
+   "en": "64-zone wireless kit fitted by the electrician, cheaper than Ajax."
+  },
+  "limit": {
+   "it": "In Home Assistant c’è solo un componente non ufficiale: l’integrazione Hikvision ufficiale riguarda le telecamere. App meno chiara di Ajax.",
+   "en": "Home Assistant only has an unofficial add-on: the official Hikvision integration is for cameras. The app is less clear than Ajax."
+  },
+  "why": {
+   "it": "Alternativa ad Ajax quando il prezzo decide.",
+   "en": "The alternative to Ajax when price decides."
+  },
+  "sub": {
+   "it": "Traffico della SIM, se la usi",
+   "en": "SIM data, if you use one"
+  },
+  "radio": [
+   "rf868",
+   "wifi",
+   "eth"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null,
+  "list": 541.68
+ },
+ {
+  "cat": "alarm",
+  "tier": "pro",
+  "name": "Bentel BW30-K kit",
+  "brand": "Bentel Security",
+  "price": 446.87,
+  "source": "Setik",
+  "url": "https://www.setik.biz/it/kit-completi/989-bentel-security-bw30-k-kit-centrale-wireless-completo-pir-30-zone-antifurto-sicurezza-bentel.html",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Radio 868 MHz",
+  "power": {
+   "it": "230 V con batteria, sensori a pile",
+   "en": "230 V with battery, sensors on batteries"
+  },
+  "use": {
+   "it": "Allarme italiano tradizionale, 30 zone, ricambi e tecnici ovunque.",
+   "en": "Traditional Italian alarm, 30 zones, with parts and technicians everywhere."
+  },
+  "limit": {
+   "it": "Niente integrazione ufficiale in Home Assistant: al massimo si leggono contatti a relè. L’app è essenziale.",
+   "en": "No official Home Assistant integration: at best you read relay contacts. The app is basic."
+  },
+  "why": {
+   "it": "Per chi vuole un allarme che resti separato dalla casa connessa.",
+   "en": "For people who want the alarm kept separate from the smart home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "rf868"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null,
+  "list": 930.98
+ },
+ {
+  "cat": "siren",
+  "tier": "low",
+  "name": "SONOFF SNZB-09P",
+  "brand": "SONOFF",
+  "price": 25.82,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-zigbee-senseguard-indoor-siren-snzb-09p",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Sirena interna che suona per una perdita d’acqua o una porta aperta.",
+   "en": "Indoor siren that sounds for a water leak or an open door."
+  },
+  "limit": {
+   "it": "Non è un antifurto. Senza corrente potrebbe tacere: controlla la batteria interna sulla scheda.",
+   "en": "It is not a burglar alarm. It may go silent in a power cut: check the data sheet for a backup battery."
+  },
+  "why": {
+   "it": "Per dare voce agli avvisi di Home Assistant.",
+   "en": "For giving Home Assistant alerts a voice."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   81,
+   81,
+   35
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "siren",
+  "tier": "top",
+  "name": "Ajax StreetSiren DoubleDeck",
+  "brand": "Ajax",
+  "price": 226.92,
+  "source": "Setik",
+  "url": "https://www.setik.biz/it/sirene/5806-ajax-systems-3818061wh1-ajax-streetsiren-doubledeck-jeweller-bianca-sirena-wireless-da-esterno-e-interno-con-allarme-113-db-e-protezione-anti-sabotaggio.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Jeweller 868 MHz",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Sirena da balcone o facciata fino a 113 dB, senza cavi.",
+   "en": "Balcony or facade siren up to 113 dB, no cables."
+  },
+  "limit": {
+   "it": "Serve l’hub Ajax. In condominio chiedi prima il consenso per la facciata.",
+   "en": "Needs the Ajax hub. In a block of flats ask before fixing it to the facade."
+  },
+  "why": {
+   "it": "Completa un kit Ajax con un avviso che i vicini sentono.",
+   "en": "Completes an Ajax kit with a warning the neighbours will hear."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "rf868"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Hub Ajax",
+   "en": "Ajax hub"
+  }
+ },
+ {
+  "cat": "door",
+  "tier": "low",
+  "name": "SONOFF SNZB-04PR2",
+  "brand": "SONOFF",
+  "price": 14.42,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-senseguard-dw-gen2-zigbee-door-window-sensor-snzb-04pr2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Avvisa se una finestra resta aperta e spegne il termosifone.",
+   "en": "Warns when a window stays open and turns the radiator off."
+  },
+  "limit": {
+   "it": "Il corpo è più grande di quello IKEA. Non è un contatto certificato da antifurto.",
+   "en": "The body is bigger than the IKEA one. It is not a certified alarm contact."
+  },
+  "why": {
+   "it": "Per chi usa Zigbee e ha molte finestre.",
+   "en": "For Zigbee homes with many windows."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   26,
+   90,
+   13.5
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "move",
+  "tier": "low",
+  "name": "SONOFF SNZB-06P24 radar",
+  "brand": "SONOFF",
+  "price": 25.82,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-snzb-06p24",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Radar che sente anche chi sta fermo alla scrivania: la luce non si spegne.",
+   "en": "Radar that also senses someone sitting still at a desk, so the light stays on."
+  },
+  "limit": {
+   "it": "Vuole un cavo USB. Può vedere movimento oltre una parete leggera o un ventilatore: va regolato.",
+   "en": "Needs a USB cable. It may pick up movement behind a thin wall or a fan: it needs tuning."
+  },
+  "why": {
+   "it": "Per bagno e studio con una presa vicina.",
+   "en": "For a bathroom or study with a socket nearby."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   44.2,
+   44.2,
+   59
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "move",
+  "tier": "mid",
+  "name": "Aqara FP2",
+  "brand": "Aqara",
+  "price": 82.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-presence-sensor-fp2",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Divide il soggiorno in zone: divano, tavolo, cucina, e accende la luce giusta.",
+   "en": "Splits the living room into zones: sofa, table, kitchen, and lights the right one."
+  },
+  "limit": {
+   "it": "Le zone si disegnano con l’app Aqara. Serve un cavo USB fino in alto sulla parete.",
+   "en": "Zones are drawn in the Aqara app. It needs a USB cable up the wall."
+  },
+  "why": {
+   "it": "Per soggiorni aperti dove un sensore normale sbaglia.",
+   "en": "For open living rooms where a normal sensor gets it wrong."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": [
+   64,
+   64,
+   29.5
+  ],
+  "needs": null
+ },
+ {
+  "cat": "smoke",
+  "tier": "low",
+  "name": "Heiman HS-720ES (monossido, Zigbee)",
+  "brand": "Heiman",
+  "price": 22.0,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/co-detector-zigbee/8698-heiman-rilevatore-di-co-zigbee.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Allarme per monossido da 85 dB: suona da solo e avvisa il telefono.",
+   "en": "85 dB carbon monoxide alarm: sounds by itself and alerts the phone."
+  },
+  "limit": {
+   "it": "Sente il monossido, non il metano e non il fumo. Il sensore scade: la scheda parla di autonomia fino a 5 anni. Non sostituisce la manutenzione della caldaia.",
+   "en": "Senses carbon monoxide, not methane and not smoke. The sensor expires: the listing states up to 5 years of battery. It does not replace boiler servicing."
+  },
+  "why": {
+   "it": "Da mettere in ogni casa con caldaia, stufa o camino.",
+   "en": "Worth having in any home with a boiler, stove or fireplace."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "smoke",
+  "tier": "mid",
+  "name": "Cofem DAGR12 (gas con relè)",
+  "brand": "Cofem",
+  "price": 91.35,
+  "source": "Dieffematic",
+  "url": "https://dieffematic.com/products/rilevatore-di-gas-domestico-con-uscita-a-rele-cofem-dagr12-antincendio-sicurezza",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Uscita a relè",
+  "power": {
+   "it": "12 V in corrente continua",
+   "en": "12 V DC"
+  },
+  "use": {
+   "it": "Sente gas naturale e GPL e può comandare un’elettrovalvola con il suo relè.",
+   "en": "Senses natural gas and LPG and can drive a shut-off valve with its relay."
+  },
+  "limit": {
+   "it": "Non è connesso: per l’avviso serve un modulo a contatto pulito. Vuole un alimentatore a 12 V e dura 5 anni. La valvola sul tubo del gas è lavoro da idraulico abilitato. Chiedi il certificato EN 50194.",
+   "en": "Not connected: phone alerts need a dry-contact module. It needs a 12 V supply and lasts 5 years. The valve on the gas pipe is a job for a qualified gas fitter. Ask for the EN 50194 certificate."
+  },
+  "why": {
+   "it": "Per cucine a gas dove la chiusura deve funzionare anche senza casa connessa.",
+   "en": "For gas kitchens where the shut-off must work even without the smart home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wire"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Alimentatore 12 V, elettrovalvola del gas, modulo a contatto pulito per l’avviso",
+   "en": "12 V supply, gas shut-off valve, dry-contact module for alerts"
+  },
+  "list": 96.16
+ },
+ {
+  "cat": "gate",
+  "tier": "low",
+  "name": "Meross MSG100",
+  "brand": "Meross",
+  "price": 32.25,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/domotica-prodotti/8118-meross-modulo-per-porte-da-garage-wifi-compatibile-con-apple-homekit-msg100-0787446925622.html",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Modulo Wi-Fi per una porta del garage, con sensore di apertura.",
+   "en": "Wi-Fi module for one garage door, with an open sensor."
+  },
+  "limit": {
+   "it": "In un box interrato di Milano spesso il Wi-Fi non c’è. Controlla che il motore sia nella lista compatibili.",
+   "en": "Underground garages in Milan often have no Wi-Fi. Check that the motor is on the compatible list."
+  },
+  "why": {
+   "it": "Per villette con Wi-Fi che arriva al garage.",
+   "en": "For houses where Wi-Fi reaches the garage."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null,
+  "list": 43.0
+ },
+ {
+  "cat": "gate",
+  "tier": "mid",
+  "name": "Nice IT4WIFI",
+  "brand": "Nice",
+  "price": 100.3,
+  "source": "Dieffematic",
+  "url": "https://dieffematic.com/products/interfaccia-wi-fi-intelligente-gestione-cancelli-e-porte-da-garage-nice-it4wifi",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, bus Nice",
+  "power": {
+   "it": "Dalla centrale Nice",
+   "en": "From the Nice control board"
+  },
+  "use": {
+   "it": "Porta in app un cancello Nice, con stato vero dalla sua centrale.",
+   "en": "Brings a Nice gate into an app, with true state from its own board."
+  },
+  "limit": {
+   "it": "Solo per centrali Nice con presa BusT4. Nessuna integrazione ufficiale in Home Assistant trovata.",
+   "en": "Only for Nice boards with a BusT4 port. No official Home Assistant integration found."
+  },
+  "why": {
+   "it": "Per chi ha un cancello Nice e vuole restare nella garanzia del marchio.",
+   "en": "For owners of a Nice gate who want to stay with the brand."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "bus"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Centrale Nice con BusT4",
+   "en": "Nice board with BusT4"
+  },
+  "list": 105.58
+ },
+ {
+  "cat": "leak",
+  "tier": "low",
+  "name": "SONOFF SNZB-05P",
+  "brand": "SONOFF",
+  "price": 20.64,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-zigbee-water-leak-sensor-snzb-05p",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Dischetto sotto la lavatrice che avvisa e chiude la valvola.",
+   "en": "Puck under the washing machine that warns you and closes the valve."
+  },
+  "limit": {
+   "it": "Avvisa solo dove c’è acqua sul pavimento: serve un pezzo per ogni punto a rischio.",
+   "en": "It only warns where water reaches the floor: you need one for each risky spot."
+  },
+  "why": {
+   "it": "Per bagno, cucina e caldaia nella stessa rete Zigbee.",
+   "en": "For bathroom, kitchen and boiler on the same Zigbee network."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   48,
+   48,
+   21.6
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "leak",
+  "tier": "top",
+  "name": "Eve Water Guard",
+  "brand": "Eve",
+  "price": 99.95,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/smart-alarm/7075-eve-aqua-rilevatore-di-perdite-d-acqua-connesso-eve-water-guard-homekit-matter-thread-4260195392151.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Cavo sensibile che sorveglia un’intera parete, non un solo punto.",
+   "en": "Sensing cable that watches a whole wall, not a single spot."
+  },
+  "limit": {
+   "it": "Serve una presa vicino all’acqua, montata a distanza di sicurezza. Costa come cinque sensori normali.",
+   "en": "Needs a socket near water, at a safe distance. Costs as much as five normal sensors."
+  },
+  "why": {
+   "it": "Per cantine e locali tecnici.",
+   "en": "For cellars and plant rooms."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "thread"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router Thread e controller Matter",
+   "en": "Thread border router and Matter controller"
+  }
+ },
+ {
+  "cat": "valve",
+  "tier": "low",
+  "name": "MOES valvola a batteria Zigbee",
+  "brand": "MOES",
+  "price": 34.0,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/prodotti-zigbee/7917-moes-valvola-dell-acqua-o-del-gas-a-batteria-zigbee-tuya-smart-life.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Motore che gira la leva di un rubinetto a sfera già esistente.",
+   "en": "Motor that turns the lever of an existing ball valve."
+  },
+  "limit": {
+   "it": "Se il rubinetto è duro non ce la fa: provalo a mano prima. Usala per l’acqua, non affidarle la sicurezza del gas.",
+   "en": "If the valve is stiff it will not turn: try it by hand first. Use it for water, do not trust it with gas safety."
+  },
+  "why": {
+   "it": "Per chiudere l’acqua senza tagliare tubi e senza presa.",
+   "en": "For closing the water without cutting pipes and without a socket."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "irrig",
+  "tier": "low",
+  "name": "SONOFF Hydro ONE",
+  "brand": "SONOFF",
+  "price": 38.27,
+  "source": "SONOFF EU (negozio Italia)",
+  "url": "https://sonoff.tech/en-eu/products/sonoff-hydro-series-hydro-one-zigbee-smart-water-valve-swv-zfu-swv-zfe",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Si avvita al rubinetto del balcone, bagna i vasi e misura i litri.",
+   "en": "Screws onto the balcony tap, waters the pots and counts the litres."
+  },
+  "limit": {
+   "it": "Una sola zona. Scollegala prima del gelo. È per l’esterno, non per l’acqua di casa.",
+   "en": "One zone only. Take it off before frost. It is for outdoors, not for the house supply."
+  },
+  "why": {
+   "it": "Per terrazzi con un rubinetto e l’impianto a goccia.",
+   "en": "For terraces with one tap and drip irrigation."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling"
+  },
+  "dims": [
+   152,
+   100,
+   46
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "irrig",
+  "tier": "top",
+  "name": "Eve Aqua",
+  "brand": "Eve",
+  "price": 149.95,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/giardino-intelligente/7077-eve-aqua-controller-di-irrigazione-intelligente-compatibile-con-homekit-4260195392229.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Thread",
+  "power": {
+   "it": "Pile",
+   "en": "Batteries"
+  },
+  "use": {
+   "it": "Programmatore da rubinetto in alluminio, con pulsante e senza account.",
+   "en": "Tap timer with a button and no account."
+  },
+  "limit": {
+   "it": "Costa quattro volte il SONOFF per lo stesso rubinetto. Una zona sola.",
+   "en": "Four times the SONOFF price for the same tap. One zone only."
+  },
+  "why": {
+   "it": "Per chi usa Casa di Apple e vuole un oggetto curato.",
+   "en": "For Apple Home users who want a well-made object."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "thread"
+  ],
+  "ha": {
+   "name": "HomeKit Device",
+   "url": "https://www.home-assistant.io/integrations/homekit_controller/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router Thread e controller Matter",
+   "en": "Thread border router and Matter controller"
+  }
+ },
+ {
+  "cat": "irrig",
+  "tier": "pro",
+  "name": "Rain Bird LNK2 (modulo Wi-Fi)",
+  "brand": "Rain Bird",
+  "price": 110.0,
+  "source": "Rain Bird Store",
+  "url": "https://store.rainbird.com/upgrade-your-old-module-to-the-lnk2-eu-it",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi 2,4 GHz",
+  "power": {
+   "it": "Dalla centralina Rain Bird",
+   "en": "From the Rain Bird controller"
+  },
+  "use": {
+   "it": "Collega una centralina da giardino a più zone alla rete di casa.",
+   "en": "Connects a multi-zone garden controller to the home network."
+  },
+  "limit": {
+   "it": "È solo il modulo: la centralina ESP-TM2 o simile si compra a parte. Non usa il Wi-Fi a 5 GHz.",
+   "en": "Module only: the ESP-TM2 or similar controller is bought separately. It does not use 5 GHz Wi-Fi."
+  },
+  "why": {
+   "it": "Per giardini veri con elettrovalvole interrate.",
+   "en": "For real gardens with buried valves."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Rain Bird",
+   "url": "https://www.home-assistant.io/integrations/rainbird/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Centralina Rain Bird compatibile",
+   "en": "Compatible Rain Bird controller"
+  }
+ },
+ {
+  "cat": "plug",
+  "tier": "low",
+  "name": "Tapo P125M",
+  "brand": "TP-Link Tapo",
+  "price": 12.99,
+  "source": "Tapo Store Italia",
+  "url": "https://it.store.tapo.com/products/tapo-p125m-presa-smart-wi-fi-italiana-tipo-c-f-l-10a-monitoraggio-consumi-controllo-vocale-con-alexa-certificata-matter",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Wi-Fi",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Presa italiana che spegne lo stand-by della TV e misura i consumi.",
+   "en": "Italian-type plug that cuts TV standby and measures energy."
+  },
+  "limit": {
+   "it": "Massimo 10 A: niente stufette, lavatrice o forno.",
+   "en": "10 A at most: no heaters, washing machine or oven."
+  },
+  "why": {
+   "it": "La presa giusta se la casa ha prese italiane e buon Wi-Fi.",
+   "en": "The right plug for homes with Italian sockets and good Wi-Fi."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "matter"
+  ],
+  "ha": {
+   "name": "TP-Link Smart Home",
+   "url": "https://www.home-assistant.io/integrations/tplink/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null,
+  "list": 14.99
+ },
+ {
+  "cat": "plug",
+  "tier": "mid",
+  "name": "Aqara H2 presa smart",
+  "brand": "Aqara",
+  "price": 32.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/power-plug-h2-eu",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Zigbee o Thread",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Accende, misura e rinforza la rete senza fili della casa.",
+   "en": "Switches, measures and strengthens the home’s wireless mesh."
+  },
+  "limit": {
+   "it": "Spina di tipo tedesco: nelle prese italiane strette serve un adattatore, che è meglio evitare con carichi alti.",
+   "en": "German-type plug: narrow Italian sockets need an adapter, best avoided with heavy loads."
+  },
+  "why": {
+   "it": "Per case con prese Schuko e sensori lontani dalla centralina.",
+   "en": "For homes with Schuko sockets and sensors far from the hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee",
+   "thread",
+   "matter"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "plug",
+  "tier": "top",
+  "name": "Eve Energy (Matter)",
+  "brand": "Eve",
+  "price": 39.95,
+  "source": "Domadoo (negozio francese in italiano)",
+  "url": "https://www.domadoo.fr/it/luci-smart/7068-eve-energy-presa-intelligente-con-contatore-di-consumo-in-formato-ue-matter-over-thread-4260195392328.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Matter su Thread",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Presa senza cloud che misura e allarga la rete Thread.",
+   "en": "Cloud-free plug that measures energy and extends the Thread mesh."
+  },
+  "limit": {
+   "it": "Costa sei volte la presa IKEA. Formato UE: controlla la presa a muro.",
+   "en": "Six times the price of the IKEA plug. EU format: check your wall socket."
+  },
+  "why": {
+   "it": "Per chi vuole zero account e zero cloud.",
+   "en": "For people who want no account and no cloud."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "thread",
+   "matter"
+  ],
+  "ha": {
+   "name": "Matter",
+   "url": "https://www.home-assistant.io/integrations/matter/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Border router Thread e controller Matter",
+   "en": "Thread border router and Matter controller"
+  }
+ },
+ {
+  "cat": "ev",
+  "tier": "mid",
+  "name": "V2C Trydan",
+  "brand": "V2C",
+  "price": 850.46,
+  "source": "V2C Store (prezzo di partenza, IVA inclusa)",
+  "url": "https://v2charge.com/store/it/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Carica l’auto senza far saltare il contatore, con la pinza che legge i consumi di casa.",
+   "en": "Charges the car without tripping the meter, using a clamp that reads home consumption."
+  },
+  "limit": {
+   "it": "Prezzo base: cavo e potenza lo cambiano. Linea dedicata, protezioni e posa sono a parte. In box condominiale informa l’amministratore.",
+   "en": "Base price: cable and power change it. Dedicated line, protection and labour are extra. In a shared garage tell the building manager."
+  },
+  "why": {
+   "it": "Per chi ha l’auto elettrica e vuole il controllo locale.",
+   "en": "For electric car owners who want local control."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "wire"
+  ],
+  "ha": {
+   "name": "V2C",
+   "url": "https://www.home-assistant.io/integrations/v2c/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "solar",
+  "tier": "low",
+  "name": "EcoFlow STREAM Pro",
+  "brand": "EcoFlow",
+  "price": 549.0,
+  "source": "EcoFlow Italia",
+  "url": "https://it.ecoflow.com/products/stream-ultra-pro",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Wi-Fi, 230 V",
+  "power": {
+   "it": "Pannelli e rete 230 V",
+   "en": "Panels and 230 V mains"
+  },
+  "use": {
+   "it": "Batteria da balcone fino a 800 W: usa di sera il sole del giorno.",
+   "en": "Balcony battery up to 800 W: uses daytime sun in the evening."
+  },
+  "limit": {
+   "it": "Il prezzo è senza pannelli. Va fatta la comunicazione al distributore e, in condominio, si chiede per la facciata. Nessuna integrazione ufficiale in Home Assistant.",
+   "en": "Price without panels. The grid operator must be notified, and in a block of flats ask about the facade. No official Home Assistant integration."
+  },
+  "why": {
+   "it": "Per un balcone a sud senza ombre. A nord non conviene.",
+   "en": "For a south balcony with no shade. Not worth it facing north."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "wire"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Pannelli solari",
+   "en": "Solar panels"
+  },
+  "list": 1199.0
+ },
+ {
+  "cat": "audio",
+  "tier": "low",
+  "name": "Sonos Era 100",
+  "brand": "Sonos",
+  "price": 189.0,
+  "source": "Sonos Italia",
+  "url": "https://www.sonos.com/it-it/shop/era-100",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Bluetooth",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Cassa per una stanza che legge gli avvisi della casa e suona in più stanze.",
+   "en": "One-room speaker that reads out house alerts and plays in several rooms."
+  },
+  "limit": {
+   "it": "Senza Wi-Fi buono si interrompe. Dentro l’ecosistema Sonos si resta: non mescola casse di altre marche.",
+   "en": "Cuts out on weak Wi-Fi. You stay inside the Sonos system: it does not group other brands."
+  },
+  "why": {
+   "it": "Il primo passo per chi vuole musica in più stanze senza fili nel muro.",
+   "en": "The first step to multiroom music without wires in the wall."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "ble"
+  ],
+  "ha": {
+   "name": "Sonos",
+   "url": "https://www.home-assistant.io/integrations/sonos/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "audio",
+  "tier": "mid",
+  "name": "WiiM Amp",
+  "brand": "WiiM",
+  "price": 418.95,
+  "source": "LDLC Italia",
+  "url": "https://www.ldlc.com/it-it/scheda/PB00740740.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Ethernet, Bluetooth",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Amplificatore che rende connesse casse da scaffale o a soffitto già in casa.",
+   "en": "Amplifier that makes bookshelf or ceiling speakers you already own connected."
+  },
+  "limit": {
+   "it": "Le casse non sono comprese. Una zona sola per apparecchio.",
+   "en": "Speakers not included. One zone per unit."
+  },
+  "why": {
+   "it": "Per chi ha buone casse passive da recuperare.",
+   "en": "For people with good passive speakers to reuse."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "eth",
+   "ble"
+  ],
+  "ha": {
+   "name": "WiiM",
+   "url": "https://www.home-assistant.io/integrations/wiim/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Casse passive",
+   "en": "Passive speakers"
+  }
+ },
+ {
+  "cat": "audio",
+  "tier": "top",
+  "name": "Bluesound PULSE FLEX",
+  "brand": "Bluesound",
+  "price": 329.0,
+  "source": "Bluesound (negozio in euro)",
+  "url": "https://www.bluesound.com/products/pulse-flex",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "yes",
+  "protocol": "Wi-Fi, Ethernet, Bluetooth",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Cassa compatta per file audio di qualità dal disco di casa.",
+   "en": "Compact speaker for high-quality audio files from a home drive."
+  },
+  "limit": {
+   "it": "Meno negozi e meno assistenza vocale di Sonos. Verifica in cassa che l’IVA sia inclusa.",
+   "en": "Fewer shops and less voice support than Sonos. Check at checkout that VAT is included."
+  },
+  "why": {
+   "it": "Per appassionati con la loro libreria musicale.",
+   "en": "For enthusiasts with their own music library."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "eth",
+   "ble"
+  ],
+  "ha": {
+   "name": "Bluesound",
+   "url": "https://www.home-assistant.io/integrations/bluesound/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "tv",
+  "tier": "low",
+  "name": "Tapo H110",
+  "brand": "TP-Link Tapo",
+  "price": 29.99,
+  "source": "Tapo Store Italia",
+  "url": "https://it.store.tapo.com/products/tapo-h110-smart-hub-iot-hub-telecomando-universale-intelligente-all-in-one",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, infrarossi, radio Tapo",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Telecomando universale per TV e climatizzatore vecchi, e hub Tapo insieme.",
+   "en": "Universal remote for old TVs and air conditioners, and a Tapo hub in one."
+  },
+  "limit": {
+   "it": "Non compare nell’elenco letto su Home Assistant. L’infrarosso non passa le pareti e non sa se la TV è davvero accesa.",
+   "en": "Not on the Home Assistant list we read. Infrared does not cross walls and cannot tell if the TV is really on."
+  },
+  "why": {
+   "it": "Per chi usa solo l’app Tapo.",
+   "en": "For people who only use the Tapo app."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "ir",
+   "rf868"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "tv",
+  "tier": "mid",
+  "name": "Google TV Streamer (4K)",
+  "brand": "Google",
+  "price": 169.0,
+  "source": "Google Store Italia",
+  "url": "https://store.google.com/it/product/google_tv_streamer?hl=it",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, Ethernet, Thread",
+  "power": {
+   "it": "Alimentatore a spina",
+   "en": "Plug-in adapter"
+  },
+  "use": {
+   "it": "Rende comandabile qualsiasi TV con presa HDMI e abbassa le luci quando parte il film.",
+   "en": "Makes any TV with HDMI controllable and dims the lights when the film starts."
+  },
+  "limit": {
+   "it": "Serve un account Google. Se la TV è già Google TV, è un doppione.",
+   "en": "Needs a Google account. Redundant if the TV already runs Google TV."
+  },
+  "why": {
+   "it": "Per TV vecchie in case con Android.",
+   "en": "For older TVs in Android homes."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "eth",
+   "thread"
+  ],
+  "ha": {
+   "name": "Android TV Remote",
+   "url": "https://www.home-assistant.io/integrations/androidtv_remote/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "tv",
+  "tier": "top",
+  "name": "Apple TV 4K",
+  "brand": "Apple",
+  "price": 349.0,
+  "source": "Apple Italia",
+  "url": "https://www.apple.com/it/shop/buy-tv/apple-tv-4k",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi, Ethernet, Thread",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Film, foto di famiglia e centro della Casa di Apple nello stesso oggetto.",
+   "en": "Films, family photos and the Apple Home hub in one object."
+  },
+  "limit": {
+   "it": "Cara se serve solo per lo streaming. Con il Raspberry come cervello, la parte Casa è un di più.",
+   "en": "Expensive if you only stream. With the Raspberry Pi as the brain, the home hub part is a bonus."
+  },
+  "why": {
+   "it": "Per famiglie con iPhone.",
+   "en": "For iPhone families."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi",
+   "eth",
+   "thread"
+  ],
+  "ha": {
+   "name": "Apple TV",
+   "url": "https://www.home-assistant.io/integrations/apple_tv/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "vac",
+  "tier": "low",
+  "name": "Roborock Q7 M5",
+  "brand": "Roborock",
+  "price": 129.99,
+  "source": "Roborock Italia",
+  "url": "https://it.roborock.com/products/roborock-q7-m5-robot-aspirapolvere",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Aspira e passa il panno mentre sei fuori, con mappa delle stanze.",
+   "en": "Vacuums and mops while you are out, with a room map."
+  },
+  "limit": {
+   "it": "Si svuota a mano. Il panno umido non sostituisce il lavaggio. Con tappeti a pelo lungo non rende.",
+   "en": "You empty it by hand. The damp cloth does not replace washing. Poor on deep rugs."
+  },
+  "why": {
+   "it": "Per bilocali con pochi tappeti e poca spesa.",
+   "en": "For two-room flats with few rugs and a small budget."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Roborock",
+   "url": "https://www.home-assistant.io/integrations/roborock/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Verifica che il modello sia nell’elenco dei dispositivi supportati.",
+    "en": "Check that the model is on the supported list."
+   }
+  },
+  "dims": null,
+  "needs": null,
+  "list": 239.99
+ },
+ {
+  "cat": "vac",
+  "tier": "mid",
+  "name": "Tapo RV50 Omni",
+  "brand": "TP-Link Tapo",
+  "price": 349.99,
+  "source": "Tapo Store Italia",
+  "url": "https://it.store.tapo.com/products/tapo-rv50-omni-robot-aspirapolvere-lavapavimenti-12000pa",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Robot con base che svuota la polvere e si occupa dei panni.",
+   "en": "Robot whose dock empties the dust and looks after the mops."
+  },
+  "limit": {
+   "it": "La base occupa spazio e vuole una presa. Il modello non compare nell’elenco letto su Home Assistant.",
+   "en": "The dock takes space and a socket. The model is not on the Home Assistant list we read."
+  },
+  "why": {
+   "it": "Per chi vuole la base completa sotto i 400 euro.",
+   "en": "For people who want a full dock under 400 euro."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "vac",
+  "tier": "top",
+  "name": "Roborock Saros 20",
+  "brand": "Roborock",
+  "price": 799.0,
+  "source": "Roborock Italia",
+  "url": "https://it.roborock.com/products/roborock-saros-20-robot-aspirapolvere",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Wi-Fi",
+  "power": {
+   "it": "Batteria ricaricabile",
+   "en": "Rechargeable battery"
+  },
+  "use": {
+   "it": "Alza il telaio per superare le soglie tra una stanza e l’altra.",
+   "en": "Lifts its body to cross thresholds between rooms."
+  },
+  "limit": {
+   "it": "Non fa le scale. Il prezzo di listino è quasi il doppio: fuori promozione valuta altro. La base chiede manutenzione.",
+   "en": "It cannot climb stairs. List price is nearly double: outside the sale consider others. The dock needs upkeep."
+  },
+  "why": {
+   "it": "Per case con soglie alte e animali.",
+   "en": "For homes with high thresholds and pets."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Roborock",
+   "url": "https://www.home-assistant.io/integrations/roborock/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Verifica che il modello sia nell’elenco dei dispositivi supportati.",
+    "en": "Check that the model is on the supported list."
+   }
+  },
+  "dims": null,
+  "needs": null,
+  "list": 1489.0
+ },
+ {
+  "cat": "appl",
+  "tier": "low",
+  "name": "Bosch SMV2HVX06E lavastoviglie",
+  "brand": "Bosch",
+  "price": 449.9,
+  "source": "Unieuro",
+  "url": "https://www.unieuro.it/online/Lavastoviglie-da-incasso/SMV2HVX06E-pidBOHSMV2HVX06E",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, Home Connect",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Lavastoviglie da incasso che parte quando il sole produce o la tariffa scende.",
+   "en": "Built-in dishwasher that starts when solar produces or the tariff drops."
+  },
+  "limit": {
+   "it": "Passa dal cloud Bosch. L’avvio a distanza va abilitato ogni volta sulla macchina.",
+   "en": "Goes through the Bosch cloud. Remote start must be enabled on the machine."
+  },
+  "why": {
+   "it": "Per chi cambia la lavastoviglie e vuole l’avviso di fine ciclo.",
+   "en": "For people replacing the dishwasher who want an end-of-cycle alert."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Home Connect",
+   "url": "https://www.home-assistant.io/integrations/home_connect/",
+   "class": "Cloud Push"
+  },
+  "dims": null,
+  "needs": null,
+  "list": 749.0
+ },
+ {
+  "cat": "appl",
+  "tier": "mid",
+  "name": "Samsung AI Control 10 kg WW10FG6U34LK",
+  "brand": "Samsung",
+  "price": 499.0,
+  "source": "Amazon.it, prezzo riportato da Tom’s Hardware (8 dicembre 2026)",
+  "url": "https://www.tomshw.it/altro/la-lavatrice-samsung-da-10-kg-costa-499eur-il-minimo-di-sempre",
+  "checked": "2026-12-29",
+  "promo": true,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, SmartThings",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Lavatrice grande che avvisa in casa quando il bucato è pronto.",
+   "en": "Large washing machine that tells the house when the laundry is done."
+  },
+  "limit": {
+   "it": "Prezzo letto in un articolo, non sul negozio: ricontrollalo. Dipende dal cloud Samsung.",
+   "en": "Price read in an article, not at the shop: check it again. Depends on the Samsung cloud."
+  },
+  "why": {
+   "it": "Per famiglie che hanno già una TV o un telefono Samsung.",
+   "en": "For families that already own a Samsung TV or phone."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "SmartThings",
+   "url": "https://www.home-assistant.io/integrations/smartthings/",
+   "class": "Cloud Push"
+  },
+  "dims": null,
+  "needs": null,
+  "list": 599.0
+ },
+ {
+  "cat": "appl",
+  "tier": "mid",
+  "name": "Hoover H-WASH 700 Slim 8 kg",
+  "brand": "Hoover",
+  "price": 799.9,
+  "source": "Unieuro",
+  "url": "https://www.unieuro.it/online/Lavatrici/HOOVER-H-WASH-700-Lavatrice-Slim-8-KG-10-pi-efficente-della-classe-A-1400-giri-Bianco-Inverter-Vapore-Wi-Fi-H7W4-48MBC6-S-pidHOOH7W448MBC6S",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, app hOn",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Lavatrice poco profonda per bagni stretti, con app hOn.",
+   "en": "Shallow washing machine for narrow bathrooms, with the hOn app."
+  },
+  "limit": {
+   "it": "hOn (Candy, Hoover, Haier) non ha un’integrazione ufficiale in Home Assistant: per l’avviso di fine ciclo basta un misuratore sulla linea.",
+   "en": "hOn (Candy, Hoover, Haier) has no official Home Assistant integration: an energy meter on the line is enough for an end-of-cycle alert."
+  },
+  "why": {
+   "it": "Quando comanda la profondità, non la domotica.",
+   "en": "When depth decides, not smart features."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "appl",
+  "tier": "top",
+  "name": "Miele WWB680 WCS",
+  "brand": "Miele",
+  "price": 999.0,
+  "source": "Unieuro",
+  "url": "https://www.unieuro.it/online/Lavatrici/WWB680-WCS-pidMIEWWB680WCS125EDIT",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "no",
+  "protocol": "Wi-Fi, Miele@home",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Lavatrice solida che comunica programma e tempo rimasto.",
+   "en": "Solid washing machine that reports programme and time left."
+  },
+  "limit": {
+   "it": "Passa dal cloud Miele. Profonda 64 cm: misura la nicchia e la porta del bagno.",
+   "en": "Goes through the Miele cloud. 64 cm deep: measure the recess and the bathroom door."
+  },
+  "why": {
+   "it": "Per chi la tiene quindici anni e vuole l’integrazione ufficiale.",
+   "en": "For people who keep machines for many years and want the official integration."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "wifi"
+  ],
+  "ha": {
+   "name": "Miele",
+   "url": "https://www.home-assistant.io/integrations/miele/",
+   "class": "Cloud Push"
+  },
+  "dims": [
+   596,
+   850,
+   636
+  ],
+  "needs": null
+ },
+ {
+  "cat": "pet",
+  "tier": "mid",
+  "name": "Aqara Smart Pet Feeder C1",
+  "brand": "Aqara",
+  "price": 109.99,
+  "source": "Aqara EU (negozio Italia)",
+  "url": "https://eu.aqara.com/products/aqara-smart-pet-feeder-c1",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "founder",
+  "offline": "partly",
+  "protocol": "Zigbee",
+  "power": {
+   "it": "USB",
+   "en": "USB"
+  },
+  "use": {
+   "it": "Dà le crocchette a orario anche quando rientri tardi.",
+   "en": "Serves dry food on time even when you get home late."
+  },
+  "limit": {
+   "it": "Solo crocchette secche. Non lasciare l’animale solo per giorni: qualcuno deve controllare ciotola e acqua.",
+   "en": "Dry food only. Do not leave the pet alone for days: someone must check bowl and water."
+  },
+  "why": {
+   "it": "Per un gatto e chi ha già una centralina Zigbee.",
+   "en": "For one cat and a home with a Zigbee hub."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Zigbee Home Automation",
+   "url": "https://www.home-assistant.io/integrations/zha/",
+   "class": "Local Polling",
+   "note": {
+    "it": "Dispositivo particolare: prova le porzioni prima della consegna.",
+    "en": "Unusual device: test the portions before handover."
+   }
+  },
+  "dims": [
+   193,
+   312,
+   193
+  ],
+  "needs": {
+   "it": "Coordinatore Zigbee, per esempio l’antenna del Raspberry",
+   "en": "Zigbee coordinator, such as the radio on the Raspberry Pi"
+  }
+ },
+ {
+  "cat": "knx",
+  "tier": "pro",
+  "name": "Hager TXA114 alimentatore KNX",
+  "brand": "Hager",
+  "price": 448.61,
+  "source": "Catalogo Hager (listino + IVA 22%)",
+  "url": "https://hager.com/it/catalogo/prodotti/txa114-aliment-bus-knx-320ma-aux-24v-dc-4m",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "KNX",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Dà corrente alla linea KNX: è il primo pezzo di ogni impianto.",
+   "en": "Powers the KNX line: the first part of every system."
+  },
+  "limit": {
+   "it": "Da solo non comanda nulla. Servono attuatori, comandi e un tecnico con software ETS. Fuori da una ristrutturazione non conviene.",
+   "en": "Controls nothing on its own. It needs actuators, switches and a technician with ETS software. Not worth it outside a renovation."
+  },
+  "why": {
+   "it": "Per nuove costruzioni con cavo bus già nei tubi.",
+   "en": "For new builds with bus cable in the conduits."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "knx",
+   "wire"
+  ],
+  "ha": {
+   "name": "KNX",
+   "url": "https://www.home-assistant.io/integrations/knx/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Attuatori, comandi KNX e programmazione ETS",
+   "en": "KNX actuators, switches and ETS programming"
+  }
+ },
+ {
+  "cat": "knx",
+  "tier": "pro",
+  "name": "Vimar 01507 router KNX IP Secure",
+  "brand": "Vimar",
+  "price": 514.13,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/01507",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "KNX IP",
+  "power": {
+   "it": "Dal bus",
+   "en": "From the bus"
+  },
+  "use": {
+   "it": "Collega un impianto KNX alla rete, quindi al Raspberry.",
+   "en": "Connects a KNX system to the network, and so to the Raspberry Pi."
+  },
+  "limit": {
+   "it": "Senza il progetto ETS dell’impianto non si va avanti: fattelo dare prima di fare un prezzo. Se usa KNX Secure servono anche le chiavi.",
+   "en": "You cannot proceed without the system’s ETS project: get it before quoting. If it uses KNX Secure you also need the keys."
+  },
+  "why": {
+   "it": "Per portare la nostra app in una casa KNX già funzionante.",
+   "en": "For bringing our app into a working KNX home."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "knx",
+   "eth"
+  ],
+  "ha": {
+   "name": "KNX",
+   "url": "https://www.home-assistant.io/integrations/knx/",
+   "class": "Local Push"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Impianto KNX e file di progetto ETS",
+   "en": "KNX system and ETS project file"
+  }
+ },
+ {
+  "cat": "knx",
+  "tier": "pro",
+  "name": "Gira X1",
+  "brand": "Gira",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://partner.gira.com/it_IT/systeme/knx-system/knx-produkte/server/x1.html",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "KNX IP",
+  "power": {
+   "it": "Da quadro",
+   "en": "In the consumer unit"
+  },
+  "use": {
+   "it": "Server KNX con app propria, per scene e controllo da telefono.",
+   "en": "KNX server with its own app for scenes and phone control."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. Fa in parte il lavoro del Raspberry: non venderli entrambi senza motivo.",
+   "en": "Quoted price: only through an installer or distributor. It overlaps with the Raspberry Pi: do not sell both without a reason."
+  },
+  "why": {
+   "it": "Per clienti KNX che vogliono un marchio tedesco e nessuna sperimentazione.",
+   "en": "For KNX clients who want a German brand and no experiments."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "knx",
+   "eth"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Impianto KNX",
+   "en": "KNX system"
+  }
+ },
+ {
+  "cat": "wired",
+  "tier": "pro",
+  "name": "BTicino MyHOMEServer1",
+  "brand": "BTicino",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://catalogo.bticino.it/BTI-MYHOMESERVER1-IT",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Bus SCS, Ethernet",
+  "power": {
+   "it": "Dal bus",
+   "en": "From the bus"
+  },
+  "use": {
+   "it": "Il cervello degli impianti MyHOME e la porta verso l’app.",
+   "en": "The brain of MyHOME systems and the gateway to the app."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. In Home Assistant c’è solo un componente non ufficiale: provalo sull’impianto prima di prometterlo.",
+   "en": "Quoted price: only through an installer or distributor. Home Assistant only has an unofficial add-on: test it on the system before promising anything."
+  },
+  "why": {
+   "it": "Per case che hanno già MyHOME e non vogliono rifare i cavi.",
+   "en": "For homes that already have MyHOME and do not want rewiring."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "bus",
+   "eth"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Impianto BTicino MyHOME a bus SCS",
+   "en": "BTicino MyHOME system on SCS bus"
+  }
+ },
+ {
+  "cat": "wired",
+  "tier": "pro",
+  "name": "Vimar 01411 gateway By-me Plus",
+  "brand": "Vimar",
+  "price": 812.67,
+  "source": "Catalogo Vimar (listino + IVA 22%)",
+  "url": "https://www.vimar.com/it/it/catalog/product/index/code/01411",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Bus By-me, Ethernet",
+  "power": {
+   "it": "Dal bus",
+   "en": "From the bus"
+  },
+  "use": {
+   "it": "Porta luci, tapparelle e clima By-me Plus sull’app Vimar.",
+   "en": "Brings By-me Plus lights, shutters and climate to the Vimar app."
+  },
+  "limit": {
+   "it": "Prezzo di listino del solo gateway. Nessuna integrazione ufficiale in Home Assistant: valuta un ponte KNX.",
+   "en": "List price for the gateway alone. No official Home Assistant integration: consider a KNX bridge."
+  },
+  "why": {
+   "it": "Per case Vimar By-me da rendere comandabili dal telefono.",
+   "en": "For Vimar By-me homes that need phone control."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "bus",
+   "eth"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Impianto Vimar By-me Plus",
+   "en": "Vimar By-me Plus system"
+  }
+ },
+ {
+  "cat": "wired",
+  "tier": "pro",
+  "name": "ABB-free@home",
+  "brand": "ABB",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://new.abb.com/low-voltage/it/prodotti/home-automation/gamma-prodotti/free-at-home",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Bus ABB o radio",
+  "power": {
+   "it": "Dal bus",
+   "en": "From the bus"
+  },
+  "use": {
+   "it": "Luci, tapparelle e clima a filo, più semplice da programmare di KNX.",
+   "en": "Wired lights, shutters and climate, easier to program than KNX."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. Resti legato ad ABB. Nessuna integrazione ufficiale in Home Assistant trovata.",
+   "en": "Quoted price: only through an installer or distributor. You are tied to ABB. No official Home Assistant integration found."
+  },
+  "why": {
+   "it": "Per ristrutturazioni complete con un installatore ABB.",
+   "en": "For full renovations with an ABB installer."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "bus"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "wired",
+  "tier": "pro",
+  "name": "Schneider Electric Wiser",
+  "brand": "Schneider Electric",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://www.se.com/it/it/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Zigbee, Wi-Fi",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Comandi e moduli connessi dentro le serie civili Schneider.",
+   "en": "Connected switches and modules inside Schneider wiring ranges."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. Il sito non si è lasciato leggere: chiedi al grossista codici e prezzi. Nessuna integrazione ufficiale in Home Assistant.",
+   "en": "Quoted price: only through an installer or distributor. The site could not be read: ask the wholesaler for codes and prices. No official Home Assistant integration."
+  },
+  "why": {
+   "it": "Per chi ha già placche Schneider in casa.",
+   "en": "For homes that already have Schneider plates."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "zigbee",
+   "wifi"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": null
+ },
+ {
+  "cat": "lux",
+  "tier": "pro",
+  "name": "Loxone Miniserver",
+  "brand": "Loxone",
+  "price": 799.84,
+  "source": "Loxone Shop (listino + IVA 22%)",
+  "url": "https://shop.loxone.com/enen/categories/miniserver",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Bus Loxone Tree, Ethernet",
+  "power": {
+   "it": "24 V da quadro",
+   "en": "24 V in the consumer unit"
+  },
+  "use": {
+   "it": "Cervello a filo per luce, clima, tapparelle, musica e accessi, tutto in locale.",
+   "en": "Wired brain for light, climate, shutters, music and access, all local."
+  },
+  "limit": {
+   "it": "Serve progetto, quadro dedicato e un partner Loxone. Nessuna integrazione ufficiale in Home Assistant. Prende il posto del Raspberry, non lo affianca.",
+   "en": "Needs a design, a dedicated panel and a Loxone partner. No official Home Assistant integration. It replaces the Raspberry Pi rather than joining it."
+  },
+  "why": {
+   "it": "Per ville nuove con budget da impianto, non da kit.",
+   "en": "For new villas with a system budget, not a kit budget."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "bus",
+   "eth"
+  ],
+  "ha": null,
+  "dims": null,
+  "needs": {
+   "it": "Alimentatore, estensioni e programmazione Loxone Config",
+   "en": "Power supply, extensions and Loxone Config programming"
+  }
+ },
+ {
+  "cat": "lux",
+  "tier": "pro",
+  "name": "Control4",
+  "brand": "Control4",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://www.control4.com/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "partly",
+  "protocol": "Ethernet, Zigbee",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Regia di cinema, musica, luci e telecamere con un solo telecomando.",
+   "en": "Runs cinema, music, lights and cameras from one remote."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. Ogni modifica passa dal rivenditore. Senza rivenditore vicino, lascia stare.",
+   "en": "Quoted price: only through an installer or distributor. Every change goes through the dealer. With no dealer nearby, leave it alone."
+  },
+  "why": {
+   "it": "Per ville con sala cinema.",
+   "en": "For villas with a home cinema."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "eth",
+   "zigbee"
+  ],
+  "ha": {
+   "name": "Control4",
+   "url": "https://www.home-assistant.io/integrations/control4/",
+   "class": "Local Polling"
+  },
+  "dims": null,
+  "needs": {
+   "it": "Rivenditore autorizzato",
+   "en": "Authorised dealer"
+  }
+ },
+ {
+  "cat": "lux",
+  "tier": "pro",
+  "name": "Lutron HomeWorks",
+  "brand": "Lutron",
+  "price": null,
+  "source": "A preventivo",
+  "url": "https://www.lutron.com/",
+  "checked": "2026-12-29",
+  "promo": false,
+  "who": "electrician",
+  "offline": "yes",
+  "protocol": "Bus Lutron, Ethernet",
+  "power": {
+   "it": "230 V",
+   "en": "230 V"
+  },
+  "use": {
+   "it": "Regolazione delle luci e tende silenziose di fascia altissima.",
+   "en": "Very high-end light dimming and silent blinds."
+  },
+  "limit": {
+   "it": "A preventivo: prezzo solo da installatore o distributore. In Italia si trova solo tramite pochi specialisti. Per un appartamento normale è sprecato. Verifica quale versione è supportata da Home Assistant.",
+   "en": "Quoted price: only through an installer or distributor. In Italy only a few specialists supply it. Wasted on a normal flat. Check which version Home Assistant supports."
+  },
+  "why": {
+   "it": "Per progetti con un lighting designer.",
+   "en": "For projects with a lighting designer."
+  },
+  "sub": {
+   "it": "Nessuno",
+   "en": "None"
+  },
+  "radio": [
+   "bus",
+   "eth"
+  ],
+  "ha": {
+   "name": "Lutron Caséta",
+   "url": "https://www.home-assistant.io/integrations/lutron_caseta/",
+   "class": "Local Push",
+   "note": {
+    "it": "Vale per Homeworks QSX. Per Homeworks QS si usa l’integrazione Lutron.",
+    "en": "Covers Homeworks QSX. Homeworks QS uses the Lutron integration."
+   }
+  },
+  "dims": null,
+  "needs": {
+   "it": "Rivenditore autorizzato",
+   "en": "Authorised dealer"
+  }
+ }
+]
