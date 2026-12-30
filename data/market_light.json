@@ -3871,8 +3871,8 @@
    "zigbee"
   ],
   "power": {
-   "it": "230 V, dentro la scatola",
-   "en": "230 V, inside the wall box"
+   "it": "Batteria a bottone, dentro la scatola",
+   "en": "Coin battery, inside the wall box"
   },
   "use": {
    "it": "L’interruttore che hai già comanda le lampadine Hue, che così restano sempre alimentate.",
